@@ -308,7 +308,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-11-30T02:18:18Z",
+    "last_update_utc": "2026-11-30T11:57:51Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -746,7 +746,7 @@
         "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQkQzTUdVQWoxaTI1M1ZINFNOMUJzOFU0eHhwcVphWVRLemJ0MTB0NTJaWU1tZzBhbzRBd0JtRzd4bXdmZEJzdVUzOUNSTVozMExVSkFIdjRYNUZta2xLUWZWbGM3SVBPZ0g0cmNUTXBLSWVQRWVXVG9ReVNLenN2RGl0V3RNdU9ZYzRJd09JcW5lSmljSVpVa3NaTmVSTzNLT05JdWZqQW1FQWVDQ2szejlUTWV1TnNaS2d5b0xhNUx2SE5ZVkVGSG0yZkpXbWJhZGt5LVBZWW04SHdCcnA2UFpZRWx3TGhsVGl3RFhXbU1RMEl4TmU0QVlhT1dhU2lqMjYtSnJkcUJESGt2amRxeHpxRkJ4dF8xVGR2UmNR?oc=5",
         "published_at": "2026-08-27T07:00:00Z",
         "source": "FinanzNachrichten.de",
-        "query": "COMPASS Pathways COMP360 phase 3",
+        "query": "COMPASS Pathways clinical trial",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
         "trigger_level": "low",
@@ -948,25 +948,16 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 20
-      },
-      {
-        "title": "COMPASS PATHWAYS AKTIE | Aktienkurs | US20451W1018 | News | A2QCDR - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0OUtuenN6Q29SS092dGdlU29sWGV1RFlBRHBkdTdhMjkxLUdIVGw2cmJkWWJ4UjFZd1BSMEg1TTFSWjdSTVlyWHlNTzcyWjBEVzIxUURqUTB1MDMwblpiN0kyeW4?oc=5",
-        "published_at": "2020-09-22T04:43:43Z",
-        "source": "Finanzen.net",
-        "query": "COMPASS Pathways CMPS stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 17
       }
     ],
     "sec_filings": [
+      {
+        "form": "8-K",
+        "filingDate": "2026-11-30",
+        "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/cmps-20261130.htm",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
       {
         "form": "8-K",
         "filingDate": "2026-11-03",
@@ -1097,13 +1088,6 @@
         "form": "3",
         "filingDate": "2026-05-29",
         "url": "https://www.sec.gov/Archives/edgar/data/1816590/000183076426000003/xslF345X06/wk-form3_1780088926.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "8-K",
-        "filingDate": "2026-05-28",
-        "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000046/cmps-20260527.htm",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
       }
@@ -1424,14 +1408,6 @@
       {
         "type": "SEC · Unternehmensereignis",
         "level": "medium",
-        "title": "8-K · 2026-05-28",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-05-28"
-      },
-      {
-        "type": "SEC · Unternehmensereignis",
-        "level": "medium",
         "title": "8-K · 2026-07-07",
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
@@ -1496,6 +1472,14 @@
         "source": "Investing.com Deutsch",
         "date": "2026-11-03T08:00:00Z",
         "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMmozSTNmcGZyTzJmVDBUXzM1NGdwSjFsM19zNXNLM3pLTU9iMjZkaHptUHQtUjRWOFZvVm9JMHQtaWdNeU9qMmVCU0xsUzdtbzhGVkZIQ2pGOXB6LWU5eEtsUGp1WGFUeU5ocDZMNFR6QnJFajdlbUdWWjV0SzlNeWJIQmU3R0JNYy1mekRPYTR2aExSWnRjUXdYT1IxdkJac1ZEV0tNQWpQRDJsYTRKdlg1cnNXTl9VS0EzWmtBcWNMVGF3czN2SE9kOThHRHl6YnB2TU9UekVUYkhkYWJKenloOXRMVExmSzV4ckpEY3ljVUQ2R0dfQVE0enl6QXhxMmM0OFJmdEhnLUIzdUpqYkFZY3M?oc=5"
+      },
+      {
+        "type": "SEC · Unternehmensereignis",
+        "level": "medium",
+        "title": "8-K · 2026-11-30",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-11-30"
       },
       {
         "type": "SEC Filing",
