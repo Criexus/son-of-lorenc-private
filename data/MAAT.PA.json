@@ -12,7 +12,7 @@
     {
       "label": "Aktueller Kurs",
       "value": "$0.75",
-      "note": "Auto-Update: 0.95% vs. vorheriger Schlusskurs",
+      "note": "Auto-Update: 1.76% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -131,15 +131,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-11-30T11:58:24Z",
+    "last_update_utc": "2026-12-01T00:52:16Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 0.747,
+      "regularMarketPrice": 0.753,
       "previousClose": 0.74,
-      "change": 0.007,
-      "changePercent": 0.95,
-      "regularMarketTime": "2026-11-30T11:37:11Z",
+      "change": 0.013,
+      "changePercent": 1.76,
+      "regularMarketTime": "2026-11-30T16:35:15Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -237,10 +237,6 @@
       {
         "t": "2026-11-27T08:00:00Z",
         "price": 0.779
-      },
-      {
-        "t": "2026-11-30T08:00:00Z",
-        "price": 0.747
       }
     ],
     "price_history_1d": [
@@ -325,8 +321,44 @@
         "price": 0.746
       },
       {
-        "t": "2026-11-30T11:37:11Z",
+        "t": "2026-11-30T11:35:00Z",
         "price": 0.747
+      },
+      {
+        "t": "2026-11-30T11:50:00Z",
+        "price": 0.738
+      },
+      {
+        "t": "2026-11-30T12:00:00Z",
+        "price": 0.738
+      },
+      {
+        "t": "2026-11-30T13:10:00Z",
+        "price": 0.748
+      },
+      {
+        "t": "2026-11-30T13:20:00Z",
+        "price": 0.749
+      },
+      {
+        "t": "2026-11-30T13:25:00Z",
+        "price": 0.756
+      },
+      {
+        "t": "2026-11-30T14:45:00Z",
+        "price": 0.758
+      },
+      {
+        "t": "2026-11-30T15:25:00Z",
+        "price": 0.751
+      },
+      {
+        "t": "2026-11-30T16:25:00Z",
+        "price": 0.753
+      },
+      {
+        "t": "2026-11-30T16:30:00Z",
+        "price": 0.753
       }
     ],
     "price_history_range": "1mo",
@@ -336,6 +368,22 @@
         "title": "MAAT PHARMA-Aktie mit neuem All-Time-Low - boerse.de",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzhoQ1FLVThCaVZMcjA4M1ptSVZwWS1hZEltOFdDazdjY3NXRWFpckQ0WTVnVFBWNlExOTVvamVJaHViV1lQQnF3UGxyWnBxYTdBalZ5UkNaU0dFN0g2aktQQmRyRmNTa0QyeGhXMldvcjgxbmJ4OTFsMXU5NmdVYkVyS0RnNE5wRUNZ?oc=5",
         "published_at": "2026-11-28T07:10:00Z",
+        "source": "boerse.de",
+        "query": "\"MaaT Pharma\" stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 10
+      },
+      {
+        "title": "MAAT PHARMA Aktie - boerse.de",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTWhscV9welBNOUJ5TU5LZXJUUUZVNFBFM3BmSC1KMXl5VGtQQTBFdS1xeFBESXhNa3dhdy15UFZSNkVfWHRqbDV2OGhoRXBxeXRGYTBLaV9faEtOVHZkVXVNZkhQWkVaSS1Bb0FhcXJ3ekc0Q0p5Q0FjeXRwNV96d19hcVFqcWs5eDI4?oc=5",
+        "published_at": "2026-11-21T08:00:00Z",
         "source": "boerse.de",
         "query": "\"MaaT Pharma\" stock news",
         "source_type": "google_news_rss",

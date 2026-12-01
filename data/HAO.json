@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.79",
-      "note": "Auto-Update: -0.28% vs. vorheriger Schlusskurs",
+      "value": "$1.77",
+      "note": "Auto-Update: 10.62% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,15 +192,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-11-30T11:58:36Z",
+    "last_update_utc": "2026-12-01T00:52:29Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.795,
-      "previousClose": 1.8,
-      "change": -0.005,
-      "changePercent": -0.28,
-      "regularMarketTime": "2026-11-27T17:23:36Z",
+      "regularMarketPrice": 1.77,
+      "previousClose": 1.6,
+      "change": 0.17,
+      "changePercent": 10.62,
+      "regularMarketTime": "2026-11-30T21:00:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -215,18 +215,6 @@
       "fiftyTwoWeekRange": "1.6 – 4352.0"
     },
     "price_history": [
-      {
-        "t": "2026-10-28T13:30:00Z",
-        "price": 2.02
-      },
-      {
-        "t": "2026-10-29T13:30:00Z",
-        "price": 2.04
-      },
-      {
-        "t": "2026-10-30T13:30:00Z",
-        "price": 1.92
-      },
       {
         "t": "2026-11-02T14:30:00Z",
         "price": 1.96
@@ -302,28 +290,32 @@
       {
         "t": "2026-11-27T14:30:00Z",
         "price": 1.795
+      },
+      {
+        "t": "2026-11-30T14:30:00Z",
+        "price": 1.77
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-11-27T15:05:00Z",
-        "price": 1.72
+        "t": "2026-11-30T14:30:00Z",
+        "price": 1.7
       },
       {
-        "t": "2026-11-27T16:20:00Z",
-        "price": 1.7726
+        "t": "2026-11-30T14:35:00Z",
+        "price": 1.87
       },
       {
-        "t": "2026-11-27T16:25:00Z",
-        "price": 1.7428
+        "t": "2026-11-30T15:30:00Z",
+        "price": 1.77
       },
       {
-        "t": "2026-11-27T17:10:00Z",
-        "price": 1.75
+        "t": "2026-11-30T15:35:00Z",
+        "price": 1.77
       },
       {
-        "t": "2026-11-27T17:20:00Z",
-        "price": 1.795
+        "t": "2026-11-30T21:00:00Z",
+        "price": 1.77
       }
     ],
     "price_history_range": "1mo",
@@ -473,64 +465,84 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT07665099",
-        "title": "The Effect of Esketamine on Postoperative Cognitive Function in Elderly Patients Undergoing Oral and Maxillofacial Surgery",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "NA",
-        "conditions": "Perioperative Neurocognitive Disorders",
-        "last_update": "",
-        "start_date": "2026-07-01",
-        "url": "https://clinicaltrials.gov/study/NCT07665099"
-      },
-      {
-        "nct_id": "NCT04524637",
-        "title": "The Utility of Thromboelastography in Traumatic Brain Injury",
-        "status": "RECRUITING",
-        "phase": "",
-        "conditions": "Traumatic Brain Injury, Coagulation Disorder",
-        "last_update": "",
-        "start_date": "2018-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT04524637"
-      },
-      {
-        "nct_id": "NCT06574945",
-        "title": "Anesthesia for Loop Electrosurgical Excision Procedure (LEEP).",
-        "status": "COMPLETED",
-        "phase": "PHASE4",
-        "conditions": "Esketamine, Loop Electrosurgical Excision, Propofol",
-        "last_update": "",
-        "start_date": "2022-01-07",
-        "url": "https://clinicaltrials.gov/study/NCT06574945"
-      },
-      {
-        "nct_id": "NCT07044908",
-        "title": "TQB2922 and TAS-102 Tablets for Injection With or Without Bevacizumab in Chemotherapy-failed RAS/BRAF Wild-type Advanced Colorectal Cancer",
-        "status": "RECRUITING",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "RAS/BRAF Wild Type Colorectal Cancer",
-        "last_update": "",
-        "start_date": "2025-07-30",
-        "url": "https://clinicaltrials.gov/study/NCT07044908"
-      },
-      {
-        "nct_id": "NCT07285850",
-        "title": "The Efficacy of Sequential Treatment With Bevacizumab Combined With Atezolizumab in Advanced Liver Cancer With MASLD",
-        "status": "RECRUITING",
-        "phase": "PHASE2, PHASE3",
-        "conditions": "HCC - Hepatocellular Carcinoma",
-        "last_update": "",
-        "start_date": "2025-10-20",
-        "url": "https://clinicaltrials.gov/study/NCT07285850"
-      },
-      {
-        "nct_id": "NCT06895447",
-        "title": "Robotic Gastrectomy for Locally Advanced Gastric Cancer After Neoadjuvant Therapy",
-        "status": "RECRUITING",
+        "nct_id": "NCT04181489",
+        "title": "Sintilimab in Combination With R-CHOP in Patients With Treatment-naive EBV-positive DLBCL, NOS",
+        "status": "UNKNOWN",
         "phase": "PHASE2",
-        "conditions": "Gastric Cancers",
+        "conditions": "EBV-Positive DLBCL, Nos",
         "last_update": "",
-        "start_date": "2024-11-14",
-        "url": "https://clinicaltrials.gov/study/NCT06895447"
+        "start_date": "2019-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT04181489"
+      },
+      {
+        "nct_id": "NCT06407297",
+        "title": "UCMSCs Combined With Standard Therapy for the Treatment of Newly Diagnosed Type 1 Diabetes",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "conditions": "Newly Diagnosed Type 1 Diabetes Mellitus",
+        "last_update": "",
+        "start_date": "2024-05-23",
+        "url": "https://clinicaltrials.gov/study/NCT06407297"
+      },
+      {
+        "nct_id": "NCT07361497",
+        "title": "A Study to Evaluate Pumitamig Versus Durvalumab Following Concurrent Chemoradiation Therapy in Participants With Unresectable Stage III Non-small Cell Lung Cancer (NSCLC) (ROSETTA Lung-201)",
+        "status": "RECRUITING",
+        "phase": "PHASE3",
+        "conditions": "Non-small Cell Lung Cancer (NSCLC)",
+        "last_update": "",
+        "start_date": "2026-03-16",
+        "url": "https://clinicaltrials.gov/study/NCT07361497"
+      },
+      {
+        "nct_id": "NCT07649421",
+        "title": "PSMA PET/CT-Guided SBRT Plus Darolutamide in mHSPC",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "Metastatic Hormone-Sensitive Prostate Cancer (mHSPC)",
+        "last_update": "",
+        "start_date": "2026-09-15",
+        "url": "https://clinicaltrials.gov/study/NCT07649421"
+      },
+      {
+        "nct_id": "NCT06485232",
+        "title": "Universal CAR-T Cells in Patients with Refractory Autoimmune Diseases of the Nervous System.",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "EARLY_PHASE1",
+        "conditions": "Neuromyelitis Optica Spectrum Disorders, Myasthenia Gravis, Generalized, Multiple Sclerosis, Chronic Inflammatory Demyelinating Polyradiculoneuropathy",
+        "last_update": "",
+        "start_date": "2025-02-28",
+        "url": "https://clinicaltrials.gov/study/NCT06485232"
+      },
+      {
+        "nct_id": "NCT07141693",
+        "title": "Renal Oximetry-Guided Anesthesia With Near-Infrared Spectroscopy for Improved Postoperative Outcomes",
+        "status": "COMPLETED",
+        "phase": "PHASE1",
+        "conditions": "Acute Kidney Injury",
+        "last_update": "",
+        "start_date": "2025-09-01",
+        "url": "https://clinicaltrials.gov/study/NCT07141693"
+      },
+      {
+        "nct_id": "NCT05976620",
+        "title": "Clinical Study of 18F-FAPI-RGD in Breast Tumors",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "Breast Tumors",
+        "last_update": "",
+        "start_date": "2023-06-20",
+        "url": "https://clinicaltrials.gov/study/NCT05976620"
+      },
+      {
+        "nct_id": "NCT06030804",
+        "title": "Perioperative Dexmedetomidine and Long-term Survival After Cancer Surgery",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Elderly, Cancer Surgery, Dexmedetomidine, Long-Term Survivors",
+        "last_update": "",
+        "start_date": "2023-09-12",
+        "url": "https://clinicaltrials.gov/study/NCT06030804"
       },
       {
         "nct_id": "NCT03009643",
@@ -543,84 +555,64 @@
         "url": "https://clinicaltrials.gov/study/NCT03009643"
       },
       {
-        "nct_id": "NCT05560308",
-        "title": "Phase II Clinical Study of T-DM1 and Pyrotinib Maleate in Patients With HER2-positive Metastatic Breast Cancer Who Had Progressed on TKI Therapy",
+        "nct_id": "NCT02062515",
+        "title": "Icotinib in Advanced Non-small Cell Lung Cancer (NSCLC) With Hepatic Insufficiency",
         "status": "UNKNOWN",
-        "phase": "NA",
-        "conditions": "HER2+ Advanced Breast Cancer Patients Progressing on TKI Therapy",
+        "phase": "PHASE2",
+        "conditions": "Non-small Cell Lung Cancer",
         "last_update": "",
-        "start_date": "2022-09-30",
-        "url": "https://clinicaltrials.gov/study/NCT05560308"
+        "start_date": "2014-02",
+        "url": "https://clinicaltrials.gov/study/NCT02062515"
       },
       {
-        "nct_id": "NCT07015138",
-        "title": "Comprehensive Versus Primary Tumor Radiotherapy in Oligometastatic Prostate Cancer",
+        "nct_id": "NCT03236636",
+        "title": "The Phase III Study of Icaritin Versus HUACHANSU PIAN in Hepatocellular Carcinoma Subjects",
+        "status": "UNKNOWN",
+        "phase": "PHASE3",
+        "conditions": "Advanced HBV-Related Hepatocellular Carcinoma (HCC)",
+        "last_update": "",
+        "start_date": "2017-09-08",
+        "url": "https://clinicaltrials.gov/study/NCT03236636"
+      },
+      {
+        "nct_id": "NCT02923830",
+        "title": "Maintaining Patency in BioFlo Implanted Port Catheters With Saline Only Flushes",
+        "status": "TERMINATED",
+        "phase": "PHASE4",
+        "conditions": "Obstruction; Catheter, Infusion Catheter (Vascular), Catheter; Complications (Indwelling Catheter)",
+        "last_update": "",
+        "start_date": "2016-04",
+        "url": "https://clinicaltrials.gov/study/NCT02923830"
+      },
+      {
+        "nct_id": "NCT06183892",
+        "title": "Prospective, Multicenter Clinical Study of Prolonged-release Tacrolimus in Stable Pediatric Liver Transplant Recipients",
         "status": "RECRUITING",
         "phase": "NA",
-        "conditions": "Prostate Cancer, Oligometastatic Prostate Cancer",
+        "conditions": "Liver Transplant",
         "last_update": "",
-        "start_date": "2025-06-01",
-        "url": "https://clinicaltrials.gov/study/NCT07015138"
+        "start_date": "2024-03-04",
+        "url": "https://clinicaltrials.gov/study/NCT06183892"
       },
       {
-        "nct_id": "NCT00674076",
-        "title": "Clinical Application of Ultrasound in Obstructive Sleep Apnea",
-        "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Obstructive Sleep Apnea",
-        "last_update": "",
-        "start_date": "2008-03",
-        "url": "https://clinicaltrials.gov/study/NCT00674076"
-      },
-      {
-        "nct_id": "NCT07774728",
-        "title": "Hearing Intervention Effects on Brain and Language Development in Children With Bilateral Mild Hearing Loss",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "NA",
-        "conditions": "Hearing Loss, Bilateral",
-        "last_update": "",
-        "start_date": "2026-11-15",
-        "url": "https://clinicaltrials.gov/study/NCT07774728"
-      },
-      {
-        "nct_id": "NCT03578211",
-        "title": "Impact of Decision Aids on Bariatric Surgery Choice",
+        "nct_id": "NCT05980520",
+        "title": "Study on the Treatment of Taurine in Children With Autism",
         "status": "COMPLETED",
         "phase": "NA",
-        "conditions": "Obesity, Morbid",
+        "conditions": "Autism Spectrum Disorder",
         "last_update": "",
-        "start_date": "2018-05-01",
-        "url": "https://clinicaltrials.gov/study/NCT03578211"
+        "start_date": "2023-08-18",
+        "url": "https://clinicaltrials.gov/study/NCT05980520"
       },
       {
-        "nct_id": "NCT07093658",
-        "title": "High vs Low Fall Injuries in Asia: 7-Year Multicenter Study",
-        "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Fall Injury, Trauma",
-        "last_update": "",
-        "start_date": "2016-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT07093658"
-      },
-      {
-        "nct_id": "NCT06583447",
-        "title": "Time Restricted Eating in Childhood Obesity (TRECO)",
+        "nct_id": "NCT07168720",
+        "title": "The Study is Being Conducted to Evaluate the Efficacy and Safety of Dexmedetomidine Hydrochloride Microneedles for Preoperative Sedation in Children",
         "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Childhood Obesity",
+        "phase": "PHASE2",
+        "conditions": "Preoperative Sedation",
         "last_update": "",
-        "start_date": "2024-09-28",
-        "url": "https://clinicaltrials.gov/study/NCT06583447"
-      },
-      {
-        "nct_id": "NCT06986538",
-        "title": "Extent of Lymph Node Dissection for Advanced Right-Sided Colon Cance",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "NA",
-        "conditions": "Advanced Right-sided Colon Cancer, the Extent of Lymph Node Dissection",
-        "last_update": "",
-        "start_date": "2025-06-01",
-        "url": "https://clinicaltrials.gov/study/NCT06986538"
+        "start_date": "2025-08-29",
+        "url": "https://clinicaltrials.gov/study/NCT07168720"
       }
     ],
     "detected_triggers": [
@@ -651,6 +643,22 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
+        "title": "Icotinib in Advanced Non-small Cell Lung Cancer (NSCLC) With Hepatic Insufficiency",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
+        "source": "NCT02062515",
+        "date": "2014-02"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Maintaining Patency in BioFlo Implanted Port Catheters With Saline Only Flushes",
+        "reason": "Studienregister-Treffer: TERMINATED PHASE4",
+        "source": "NCT02923830",
+        "date": "2016-04"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
         "title": "Salvage Treatment of Inhaled Nitric Oxide in Patients With Refractory Hypoxemia After Aortic Surgery",
         "reason": "Studienregister-Treffer: UNKNOWN NA",
         "source": "NCT03009643",
@@ -659,74 +667,82 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Impact of Decision Aids on Bariatric Surgery Choice",
+        "title": "The Phase III Study of Icaritin Versus HUACHANSU PIAN in Hepatocellular Carcinoma Subjects",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE3",
+        "source": "NCT03236636",
+        "date": "2017-09-08"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Sintilimab in Combination With R-CHOP in Patients With Treatment-naive EBV-positive DLBCL, NOS",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
+        "source": "NCT04181489",
+        "date": "2019-01-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Study on the Treatment of Taurine in Children With Autism",
         "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT03578211",
-        "date": "2018-05-01"
+        "source": "NCT05980520",
+        "date": "2023-08-18"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Anesthesia for Loop Electrosurgical Excision Procedure (LEEP).",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE4",
-        "source": "NCT06574945",
-        "date": "2022-01-07"
+        "title": "Perioperative Dexmedetomidine and Long-term Survival After Cancer Surgery",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT06030804",
+        "date": "2023-09-12"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Phase II Clinical Study of T-DM1 and Pyrotinib Maleate in Patients With HER2-positive Metastatic Breast Cancer Who Had Progressed on TKI Therapy",
+        "title": "Prospective, Multicenter Clinical Study of Prolonged-release Tacrolimus in Stable Pediatric Liver Transplant Recipients",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT06183892",
+        "date": "2024-03-04"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "UCMSCs Combined With Standard Therapy for the Treatment of Newly Diagnosed Type 1 Diabetes",
         "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT05560308",
-        "date": "2022-09-30"
+        "source": "NCT06407297",
+        "date": "2024-05-23"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Time Restricted Eating in Childhood Obesity (TRECO)",
-        "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT06583447",
-        "date": "2024-09-28"
+        "title": "Universal CAR-T Cells in Patients with Refractory Autoimmune Diseases of the Nervous System.",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING EARLY_PHASE1",
+        "source": "NCT06485232",
+        "date": "2025-02-28"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Robotic Gastrectomy for Locally Advanced Gastric Cancer After Neoadjuvant Therapy",
+        "title": "The Study is Being Conducted to Evaluate the Efficacy and Safety of Dexmedetomidine Hydrochloride Microneedles for Preoperative Sedation in Children",
         "reason": "Studienregister-Treffer: RECRUITING PHASE2",
-        "source": "NCT06895447",
-        "date": "2024-11-14"
+        "source": "NCT07168720",
+        "date": "2025-08-29"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Comprehensive Versus Primary Tumor Radiotherapy in Oligometastatic Prostate Cancer",
-        "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT07015138",
-        "date": "2025-06-01"
+        "title": "Renal Oximetry-Guided Anesthesia With Near-Infrared Spectroscopy for Improved Postoperative Outcomes",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE1",
+        "source": "NCT07141693",
+        "date": "2025-09-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Extent of Lymph Node Dissection for Advanced Right-Sided Colon Cance",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
-        "source": "NCT06986538",
-        "date": "2025-06-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "TQB2922 and TAS-102 Tablets for Injection With or Without Bevacizumab in Chemotherapy-failed RAS/BRAF Wild-type Advanced Colorectal Cancer",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE1, PHASE2",
-        "source": "NCT07044908",
-        "date": "2025-07-30"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "The Efficacy of Sequential Treatment With Bevacizumab Combined With Atezolizumab in Advanced Liver Cancer With MASLD",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE2, PHASE3",
-        "source": "NCT07285850",
-        "date": "2025-10-20"
+        "title": "A Study to Evaluate Pumitamig Versus Durvalumab Following Concurrent Chemoradiation Therapy in Participants With Unresectable Stage III Non-small Cell Lung Cancer (NSCLC) (ROSETTA Lung-201)",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
+        "source": "NCT07361497",
+        "date": "2026-03-16"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -785,14 +801,6 @@
         "date": "2026-06-24"
       },
       {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "The Effect of Esketamine on Postoperative Cognitive Function in Elderly Patients Undergoing Oral and Maxillofacial Surgery",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
-        "source": "NCT07665099",
-        "date": "2026-07-01"
-      },
-      {
         "type": "SEC · Finanzbericht",
         "level": "medium",
         "title": "6-K · 2026-07-06",
@@ -809,6 +817,14 @@
         "date": "2026-07-13"
       },
       {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "PSMA PET/CT-Guided SBRT Plus Darolutamide in mHSPC",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
+        "source": "NCT07649421",
+        "date": "2026-09-15"
+      },
+      {
         "type": "SEC · Finanzbericht",
         "level": "medium",
         "title": "20-F · 2026-09-30",
@@ -818,35 +834,11 @@
       },
       {
         "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Hearing Intervention Effects on Brain and Language Development in Children With Bilateral Mild Hearing Loss",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
-        "source": "NCT07774728",
-        "date": "2026-11-15"
-      },
-      {
-        "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Clinical Application of Ultrasound in Obstructive Sleep Apnea",
+        "title": "Clinical Study of 18F-FAPI-RGD in Breast Tumors",
         "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT00674076",
-        "date": "2008-03"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "High vs Low Fall Injuries in Asia: 7-Year Multicenter Study",
-        "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT07093658",
-        "date": "2016-01-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "The Utility of Thromboelastography in Traumatic Brain Injury",
-        "reason": "Studienregister-Treffer: RECRUITING ",
-        "source": "NCT04524637",
-        "date": "2018-09-01"
+        "source": "NCT05976620",
+        "date": "2023-06-20"
       },
       {
         "type": "SEC Filing",
