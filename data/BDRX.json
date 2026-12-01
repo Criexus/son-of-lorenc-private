@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$2.19",
-      "note": "Auto-Update: 16.8% vs. vorheriger Schlusskurs",
+      "value": "$2.11",
+      "note": "Auto-Update: 7.65% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -191,15 +191,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-01T00:51:28Z",
+    "last_update_utc": "2026-12-01T16:48:23Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 2.19,
-      "previousClose": 1.875,
-      "change": 0.315,
-      "changePercent": 16.8,
-      "regularMarketTime": "2026-11-30T21:00:00Z",
+      "regularMarketPrice": 2.11,
+      "previousClose": 1.96,
+      "change": 0.15,
+      "changePercent": 7.65,
+      "regularMarketTime": "2026-12-01T16:42:29Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -293,112 +293,36 @@
       {
         "t": "2026-11-30T14:30:00Z",
         "price": 2.19
+      },
+      {
+        "t": "2026-12-01T14:30:00Z",
+        "price": 2.11
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-11-30T14:30:00Z",
-        "price": 2.25
+        "t": "2026-12-01T14:35:00Z",
+        "price": 2.0501
       },
       {
-        "t": "2026-11-30T14:35:00Z",
-        "price": 2.22
+        "t": "2026-12-01T14:40:00Z",
+        "price": 2.03
       },
       {
-        "t": "2026-11-30T14:45:00Z",
-        "price": 2.21
+        "t": "2026-12-01T14:45:00Z",
+        "price": 2.1599
       },
       {
-        "t": "2026-11-30T14:50:00Z",
-        "price": 2.21
+        "t": "2026-12-01T15:00:00Z",
+        "price": 2.01
       },
       {
-        "t": "2026-11-30T14:55:00Z",
-        "price": 2.305
+        "t": "2026-12-01T16:35:00Z",
+        "price": 2.15
       },
       {
-        "t": "2026-11-30T15:15:00Z",
-        "price": 2.255
-      },
-      {
-        "t": "2026-11-30T15:20:00Z",
-        "price": 2.3
-      },
-      {
-        "t": "2026-11-30T16:15:00Z",
-        "price": 2.2
-      },
-      {
-        "t": "2026-11-30T16:45:00Z",
-        "price": 2.255
-      },
-      {
-        "t": "2026-11-30T17:05:00Z",
-        "price": 2.2
-      },
-      {
-        "t": "2026-11-30T17:10:00Z",
-        "price": 2.2004
-      },
-      {
-        "t": "2026-11-30T17:15:00Z",
-        "price": 2.2
-      },
-      {
-        "t": "2026-11-30T17:20:00Z",
-        "price": 2.2399
-      },
-      {
-        "t": "2026-11-30T17:35:00Z",
-        "price": 2.13
-      },
-      {
-        "t": "2026-11-30T17:40:00Z",
-        "price": 2.1407
-      },
-      {
-        "t": "2026-11-30T18:05:00Z",
-        "price": 2.14
-      },
-      {
-        "t": "2026-11-30T18:10:00Z",
-        "price": 2.14
-      },
-      {
-        "t": "2026-11-30T18:35:00Z",
-        "price": 2.17
-      },
-      {
-        "t": "2026-11-30T18:55:00Z",
-        "price": 2.137
-      },
-      {
-        "t": "2026-11-30T19:05:00Z",
+        "t": "2026-12-01T16:42:29Z",
         "price": 2.11
-      },
-      {
-        "t": "2026-11-30T19:10:00Z",
-        "price": 2.14
-      },
-      {
-        "t": "2026-11-30T19:15:00Z",
-        "price": 2.14
-      },
-      {
-        "t": "2026-11-30T19:20:00Z",
-        "price": 2.14
-      },
-      {
-        "t": "2026-11-30T19:55:00Z",
-        "price": 2.18
-      },
-      {
-        "t": "2026-11-30T20:45:00Z",
-        "price": 2.19
-      },
-      {
-        "t": "2026-11-30T21:00:00Z",
-        "price": 2.19
       }
     ],
     "price_history_range": "1mo",
@@ -548,16 +472,6 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT06950385",
-        "title": "Phase 3 Trial of eRapa in Patients With Familial Adenomatous Polyposis",
-        "status": "RECRUITING",
-        "phase": "PHASE3",
-        "conditions": "Familial Adenomatous Polyposis (FAP)",
-        "last_update": "",
-        "start_date": "2025-07-18",
-        "url": "https://clinicaltrials.gov/study/NCT06950385"
-      },
-      {
         "nct_id": "NCT04230499",
         "title": "Trial of eRapa to Prevent Progression in Familial Adenomatous Polyposis Patients Under Active Surveillance",
         "status": "COMPLETED",
@@ -568,14 +482,14 @@
         "url": "https://clinicaltrials.gov/study/NCT04230499"
       },
       {
-        "nct_id": "NCT07689942",
-        "title": "Expanded Access to 0.5 mg eRapa for Familial Adenomatous Polyposis",
-        "status": "AVAILABLE",
-        "phase": "",
+        "nct_id": "NCT06950385",
+        "title": "Phase 3 Trial of eRapa in Patients With Familial Adenomatous Polyposis",
+        "status": "RECRUITING",
+        "phase": "PHASE3",
         "conditions": "Familial Adenomatous Polyposis (FAP)",
         "last_update": "",
-        "start_date": "",
-        "url": "https://clinicaltrials.gov/study/NCT07689942"
+        "start_date": "2025-07-18",
+        "url": "https://clinicaltrials.gov/study/NCT06950385"
       },
       {
         "nct_id": "NCT05324501",
@@ -586,6 +500,16 @@
         "last_update": "",
         "start_date": "2022-10-19",
         "url": "https://clinicaltrials.gov/study/NCT05324501"
+      },
+      {
+        "nct_id": "NCT07689942",
+        "title": "Expanded Access to 0.5 mg eRapa for Familial Adenomatous Polyposis",
+        "status": "AVAILABLE",
+        "phase": "",
+        "conditions": "Familial Adenomatous Polyposis (FAP)",
+        "last_update": "",
+        "start_date": "",
+        "url": "https://clinicaltrials.gov/study/NCT07689942"
       }
     ],
     "detected_triggers": [
