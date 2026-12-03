@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$2.05",
-      "note": "Auto-Update: 4.59% vs. vorheriger Schlusskurs",
+      "value": "$2.19",
+      "note": "Auto-Update: -6.01% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -191,15 +191,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-02T14:13:11Z",
+    "last_update_utc": "2026-12-03T16:43:11Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 2.05,
-      "previousClose": 1.96,
-      "change": 0.09,
-      "changePercent": 4.59,
-      "regularMarketTime": "2026-12-01T21:00:00Z",
+      "regularMarketPrice": 2.19,
+      "previousClose": 2.33,
+      "change": -0.14,
+      "changePercent": -6.01,
+      "regularMarketTime": "2026-12-03T16:07:46Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -214,10 +214,6 @@
       "fiftyTwoWeekRange": "1.85 – 357.6"
     },
     "price_history": [
-      {
-        "t": "2026-11-02T14:30:00Z",
-        "price": 2.8
-      },
       {
         "t": "2026-11-03T14:30:00Z",
         "price": 2.82
@@ -297,60 +293,32 @@
       {
         "t": "2026-12-01T14:30:00Z",
         "price": 2.05
+      },
+      {
+        "t": "2026-12-02T14:30:00Z",
+        "price": 2.28
+      },
+      {
+        "t": "2026-12-03T14:30:00Z",
+        "price": 2.19
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-01T14:35:00Z",
-        "price": 2.0501
+        "t": "2026-12-03T14:35:00Z",
+        "price": 2.1016
       },
       {
-        "t": "2026-12-01T14:40:00Z",
-        "price": 2.03
+        "t": "2026-12-03T15:40:00Z",
+        "price": 2.101
       },
       {
-        "t": "2026-12-01T14:45:00Z",
-        "price": 2.1599
+        "t": "2026-12-03T15:55:00Z",
+        "price": 2.19
       },
       {
-        "t": "2026-12-01T15:00:00Z",
-        "price": 2.01
-      },
-      {
-        "t": "2026-12-01T16:35:00Z",
-        "price": 2.15
-      },
-      {
-        "t": "2026-12-01T16:40:00Z",
-        "price": 2.11
-      },
-      {
-        "t": "2026-12-01T16:50:00Z",
-        "price": 2.15
-      },
-      {
-        "t": "2026-12-01T16:55:00Z",
-        "price": 2.13
-      },
-      {
-        "t": "2026-12-01T17:00:00Z",
-        "price": 2.1
-      },
-      {
-        "t": "2026-12-01T17:10:00Z",
-        "price": 2.12
-      },
-      {
-        "t": "2026-12-01T17:30:00Z",
-        "price": 2.16
-      },
-      {
-        "t": "2026-12-01T20:55:00Z",
-        "price": 2.065
-      },
-      {
-        "t": "2026-12-01T21:00:00Z",
-        "price": 2.05
+        "t": "2026-12-03T16:07:46Z",
+        "price": 2.19
       }
     ],
     "price_history_range": "1mo",
@@ -510,16 +478,6 @@
         "url": "https://clinicaltrials.gov/study/NCT05324501"
       },
       {
-        "nct_id": "NCT07689942",
-        "title": "Expanded Access to 0.5 mg eRapa for Familial Adenomatous Polyposis",
-        "status": "AVAILABLE",
-        "phase": "",
-        "conditions": "Familial Adenomatous Polyposis (FAP)",
-        "last_update": "",
-        "start_date": "",
-        "url": "https://clinicaltrials.gov/study/NCT07689942"
-      },
-      {
         "nct_id": "NCT06950385",
         "title": "Phase 3 Trial of eRapa in Patients With Familial Adenomatous Polyposis",
         "status": "RECRUITING",
@@ -528,6 +486,16 @@
         "last_update": "",
         "start_date": "2025-07-18",
         "url": "https://clinicaltrials.gov/study/NCT06950385"
+      },
+      {
+        "nct_id": "NCT07689942",
+        "title": "Expanded Access to 0.5 mg eRapa for Familial Adenomatous Polyposis",
+        "status": "AVAILABLE",
+        "phase": "",
+        "conditions": "Familial Adenomatous Polyposis (FAP)",
+        "last_update": "",
+        "start_date": "",
+        "url": "https://clinicaltrials.gov/study/NCT07689942"
       },
       {
         "nct_id": "NCT04230499",
