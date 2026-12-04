@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$2.19",
-      "note": "Auto-Update: -6.01% vs. vorheriger Schlusskurs",
+      "value": "$2.25",
+      "note": "Auto-Update: -3.43% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -191,15 +191,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-03T16:43:11Z",
+    "last_update_utc": "2026-12-04T09:03:36Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 2.19,
+      "regularMarketPrice": 2.25,
       "previousClose": 2.33,
-      "change": -0.14,
-      "changePercent": -6.01,
-      "regularMarketTime": "2026-12-03T16:07:46Z",
+      "change": -0.08,
+      "changePercent": -3.43,
+      "regularMarketTime": "2026-12-03T21:00:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -214,10 +214,6 @@
       "fiftyTwoWeekRange": "1.85 – 357.6"
     },
     "price_history": [
-      {
-        "t": "2026-11-03T14:30:00Z",
-        "price": 2.82
-      },
       {
         "t": "2026-11-04T14:30:00Z",
         "price": 2.69
@@ -300,7 +296,7 @@
       },
       {
         "t": "2026-12-03T14:30:00Z",
-        "price": 2.19
+        "price": 2.25
       }
     ],
     "price_history_1d": [
@@ -317,8 +313,44 @@
         "price": 2.19
       },
       {
-        "t": "2026-12-03T16:07:46Z",
+        "t": "2026-12-03T16:05:00Z",
         "price": 2.19
+      },
+      {
+        "t": "2026-12-03T16:50:00Z",
+        "price": 2.17
+      },
+      {
+        "t": "2026-12-03T17:00:00Z",
+        "price": 2.17
+      },
+      {
+        "t": "2026-12-03T17:20:00Z",
+        "price": 2.1514
+      },
+      {
+        "t": "2026-12-03T17:45:00Z",
+        "price": 2.23
+      },
+      {
+        "t": "2026-12-03T18:55:00Z",
+        "price": 2.1
+      },
+      {
+        "t": "2026-12-03T19:40:00Z",
+        "price": 2.1201
+      },
+      {
+        "t": "2026-12-03T19:55:00Z",
+        "price": 2.21
+      },
+      {
+        "t": "2026-12-03T20:55:00Z",
+        "price": 2.25
+      },
+      {
+        "t": "2026-12-03T21:00:00Z",
+        "price": 2.25
       }
     ],
     "price_history_range": "1mo",
