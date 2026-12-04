@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$44.58",
-      "note": "Auto-Update: 2.02% vs. vorheriger Schlusskurs",
+      "value": "$44.55",
+      "note": "Auto-Update: 1.95% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -135,15 +135,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-04T09:04:53Z",
+    "last_update_utc": "2026-12-04T18:13:08Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 44.577,
+      "regularMarketPrice": 44.545,
       "previousClose": 43.694,
-      "change": 0.883,
-      "changePercent": 2.02,
-      "regularMarketTime": "2026-12-04T08:05:41Z",
+      "change": 0.851,
+      "changePercent": 1.95,
+      "regularMarketTime": "2026-12-04T16:36:14Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -243,8 +243,12 @@
         "price": 44.815
       },
       {
+        "t": "2026-12-03T08:00:00Z",
+        "price": 44.953
+      },
+      {
         "t": "2026-12-04T08:00:00Z",
-        "price": 44.577
+        "price": 44.545
       }
     ],
     "price_history_1d": [
@@ -253,8 +257,88 @@
         "price": 44.577
       },
       {
-        "t": "2026-12-04T08:05:41Z",
-        "price": 44.577
+        "t": "2026-12-04T09:40:00Z",
+        "price": 44.655
+      },
+      {
+        "t": "2026-12-04T11:35:00Z",
+        "price": 44.804
+      },
+      {
+        "t": "2026-12-04T12:10:00Z",
+        "price": 44.835
+      },
+      {
+        "t": "2026-12-04T12:35:00Z",
+        "price": 44.832
+      },
+      {
+        "t": "2026-12-04T12:40:00Z",
+        "price": 44.839
+      },
+      {
+        "t": "2026-12-04T12:55:00Z",
+        "price": 44.83
+      },
+      {
+        "t": "2026-12-04T13:25:00Z",
+        "price": 44.816
+      },
+      {
+        "t": "2026-12-04T13:35:00Z",
+        "price": 44.723
+      },
+      {
+        "t": "2026-12-04T14:05:00Z",
+        "price": 44.771
+      },
+      {
+        "t": "2026-12-04T14:10:00Z",
+        "price": 44.774
+      },
+      {
+        "t": "2026-12-04T14:40:00Z",
+        "price": 44.71
+      },
+      {
+        "t": "2026-12-04T14:45:00Z",
+        "price": 44.651
+      },
+      {
+        "t": "2026-12-04T14:50:00Z",
+        "price": 44.601
+      },
+      {
+        "t": "2026-12-04T14:55:00Z",
+        "price": 44.664
+      },
+      {
+        "t": "2026-12-04T15:05:00Z",
+        "price": 44.488
+      },
+      {
+        "t": "2026-12-04T15:10:00Z",
+        "price": 44.469
+      },
+      {
+        "t": "2026-12-04T15:20:00Z",
+        "price": 44.488
+      },
+      {
+        "t": "2026-12-04T15:50:00Z",
+        "price": 44.529
+      },
+      {
+        "t": "2026-12-04T16:05:00Z",
+        "price": 44.452
+      },
+      {
+        "t": "2026-12-04T16:25:00Z",
+        "price": 44.511
+      },
+      {
+        "t": "2026-12-04T16:30:00Z",
+        "price": 44.545
       }
     ],
     "price_history_range": "1mo",

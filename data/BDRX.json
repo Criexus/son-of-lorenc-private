@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$2.25",
-      "note": "Auto-Update: -3.43% vs. vorheriger Schlusskurs",
+      "value": "$2.66",
+      "note": "Auto-Update: 18.12% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -191,15 +191,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-04T09:03:36Z",
+    "last_update_utc": "2026-12-04T18:11:47Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 2.25,
-      "previousClose": 2.33,
-      "change": -0.08,
-      "changePercent": -3.43,
-      "regularMarketTime": "2026-12-03T21:00:00Z",
+      "regularMarketPrice": 2.66,
+      "previousClose": 2.252,
+      "change": 0.408,
+      "changePercent": 18.12,
+      "regularMarketTime": "2026-12-04T18:09:55Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -297,60 +297,168 @@
       {
         "t": "2026-12-03T14:30:00Z",
         "price": 2.25
+      },
+      {
+        "t": "2026-12-04T14:30:00Z",
+        "price": 2.66
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-03T14:35:00Z",
-        "price": 2.1016
+        "t": "2026-12-04T14:30:00Z",
+        "price": 2.2746
       },
       {
-        "t": "2026-12-03T15:40:00Z",
-        "price": 2.101
+        "t": "2026-12-04T14:35:00Z",
+        "price": 2.35
       },
       {
-        "t": "2026-12-03T15:55:00Z",
-        "price": 2.19
+        "t": "2026-12-04T14:40:00Z",
+        "price": 2.3001
       },
       {
-        "t": "2026-12-03T16:05:00Z",
-        "price": 2.19
+        "t": "2026-12-04T14:50:00Z",
+        "price": 2.3
       },
       {
-        "t": "2026-12-03T16:50:00Z",
-        "price": 2.17
+        "t": "2026-12-04T14:55:00Z",
+        "price": 2.31
       },
       {
-        "t": "2026-12-03T17:00:00Z",
-        "price": 2.17
+        "t": "2026-12-04T15:00:00Z",
+        "price": 2.39
       },
       {
-        "t": "2026-12-03T17:20:00Z",
-        "price": 2.1514
+        "t": "2026-12-04T15:05:00Z",
+        "price": 2.345
       },
       {
-        "t": "2026-12-03T17:45:00Z",
-        "price": 2.23
+        "t": "2026-12-04T15:10:00Z",
+        "price": 2.3033
       },
       {
-        "t": "2026-12-03T18:55:00Z",
-        "price": 2.1
+        "t": "2026-12-04T15:15:00Z",
+        "price": 2.355
       },
       {
-        "t": "2026-12-03T19:40:00Z",
-        "price": 2.1201
+        "t": "2026-12-04T15:30:00Z",
+        "price": 2.39
       },
       {
-        "t": "2026-12-03T19:55:00Z",
-        "price": 2.21
+        "t": "2026-12-04T15:35:00Z",
+        "price": 2.35
       },
       {
-        "t": "2026-12-03T20:55:00Z",
-        "price": 2.25
+        "t": "2026-12-04T15:40:00Z",
+        "price": 2.35
       },
       {
-        "t": "2026-12-03T21:00:00Z",
-        "price": 2.25
+        "t": "2026-12-04T15:50:00Z",
+        "price": 2.37
+      },
+      {
+        "t": "2026-12-04T15:55:00Z",
+        "price": 2.35
+      },
+      {
+        "t": "2026-12-04T16:00:00Z",
+        "price": 2.3505
+      },
+      {
+        "t": "2026-12-04T16:10:00Z",
+        "price": 2.4
+      },
+      {
+        "t": "2026-12-04T16:15:00Z",
+        "price": 2.45
+      },
+      {
+        "t": "2026-12-04T16:20:00Z",
+        "price": 2.54
+      },
+      {
+        "t": "2026-12-04T16:25:00Z",
+        "price": 2.514
+      },
+      {
+        "t": "2026-12-04T16:30:00Z",
+        "price": 2.4504
+      },
+      {
+        "t": "2026-12-04T16:35:00Z",
+        "price": 2.5054
+      },
+      {
+        "t": "2026-12-04T16:40:00Z",
+        "price": 2.475
+      },
+      {
+        "t": "2026-12-04T16:45:00Z",
+        "price": 2.485
+      },
+      {
+        "t": "2026-12-04T16:55:00Z",
+        "price": 2.5
+      },
+      {
+        "t": "2026-12-04T17:00:00Z",
+        "price": 2.54
+      },
+      {
+        "t": "2026-12-04T17:05:00Z",
+        "price": 2.6751
+      },
+      {
+        "t": "2026-12-04T17:10:00Z",
+        "price": 2.655
+      },
+      {
+        "t": "2026-12-04T17:15:00Z",
+        "price": 2.9398
+      },
+      {
+        "t": "2026-12-04T17:20:00Z",
+        "price": 2.7501
+      },
+      {
+        "t": "2026-12-04T17:25:00Z",
+        "price": 2.7
+      },
+      {
+        "t": "2026-12-04T17:30:00Z",
+        "price": 2.65
+      },
+      {
+        "t": "2026-12-04T17:35:00Z",
+        "price": 2.78
+      },
+      {
+        "t": "2026-12-04T17:40:00Z",
+        "price": 2.7582
+      },
+      {
+        "t": "2026-12-04T17:45:00Z",
+        "price": 2.78
+      },
+      {
+        "t": "2026-12-04T17:50:00Z",
+        "price": 2.7
+      },
+      {
+        "t": "2026-12-04T17:55:00Z",
+        "price": 2.7106
+      },
+      {
+        "t": "2026-12-04T18:00:00Z",
+        "price": 2.74
+      },
+      {
+        "t": "2026-12-04T18:05:00Z",
+        "price": 2.72
+      },
+      {
+        "t": "2026-12-04T18:09:55Z",
+        "price": 2.66
       }
     ],
     "price_history_range": "1mo",
@@ -500,16 +608,6 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT05324501",
-        "title": "A Study of Intra-tumoral Administered MTX110 in Patients With Recurrent Glioblastoma",
-        "status": "TERMINATED",
-        "phase": "PHASE1",
-        "conditions": "Recurrent Glioblastoma",
-        "last_update": "",
-        "start_date": "2022-10-19",
-        "url": "https://clinicaltrials.gov/study/NCT05324501"
-      },
-      {
         "nct_id": "NCT06950385",
         "title": "Phase 3 Trial of eRapa in Patients With Familial Adenomatous Polyposis",
         "status": "RECRUITING",
@@ -538,6 +636,16 @@
         "last_update": "",
         "start_date": "2021-01-18",
         "url": "https://clinicaltrials.gov/study/NCT04230499"
+      },
+      {
+        "nct_id": "NCT05324501",
+        "title": "A Study of Intra-tumoral Administered MTX110 in Patients With Recurrent Glioblastoma",
+        "status": "TERMINATED",
+        "phase": "PHASE1",
+        "conditions": "Recurrent Glioblastoma",
+        "last_update": "",
+        "start_date": "2022-10-19",
+        "url": "https://clinicaltrials.gov/study/NCT05324501"
       }
     ],
     "detected_triggers": [
