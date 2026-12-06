@@ -308,7 +308,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-06T07:54:43Z",
+    "last_update_utc": "2026-12-06T16:41:16Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -579,7 +579,7 @@
       },
       {
         "t": "2026-12-04T17:50:00Z",
-        "price": 1.805
+        "price": 1.8
       },
       {
         "t": "2026-12-04T17:55:00Z",
@@ -734,6 +734,22 @@
     "price_history_1d_range": "1d/5m",
     "news": [
       {
+        "title": "Altimmune-Aktie: Citizens bestätigt Kaufempfehlung nach überzeugenden Pemvidutide-Daten - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORlNZcllkaUJEZ1paSFhMYWNvc2Z2MlIzdnJlSmQtbnZoZXdRZFZPQk1DbnRmYmRvLXJ2THp0VVBoSlRjZHNxMFhmbklQaVZEZ00tMjltVURCZnFqYXNVcE1saDVybWhCNl9rWmJzWGdUak85R29fREZwSU5KcFRXOGpMRXdQcmREVi1Jc0h2OW56VGNOS3ZERkVJR2lVOXBOY1B4NU5tMFFyZktUZTE0Zmh6djh5R2p5aS1TWFU3NHJmMnFQQ20tb2xTWEJ2UnJlNndGVWZ2cXdrblk?oc=5",
+        "published_at": "2026-11-13T08:00:00Z",
+        "source": "Investing.com Deutsch",
+        "query": "ALT pemvidutide phase 2 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 13
+      },
+      {
         "title": "Altimmune: Pemvidutid senkte Zahl der Tage mit starkem Alkoholkonsum in Phase-2-Studie gegenüber Placebo um 1,45 pro Woche - Vinetur",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeEY5QjRFTEE5M0hnZEpuaHRBaEh1N0piUGQ3aEljYzhOcUNScVhHQ2RHcGQybV92bXJsT3RYTWJrQWNBby1fUDJFZDJLZkhETFpNTlZ4OGNOVWt1bjdwSEgtakdhOEdmeXJPeDBWU252aGhjMmxOa1RoYkdCZ2oxNzl3eGxGVkx2Mnd2QmV3SjZVaWlKTklwamJYT3lMenhoUl8zT2ptaU1kay1rZ3lnTFloelBVVWZCNFRwaXNxaENfdUY3bnBtSHVsLXBHUEhaM19VRXFmYm9OYjBKeHlN0gHkAUFVX3lxTFBYVUFTTi1oblB0MTlXeHd3MDBPcVUzTFBEblhoRXIwU0xpcnVTTG16cTE4bi12N3c2OTJWQ2lReDk3cUkweGgzdlNiLWxJMlo1eGVISGhQaE03aHlOcjctdy1Hdi1rUGpjWDVEeVlwN2FhWmdJcGRtZWJUako3c0ViSmNETWFmQUpVT2pMWWNBTTc0UlNfWXNHd1B4M2JjeFhLQXpoOUN3eEdVU0V2QlYtOTVrZHo2TEViV2kzaHUwWUlOMlVjTW9Zd05GSG1kQTZ4VVNJQlk2eDgtcC1EM01FeHFleA?oc=5",
         "published_at": "2026-11-10T08:00:00Z",
@@ -844,22 +860,6 @@
         "watch": "Primären Endpunkt, Sicherheitsprofil, Patientenzahl, Phase und nächsten Meilenstein prüfen.",
         "summary": "Trigger erkannt: Studienphase / Readout. Einordnung: Studien- und Readout-Meldungen sind bei Pipeline-Werten oft der zentrale Kurstreiber. Entscheidend ist, ob harte Daten, Endpunkte, Sicherheitsdaten oder nur Ankündigungen kommuniziert wurden. Beobachten: Primären Endpunkt, Sicherheitsprofil, Patientenzahl, Phase und nächsten Meilenstein prüfen.",
         "relevance_score": 7
-      },
-      {
-        "title": "Altimmune Aktie: Kurs, Prognose & Kursziel - Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCa09PSkZxXzN3SzNFRkc0aVhNRnNVWXNvaFNYSGdqMDNqb0E2YUI0SnVsaDByRTRFSHJoemR2SEZYRnBydTdtaDdGMFFaVWs4?oc=5",
-        "published_at": "2026-01-21T00:01:24Z",
-        "source": "Goldesel.de",
-        "query": "ALT pemvidutide phase 2 phase 3",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 6
       },
       {
         "title": "Altimmune Aktie: Führung setzt Zeichen - Börse Express",
