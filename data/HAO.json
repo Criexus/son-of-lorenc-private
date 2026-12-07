@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.87",
-      "note": "Auto-Update: 4.18% vs. vorheriger Schlusskurs",
+      "value": "$1.85",
+      "note": "Auto-Update: 4.52% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,15 +192,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-07T04:02:55Z",
+    "last_update_utc": "2026-12-07T15:54:12Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.87,
-      "previousClose": 1.795,
-      "change": 0.075,
-      "changePercent": 4.18,
-      "regularMarketTime": "2026-12-04T21:00:01Z",
+      "regularMarketPrice": 1.85,
+      "previousClose": 1.77,
+      "change": 0.08,
+      "changePercent": 4.52,
+      "regularMarketTime": "2026-12-07T15:45:46Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -215,14 +215,6 @@
       "fiftyTwoWeekRange": "1.6 – 4352.0"
     },
     "price_history": [
-      {
-        "t": "2026-11-05T14:30:00Z",
-        "price": 1.85
-      },
-      {
-        "t": "2026-11-06T14:30:00Z",
-        "price": 1.92
-      },
       {
         "t": "2026-11-09T14:30:00Z",
         "price": 2.08
@@ -298,56 +290,44 @@
       {
         "t": "2026-12-04T14:30:00Z",
         "price": 1.87
+      },
+      {
+        "t": "2026-12-07T14:30:00Z",
+        "price": 1.85
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-04T14:30:00Z",
-        "price": 2.0251
+        "t": "2026-12-07T14:30:00Z",
+        "price": 1.865
       },
       {
-        "t": "2026-12-04T14:35:00Z",
-        "price": 2.03
+        "t": "2026-12-07T14:35:00Z",
+        "price": 1.895
       },
       {
-        "t": "2026-12-04T14:40:00Z",
-        "price": 1.72
-      },
-      {
-        "t": "2026-12-04T15:05:00Z",
-        "price": 1.76
-      },
-      {
-        "t": "2026-12-04T17:40:00Z",
-        "price": 1.81
-      },
-      {
-        "t": "2026-12-04T18:10:00Z",
-        "price": 1.81
-      },
-      {
-        "t": "2026-12-04T18:15:00Z",
-        "price": 1.84
-      },
-      {
-        "t": "2026-12-04T18:55:00Z",
-        "price": 2.0
-      },
-      {
-        "t": "2026-12-04T20:05:00Z",
+        "t": "2026-12-07T14:40:00Z",
         "price": 1.83
       },
       {
-        "t": "2026-12-04T20:25:00Z",
+        "t": "2026-12-07T14:55:00Z",
+        "price": 1.895
+      },
+      {
+        "t": "2026-12-07T15:05:00Z",
+        "price": 1.82
+      },
+      {
+        "t": "2026-12-07T15:10:00Z",
+        "price": 1.87
+      },
+      {
+        "t": "2026-12-07T15:30:00Z",
         "price": 1.8
       },
       {
-        "t": "2026-12-04T20:35:00Z",
-        "price": 1.84
-      },
-      {
-        "t": "2026-12-04T21:00:00Z",
-        "price": 1.87
+        "t": "2026-12-07T15:45:46Z",
+        "price": 1.85
       }
     ],
     "price_history_range": "1mo",
@@ -371,6 +351,13 @@
       }
     ],
     "sec_filings": [
+      {
+        "form": "6-K",
+        "filingDate": "2026-12-07",
+        "url": "https://www.sec.gov/Archives/edgar/data/1954594/000121390026127017/ea0314599-6k_haoxi.htm",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
       {
         "form": "EFFECT",
         "filingDate": "2026-11-23",
@@ -503,165 +490,158 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1954594/000121390026039653/xslF345X06/ownership.xml",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "3",
-        "filingDate": "2026-04-02",
-        "url": "https://www.sec.gov/Archives/edgar/data/1954594/000121390026039652/xslF345X06/ownership.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT07168161",
-        "title": "BDB-001 Phase III Trial in ANCA-Associated Vasculitis",
+        "nct_id": "NCT07152041",
+        "title": "Newly-diagnosed Pediatric Ph-positive B-ALL Protocol",
         "status": "RECRUITING",
         "phase": "PHASE3",
-        "conditions": "ANCA Associated Vasculitis (AAV)",
+        "conditions": "Acute Lymphoblastic Leukemia (ALL) Philadelphia Chromosome-positive (Ph+), Childhood Leukemia, Acute Lymphoblastic",
         "last_update": "",
-        "start_date": "2025-11-10",
-        "url": "https://clinicaltrials.gov/study/NCT07168161"
+        "start_date": "2025-03-28",
+        "url": "https://clinicaltrials.gov/study/NCT07152041"
       },
       {
-        "nct_id": "NCT04748068",
-        "title": "Use of Glidesheath Slender to Reduce Radial Artery Occlusion Following 7 French Transradial Coronary Intervention",
-        "status": "UNKNOWN",
-        "phase": "NA",
-        "conditions": "Radial Artery Occlusion, Coronary Artery Disease",
-        "last_update": "",
-        "start_date": "2021-02-01",
-        "url": "https://clinicaltrials.gov/study/NCT04748068"
-      },
-      {
-        "nct_id": "NCT05290454",
-        "title": "mNGS -Guided Antimicrobial Treatment in Early Severe Community-Acquired Pneumonia Among Immunocompromised Patients",
-        "status": "UNKNOWN",
-        "phase": "NA",
-        "conditions": "Severe Acute Respiratory Infection, Community-acquired Pneumonia, Respiratory Tract Infections, Pneumonia",
-        "last_update": "",
-        "start_date": "2022-08-19",
-        "url": "https://clinicaltrials.gov/study/NCT05290454"
-      },
-      {
-        "nct_id": "NCT04906005",
-        "title": "Pharmacokinetics and Safety of Gadopiclenol in Japanese Healthy Volunteers",
-        "status": "COMPLETED",
-        "phase": "PHASE1",
-        "conditions": "Pharmacokinetics",
-        "last_update": "",
-        "start_date": "2021-05-10",
-        "url": "https://clinicaltrials.gov/study/NCT04906005"
-      },
-      {
-        "nct_id": "NCT07234383",
-        "title": "Accelerated HEmodiafiltration in Severe Acute Diquat (AHEAD) Poisoning",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE1",
-        "conditions": "Diquat Poisoning",
-        "last_update": "",
-        "start_date": "2027-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT07234383"
-      },
-      {
-        "nct_id": "NCT07423975",
-        "title": "Advancing Reperfusion Therapy for Ischemic Stroke: Safety and Efficacy of Anakinra for Futile Reperfusion Following Endovascular Treatment in Patients With Acute Ischemic Stroke",
+        "nct_id": "NCT07789184",
+        "title": "Radical Surgery Versus Non-Surgery in Gastric Cancer Patients With Peritoneal Metastasis After Successful Conversion Therapy",
         "status": "RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "Stroke Acute, Endovascular Treatment",
+        "phase": "PHASE3",
+        "conditions": "Gastric Cancer, Peritoneal Metastasis",
         "last_update": "",
-        "start_date": "2026-04-08",
-        "url": "https://clinicaltrials.gov/study/NCT07423975"
+        "start_date": "2026-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT07789184"
       },
       {
-        "nct_id": "NCT05349968",
-        "title": "Pharmacokinetics and Efficacy of Multiple Dosing of Lipovirtide for Injection in HIV-infected Patients",
-        "status": "COMPLETED",
-        "phase": "PHASE1",
-        "conditions": "HIV Infections",
-        "last_update": "",
-        "start_date": "2022-06-10",
-        "url": "https://clinicaltrials.gov/study/NCT05349968"
-      },
-      {
-        "nct_id": "NCT07147413",
-        "title": "Digital Health Platform Blood Pressure Management Study",
-        "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Hypertension Prevention and Management",
-        "last_update": "",
-        "start_date": "2025-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT07147413"
-      },
-      {
-        "nct_id": "NCT05113459",
-        "title": "Disitamab Vedotin Combined With PD-1 and Neoadjuvant Chemotherapy for Locally Advanced Gastric Cancer（RC48-C018）",
-        "status": "UNKNOWN",
-        "phase": "PHASE2",
-        "conditions": "Gastric Cancer",
-        "last_update": "",
-        "start_date": "2021-12-18",
-        "url": "https://clinicaltrials.gov/study/NCT05113459"
-      },
-      {
-        "nct_id": "NCT03151161",
-        "title": "Intermittent and Maintenance of Icotinib in Combination With Pemetrexed/Carboplatin Compared With Icotinib Single Drug in Ⅲb/IV Non Small Cell Lung Cancer With Epidermal Growth Factor Receptor (EGFR) Mutation",
-        "status": "UNKNOWN",
-        "phase": "PHASE2",
-        "conditions": "Lung, Carcinoma",
-        "last_update": "",
-        "start_date": "2015-12",
-        "url": "https://clinicaltrials.gov/study/NCT03151161"
-      },
-      {
-        "nct_id": "NCT06649305",
-        "title": "A Prospective Multicenter Clinical Study： IntracOronary neaR-Infrared Spectroscopy and OptIcal Coherence Tomography for Evaluating Coronary vulNerable Plaque in Patients With diabeTes",
+        "nct_id": "NCT07099144",
+        "title": "Inhaled Nitric Oxide for the Treatment of Neonatal Hypoxic Respiratory Failure With Pulmonary Hypertension",
         "status": "RECRUITING",
         "phase": "",
-        "conditions": "Coronary Heart Disease (CHD), Diabetes (DM)",
+        "conditions": "Pulmonary Hypertension, Hypoxic Respiratory Failure",
         "last_update": "",
-        "start_date": "2024-10-30",
-        "url": "https://clinicaltrials.gov/study/NCT06649305"
+        "start_date": "2024-12-12",
+        "url": "https://clinicaltrials.gov/study/NCT07099144"
       },
       {
-        "nct_id": "NCT01910285",
-        "title": "Remifentanil Versus Sufentanil for Intubation Condition Without Myorelaxant",
-        "status": "COMPLETED",
-        "phase": "PHASE4",
-        "conditions": "Anaesthetic Induction",
+        "nct_id": "NCT03023436",
+        "title": "Cytoreductive Surgery Combined With HIPEC and Chemotherapy for Gastric Cancer With Peritoneal Metastasis",
+        "status": "UNKNOWN",
+        "phase": "PHASE3",
+        "conditions": "Stomach Neoplasm",
         "last_update": "",
-        "start_date": "2013-06",
-        "url": "https://clinicaltrials.gov/study/NCT01910285"
+        "start_date": "2016-01",
+        "url": "https://clinicaltrials.gov/study/NCT03023436"
       },
       {
-        "nct_id": "NCT03932084",
-        "title": "Effects of Glucose Fluctuation Intervention on the Prognosis of Patients With Type 2 Diabetes and Cerebral Infarction",
+        "nct_id": "NCT02403544",
+        "title": "Phase I Study of Image-Guided Radiation Concurrent With Double-Agent Chemotherapy for Hepatocellular Carcinoma",
+        "status": "UNKNOWN",
+        "phase": "PHASE1",
+        "conditions": "Carcinoma, Hepatocellular",
+        "last_update": "",
+        "start_date": "2013-09",
+        "url": "https://clinicaltrials.gov/study/NCT02403544"
+      },
+      {
+        "nct_id": "NCT04323332",
+        "title": "Traditional Chinese Medicine for Severe COVID-19",
+        "status": "UNKNOWN",
+        "phase": "PHASE3",
+        "conditions": "COVID-19",
+        "last_update": "",
+        "start_date": "2020-03",
+        "url": "https://clinicaltrials.gov/study/NCT04323332"
+      },
+      {
+        "nct_id": "NCT06803199",
+        "title": "Effects of LH and FSH on Metabolic Regulation in Cumulus Cells",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Unrecognized Condition",
+        "last_update": "",
+        "start_date": "2024-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT06803199"
+      },
+      {
+        "nct_id": "NCT02026739",
+        "title": "The Optimal Intraoperative Supplemental Oxygen Administration During Minimally Invasive Esophagectomy",
         "status": "UNKNOWN",
         "phase": "NA",
-        "conditions": "Type 2 Diabetes and Cerebral Infarction",
+        "conditions": "Oxygenation Index",
         "last_update": "",
-        "start_date": "2017-02-01",
-        "url": "https://clinicaltrials.gov/study/NCT03932084"
+        "start_date": "2013-09",
+        "url": "https://clinicaltrials.gov/study/NCT02026739"
       },
       {
-        "nct_id": "NCT05260385",
-        "title": "To Evaluate KC1036 in the Patients with Advanced Digestive System Tumors",
+        "nct_id": "NCT05018923",
+        "title": "Tetracycline Versus Doxycycline for HP Rescue Therapy",
         "status": "UNKNOWN",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "Digestive System Tumors",
+        "phase": "PHASE4",
+        "conditions": "Helicobacter Pylori Infection",
         "last_update": "",
-        "start_date": "2022-01-24",
-        "url": "https://clinicaltrials.gov/study/NCT05260385"
+        "start_date": "2021-08-24",
+        "url": "https://clinicaltrials.gov/study/NCT05018923"
       },
       {
-        "nct_id": "NCT07168720",
-        "title": "The Study is Being Conducted to Evaluate the Efficacy and Safety of Dexmedetomidine Hydrochloride Microneedles for Preoperative Sedation in Children",
+        "nct_id": "NCT06073613",
+        "title": "Periodontal Status in Patients With Chronic Skin Diseases",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "Periodontal Diseases, Psoriasis, Atopic Dermatitis, Autoimmune Bullous Dermatosis",
+        "last_update": "",
+        "start_date": "2023-01-20",
+        "url": "https://clinicaltrials.gov/study/NCT06073613"
+      },
+      {
+        "nct_id": "NCT07474324",
+        "title": "Disitamab Vedotin Combined With SOX Regimen Versus SOX Alone as Adjuvant Therapy for HER2-Moderate/High Expressing Stage Ⅲ Gastric Cancer: A Prospective, Multicenter, Randomized, Phase Ⅱ Clinical Trial",
         "status": "RECRUITING",
         "phase": "PHASE2",
-        "conditions": "Preoperative Sedation",
+        "conditions": "GC/GEJC",
         "last_update": "",
-        "start_date": "2025-08-29",
-        "url": "https://clinicaltrials.gov/study/NCT07168720"
+        "start_date": "2026-03-15",
+        "url": "https://clinicaltrials.gov/study/NCT07474324"
+      },
+      {
+        "nct_id": "NCT06075979",
+        "title": "Correlation Between Microbial Infection and Lumbar Degenerative Disease Based on High-throughput Gene Sequencing",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Lumbar Degenerative Diseases, Gene Product Sequence Variation",
+        "last_update": "",
+        "start_date": "2020-01-02",
+        "url": "https://clinicaltrials.gov/study/NCT06075979"
+      },
+      {
+        "nct_id": "NCT06856993",
+        "title": "Early Evaluation of Exosome Multiomics and Clinical Prognosis in Patients With Sudden Death",
+        "status": "RECRUITING",
+        "phase": "",
+        "conditions": "Sudden Cardiac Death, Exosome Multiomics, Clinical Prognosis",
+        "last_update": "",
+        "start_date": "2021-12-22",
+        "url": "https://clinicaltrials.gov/study/NCT06856993"
+      },
+      {
+        "nct_id": "NCT06186349",
+        "title": "The Effect and Mechanism of Gene Variation on Neonatal Hyperbilirubinemia",
+        "status": "UNKNOWN",
+        "phase": "",
+        "conditions": "Neonatal Hyperbilirubinemia",
+        "last_update": "",
+        "start_date": "2023-09-01",
+        "url": "https://clinicaltrials.gov/study/NCT06186349"
+      },
+      {
+        "nct_id": "NCT05625035",
+        "title": "Lianhua Qingwen for the Rehabilitation of Patient With Coronavirus Infection",
+        "status": "UNKNOWN",
+        "phase": "PHASE4",
+        "conditions": "Coronavirus, Traditional Chinese Medicine",
+        "last_update": "",
+        "start_date": "2022-11-01",
+        "url": "https://clinicaltrials.gov/study/NCT05625035"
       }
     ],
     "detected_triggers": [
@@ -692,98 +672,82 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Remifentanil Versus Sufentanil for Intubation Condition Without Myorelaxant",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE4",
-        "source": "NCT01910285",
-        "date": "2013-06"
+        "title": "Phase I Study of Image-Guided Radiation Concurrent With Double-Agent Chemotherapy for Hepatocellular Carcinoma",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE1",
+        "source": "NCT02403544",
+        "date": "2013-09"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Intermittent and Maintenance of Icotinib in Combination With Pemetrexed/Carboplatin Compared With Icotinib Single Drug in Ⅲb/IV Non Small Cell Lung Cancer With Epidermal Growth Factor Receptor (EGFR) Mutation",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
-        "source": "NCT03151161",
-        "date": "2015-12"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Effects of Glucose Fluctuation Intervention on the Prognosis of Patients With Type 2 Diabetes and Cerebral Infarction",
+        "title": "The Optimal Intraoperative Supplemental Oxygen Administration During Minimally Invasive Esophagectomy",
         "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT03932084",
-        "date": "2017-02-01"
+        "source": "NCT02026739",
+        "date": "2013-09"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Use of Glidesheath Slender to Reduce Radial Artery Occlusion Following 7 French Transradial Coronary Intervention",
-        "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT04748068",
-        "date": "2021-02-01"
+        "title": "Cytoreductive Surgery Combined With HIPEC and Chemotherapy for Gastric Cancer With Peritoneal Metastasis",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE3",
+        "source": "NCT03023436",
+        "date": "2016-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Pharmacokinetics and Safety of Gadopiclenol in Japanese Healthy Volunteers",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE1",
-        "source": "NCT04906005",
-        "date": "2021-05-10"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Disitamab Vedotin Combined With PD-1 and Neoadjuvant Chemotherapy for Locally Advanced Gastric Cancer（RC48-C018）",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
-        "source": "NCT05113459",
-        "date": "2021-12-18"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "To Evaluate KC1036 in the Patients with Advanced Digestive System Tumors",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE1, PHASE2",
-        "source": "NCT05260385",
-        "date": "2022-01-24"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Pharmacokinetics and Efficacy of Multiple Dosing of Lipovirtide for Injection in HIV-infected Patients",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE1",
-        "source": "NCT05349968",
-        "date": "2022-06-10"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "mNGS -Guided Antimicrobial Treatment in Early Severe Community-Acquired Pneumonia Among Immunocompromised Patients",
-        "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT05290454",
-        "date": "2022-08-19"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "The Study is Being Conducted to Evaluate the Efficacy and Safety of Dexmedetomidine Hydrochloride Microneedles for Preoperative Sedation in Children",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
-        "source": "NCT07168720",
-        "date": "2025-08-29"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Digital Health Platform Blood Pressure Management Study",
+        "title": "Correlation Between Microbial Infection and Lumbar Degenerative Disease Based on High-throughput Gene Sequencing",
         "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT07147413",
-        "date": "2025-09-01"
+        "source": "NCT06075979",
+        "date": "2020-01-02"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "BDB-001 Phase III Trial in ANCA-Associated Vasculitis",
+        "title": "Traditional Chinese Medicine for Severe COVID-19",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE3",
+        "source": "NCT04323332",
+        "date": "2020-03"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Tetracycline Versus Doxycycline for HP Rescue Therapy",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE4",
+        "source": "NCT05018923",
+        "date": "2021-08-24"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Lianhua Qingwen for the Rehabilitation of Patient With Coronavirus Infection",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE4",
+        "source": "NCT05625035",
+        "date": "2022-11-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Effects of LH and FSH on Metabolic Regulation in Cumulus Cells",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT06803199",
+        "date": "2024-12-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Newly-diagnosed Pediatric Ph-positive B-ALL Protocol",
         "reason": "Studienregister-Treffer: RECRUITING PHASE3",
-        "source": "NCT07168161",
-        "date": "2025-11-10"
+        "source": "NCT07152041",
+        "date": "2025-03-28"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Disitamab Vedotin Combined With SOX Regimen Versus SOX Alone as Adjuvant Therapy for HER2-Moderate/High Expressing Stage Ⅲ Gastric Cancer: A Prospective, Multicenter, Randomized, Phase Ⅱ Clinical Trial",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
+        "source": "NCT07474324",
+        "date": "2026-03-15"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -792,14 +756,6 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-04-06"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Advancing Reperfusion Therapy for Ischemic Stroke: Safety and Efficacy of Anakinra for Futile Reperfusion Following Endovascular Treatment in Patients With Acute Ischemic Stroke",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
-        "source": "NCT07423975",
-        "date": "2026-04-08"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -876,26 +832,50 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Accelerated HEmodiafiltration in Severe Acute Diquat (AHEAD) Poisoning",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE1",
-        "source": "NCT07234383",
-        "date": "2027-01-01"
+        "title": "Radical Surgery Versus Non-Surgery in Gastric Cancer Patients With Peritoneal Metastasis After Successful Conversion Therapy",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
+        "source": "NCT07789184",
+        "date": "2026-12-01"
+      },
+      {
+        "type": "SEC · Finanzbericht",
+        "level": "medium",
+        "title": "6-K · 2026-12-07",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-07"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "A Prospective Multicenter Clinical Study： IntracOronary neaR-Infrared Spectroscopy and OptIcal Coherence Tomography for Evaluating Coronary vulNerable Plaque in Patients With diabeTes",
+        "title": "Early Evaluation of Exosome Multiomics and Clinical Prognosis in Patients With Sudden Death",
         "reason": "Studienregister-Treffer: RECRUITING ",
-        "source": "NCT06649305",
-        "date": "2024-10-30"
+        "source": "NCT06856993",
+        "date": "2021-12-22"
       },
       {
-        "type": "SEC Filing",
+        "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "3 · 2026-04-02",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-04-02"
+        "title": "Periodontal Status in Patients With Chronic Skin Diseases",
+        "reason": "Studienregister-Treffer: COMPLETED ",
+        "source": "NCT06073613",
+        "date": "2023-01-20"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "The Effect and Mechanism of Gene Variation on Neonatal Hyperbilirubinemia",
+        "reason": "Studienregister-Treffer: UNKNOWN ",
+        "source": "NCT06186349",
+        "date": "2023-09-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "Inhaled Nitric Oxide for the Treatment of Neonatal Hypoxic Respiratory Failure With Pulmonary Hypertension",
+        "reason": "Studienregister-Treffer: RECRUITING ",
+        "source": "NCT07099144",
+        "date": "2024-12-12"
       },
       {
         "type": "SEC Filing",
