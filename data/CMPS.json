@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$9.64",
-      "note": "Auto-Update: -0.41% vs. vorheriger Schlusskurs",
+      "value": "$9.36",
+      "note": "Auto-Update: -3.36% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -308,15 +308,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-08T04:42:55Z",
+    "last_update_utc": "2026-12-08T16:03:54Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 9.64,
+      "regularMarketPrice": 9.355,
       "previousClose": 9.68,
-      "change": -0.04,
-      "changePercent": -0.41,
-      "regularMarketTime": "2026-12-07T21:00:01Z",
+      "change": -0.325,
+      "changePercent": -3.36,
+      "regularMarketTime": "2026-12-08T16:01:29Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -410,344 +410,112 @@
       {
         "t": "2026-12-07T14:30:00Z",
         "price": 9.64
+      },
+      {
+        "t": "2026-12-08T14:30:00Z",
+        "price": 9.355
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-07T14:30:00Z",
-        "price": 9.45
-      },
-      {
-        "t": "2026-12-07T14:35:00Z",
-        "price": 9.49
-      },
-      {
-        "t": "2026-12-07T14:40:00Z",
-        "price": 9.545
-      },
-      {
-        "t": "2026-12-07T14:45:00Z",
-        "price": 9.63
-      },
-      {
-        "t": "2026-12-07T14:50:00Z",
-        "price": 9.6334
-      },
-      {
-        "t": "2026-12-07T14:55:00Z",
-        "price": 9.575
-      },
-      {
-        "t": "2026-12-07T15:00:00Z",
-        "price": 9.66
-      },
-      {
-        "t": "2026-12-07T15:05:00Z",
-        "price": 9.61
-      },
-      {
-        "t": "2026-12-07T15:10:00Z",
-        "price": 9.58
-      },
-      {
-        "t": "2026-12-07T15:15:00Z",
-        "price": 9.55
-      },
-      {
-        "t": "2026-12-07T15:20:00Z",
-        "price": 9.565
-      },
-      {
-        "t": "2026-12-07T15:25:00Z",
-        "price": 9.55
-      },
-      {
-        "t": "2026-12-07T15:30:00Z",
-        "price": 9.55
-      },
-      {
-        "t": "2026-12-07T15:35:00Z",
-        "price": 9.54
-      },
-      {
-        "t": "2026-12-07T15:40:00Z",
-        "price": 9.5199
-      },
-      {
-        "t": "2026-12-07T15:45:00Z",
-        "price": 9.44
-      },
-      {
-        "t": "2026-12-07T15:50:00Z",
-        "price": 9.468
-      },
-      {
-        "t": "2026-12-07T15:55:00Z",
-        "price": 9.419
-      },
-      {
-        "t": "2026-12-07T16:00:00Z",
-        "price": 9.42
-      },
-      {
-        "t": "2026-12-07T16:05:00Z",
-        "price": 9.42
-      },
-      {
-        "t": "2026-12-07T16:10:00Z",
-        "price": 9.35
-      },
-      {
-        "t": "2026-12-07T16:15:00Z",
-        "price": 9.365
-      },
-      {
-        "t": "2026-12-07T16:20:00Z",
-        "price": 9.345
-      },
-      {
-        "t": "2026-12-07T16:25:00Z",
-        "price": 9.31
-      },
-      {
-        "t": "2026-12-07T16:30:00Z",
-        "price": 9.34
-      },
-      {
-        "t": "2026-12-07T16:35:00Z",
-        "price": 9.28
-      },
-      {
-        "t": "2026-12-07T16:40:00Z",
-        "price": 9.315
-      },
-      {
-        "t": "2026-12-07T16:45:00Z",
-        "price": 9.37
-      },
-      {
-        "t": "2026-12-07T16:50:00Z",
-        "price": 9.41
-      },
-      {
-        "t": "2026-12-07T16:55:00Z",
-        "price": 9.38
-      },
-      {
-        "t": "2026-12-07T17:00:00Z",
-        "price": 9.345
-      },
-      {
-        "t": "2026-12-07T17:05:00Z",
-        "price": 9.35
-      },
-      {
-        "t": "2026-12-07T17:10:00Z",
-        "price": 9.37
-      },
-      {
-        "t": "2026-12-07T17:15:00Z",
-        "price": 9.36
-      },
-      {
-        "t": "2026-12-07T17:20:00Z",
-        "price": 9.34
-      },
-      {
-        "t": "2026-12-07T17:25:00Z",
-        "price": 9.32
-      },
-      {
-        "t": "2026-12-07T17:30:00Z",
-        "price": 9.28
-      },
-      {
-        "t": "2026-12-07T17:35:00Z",
-        "price": 9.265
-      },
-      {
-        "t": "2026-12-07T17:40:00Z",
-        "price": 9.28
-      },
-      {
-        "t": "2026-12-07T17:45:00Z",
-        "price": 9.285
-      },
-      {
-        "t": "2026-12-07T17:50:00Z",
-        "price": 9.265
-      },
-      {
-        "t": "2026-12-07T17:55:00Z",
-        "price": 9.27
-      },
-      {
-        "t": "2026-12-07T18:00:00Z",
-        "price": 9.31
-      },
-      {
-        "t": "2026-12-07T18:05:00Z",
-        "price": 9.33
-      },
-      {
-        "t": "2026-12-07T18:10:00Z",
-        "price": 9.33
-      },
-      {
-        "t": "2026-12-07T18:15:00Z",
-        "price": 9.335
-      },
-      {
-        "t": "2026-12-07T18:20:00Z",
-        "price": 9.335
-      },
-      {
-        "t": "2026-12-07T18:25:00Z",
-        "price": 9.31
-      },
-      {
-        "t": "2026-12-07T18:30:00Z",
-        "price": 9.335
-      },
-      {
-        "t": "2026-12-07T18:35:00Z",
-        "price": 9.34
-      },
-      {
-        "t": "2026-12-07T18:40:00Z",
-        "price": 9.345
-      },
-      {
-        "t": "2026-12-07T18:45:00Z",
-        "price": 9.35
-      },
-      {
-        "t": "2026-12-07T18:50:00Z",
-        "price": 9.355
-      },
-      {
-        "t": "2026-12-07T18:55:00Z",
-        "price": 9.355
-      },
-      {
-        "t": "2026-12-07T19:00:00Z",
-        "price": 9.37
-      },
-      {
-        "t": "2026-12-07T19:05:00Z",
-        "price": 9.37
-      },
-      {
-        "t": "2026-12-07T19:10:00Z",
-        "price": 9.36
-      },
-      {
-        "t": "2026-12-07T19:15:00Z",
-        "price": 9.355
-      },
-      {
-        "t": "2026-12-07T19:20:00Z",
-        "price": 9.33
-      },
-      {
-        "t": "2026-12-07T19:25:00Z",
-        "price": 9.34
-      },
-      {
-        "t": "2026-12-07T19:30:00Z",
-        "price": 9.435
-      },
-      {
-        "t": "2026-12-07T19:35:00Z",
-        "price": 9.45
-      },
-      {
-        "t": "2026-12-07T19:40:00Z",
-        "price": 9.425
-      },
-      {
-        "t": "2026-12-07T19:45:00Z",
-        "price": 9.415
-      },
-      {
-        "t": "2026-12-07T19:50:00Z",
-        "price": 9.475
-      },
-      {
-        "t": "2026-12-07T19:55:00Z",
-        "price": 9.455
-      },
-      {
-        "t": "2026-12-07T20:00:00Z",
-        "price": 9.49
-      },
-      {
-        "t": "2026-12-07T20:05:00Z",
+        "t": "2026-12-08T14:30:00Z",
         "price": 9.53
       },
       {
-        "t": "2026-12-07T20:10:00Z",
-        "price": 9.555
+        "t": "2026-12-08T14:35:00Z",
+        "price": 9.545
       },
       {
-        "t": "2026-12-07T20:15:00Z",
-        "price": 9.58
+        "t": "2026-12-08T14:40:00Z",
+        "price": 9.48
       },
       {
-        "t": "2026-12-07T20:20:00Z",
-        "price": 9.557
+        "t": "2026-12-08T14:45:00Z",
+        "price": 9.51
       },
       {
-        "t": "2026-12-07T20:25:00Z",
-        "price": 9.535
+        "t": "2026-12-08T14:50:00Z",
+        "price": 9.5112
       },
       {
-        "t": "2026-12-07T20:30:00Z",
-        "price": 9.555
+        "t": "2026-12-08T14:55:00Z",
+        "price": 9.51
       },
       {
-        "t": "2026-12-07T20:35:00Z",
-        "price": 9.58
+        "t": "2026-12-08T15:00:00Z",
+        "price": 9.505
       },
       {
-        "t": "2026-12-07T20:40:00Z",
-        "price": 9.625
+        "t": "2026-12-08T15:05:00Z",
+        "price": 9.53
       },
       {
-        "t": "2026-12-07T20:45:00Z",
-        "price": 9.645
+        "t": "2026-12-08T15:10:00Z",
+        "price": 9.56
       },
       {
-        "t": "2026-12-07T20:50:00Z",
-        "price": 9.58
+        "t": "2026-12-08T15:15:00Z",
+        "price": 9.53
       },
       {
-        "t": "2026-12-07T20:55:00Z",
-        "price": 9.65
+        "t": "2026-12-08T15:20:00Z",
+        "price": 9.53
       },
       {
-        "t": "2026-12-07T21:00:00Z",
-        "price": 9.64
+        "t": "2026-12-08T15:25:00Z",
+        "price": 9.485
+      },
+      {
+        "t": "2026-12-08T15:30:00Z",
+        "price": 9.485
+      },
+      {
+        "t": "2026-12-08T15:35:00Z",
+        "price": 9.3901
+      },
+      {
+        "t": "2026-12-08T15:40:00Z",
+        "price": 9.345
+      },
+      {
+        "t": "2026-12-08T15:45:00Z",
+        "price": 9.36
+      },
+      {
+        "t": "2026-12-08T15:50:00Z",
+        "price": 9.4
+      },
+      {
+        "t": "2026-12-08T15:55:00Z",
+        "price": 9.365
+      },
+      {
+        "t": "2026-12-08T16:00:00Z",
+        "price": 9.365
+      },
+      {
+        "t": "2026-12-08T16:01:29Z",
+        "price": 9.355
       }
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [
       {
-        "title": "Needham nimmt Compass Pathways mit „Buy“ auf – Aussicht auf FDA-Zulassung beflügelt - Investing.com Deutsch",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeTJ1SmxDU0pCUWMxdUFsdm9EQjB4UFBLcnc1bWtDa0o1WVJrdDBKcDl5bWxGNjZvU2JBNHJpWmJidjF0d01TS19wOUVzbFkyNFJERkkxbGx1SkV3SVNUaUNUVmdxODVwc3NtdzdWRENrcmRlczI4V21hdUZoNUZNQjAzcndJbXdCU29ieEc1Z05FbHNuVkl4bjl3MFl3RkNNbTVxUWZjZF9WWV9IOG5hTXdlTmlKWDdsQjFVaXc1UUFPdVZaMUFDVXpMbFh6VmUyeWk2RA?oc=5",
-        "published_at": "2026-12-03T12:17:00Z",
-        "source": "Investing.com Deutsch",
+        "title": "Psilocybin-Therapie vor der Preisprüfung: Was US-Kostenwächter ICER, Compass Pathways und die Empax Group für Anleger bedeuten - FinanzNachrichten.de",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQejdLZmhNS1VURXh2aTdSS3hOYURCUXR3amNqN3BFOFNBdjRaRTI0NktxUjdvVzNYalZ5VnVqREx2dTRYelZwbTZJaUhyUHJ1RVV0d0tqVUJWY1EyOGFGU3N4aWFzcWJ3VlktWDJaVUNHcXNoOVFpLWQ2dmNjZ1RYMkhBMWpQZ3h0YkZFMzhXU2FxbzNRREtvNERoV1IwYUI2V21GN3NtVURyVkhnTmZTSmdOSGd5LXVwTUtZZTl1bU5paWN6NWNhTy1RbW55WHF4TnZjOFRDMEZjZWRYNWpqMExKcEVvN2ZTdy1jZm9odGZQbVhOMW1aY2NhdTU2d0hrR2hVaDJZNk13NUVQaFhXTGpTUkFaUmlqQVNtWHJ1eVZidVk?oc=5",
+        "published_at": "2026-12-08T05:14:00Z",
+        "source": "FinanzNachrichten.de",
         "query": "COMPASS Pathways CMPS COMP360 stock news",
         "source_type": "google_news_rss",
-        "trigger_type": "FDA / Regulatorik",
-        "trigger_level": "high",
-        "trigger_reason": "Trigger erkannt: FDA / Regulatorik.",
-        "impact": "potenziell hoher Kurshebel",
-        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
-        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
-        "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
-        "relevance_score": 17
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 18
       },
       {
         "title": "Needham nimmt Compass Pathways mit „Buy“ in die Bewertung auf und legt das Kursziel auf $27 fest - TradingView",
@@ -766,11 +534,11 @@
         "relevance_score": 17
       },
       {
-        "title": "COMPASS Pathways auf Healthcare-Konferenz von Piper Sandler: Markteinführung von COMP360 steht und fällt mit Neueinstufung - Investing.com Deutsch",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUWN1QXgwN045dWJORmw1S295MHRhZi1PcnJBTThWdXhheVZzSFloNDVtc2dNaHVRODdCOXgwLVpkZnJrN1Q0eDBVYV9VUVhqMFcwMFZKeTFXTHB5X1g1aHVJbkhzRmVGWGFad19VV1lUQXFrRU9yeXR1NGctdGdrb0poOS1VMXc0VTk5TUJkbEFPSzlqQjhEUG5hX25Ra3RtbVRCeU5oSnJ2bzNNcHdPcHZWYVVOa2V0QmlOTDhIdU1zZ3diV3RBMGFOUUpjYzA4X21KRk9RY2ZzQWpjci16eGNyNjRPRF9QbTB6UF92ck1NeHFDOFdPR3kzRU9YZDA2TzVVXzd3?oc=5",
-        "published_at": "2026-12-01T22:12:00Z",
-        "source": "Investing.com Deutsch",
-        "query": "COMPASS Pathways CMPS COMP360 stock news",
+        "title": "1,5 Mio. AUD Umsatzchance durch Psilocybin-Studie: Was der Compass Pathways-Auftrag für Emyria bedeutet - FinanzNachrichten.de",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZmQ0aXhDTl9FTXRUVmRzYUg1ek5faXNrcmQteUdYV2ttNWtYc3h1R3NaWThQVTFwRDZxbjh2S2QtRHJBUFBTbVR4WTlXY1VfNzc1Zm55Z1ZERXk3N1BKaXNGTU5PeTFBaDhSVVVjTFJlMHlrWVBWSzRWZVZ4blh2a2l3SjY2QndoS2lsRTJjRUg4YWFCOFpSZXhGWU15S21rLVpzcDF1ZFZIcWtvS0gyQzFueXd6ZXJWS3BGZlFOaW0wX1dJVDZ4ZFlSRGdZMlI1THJOVk9Td3hZYW5IYmM0TWgwejB6ZkJPN1d6SUgtQmk0LVhBWVBSY2RvemF6ckg4bWc?oc=5",
+        "published_at": "2026-11-26T07:30:00Z",
+        "source": "FinanzNachrichten.de",
+        "query": "COMPASS Pathways clinical trial",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
         "trigger_level": "low",
@@ -779,14 +547,14 @@
         "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 21
+        "relevance_score": 18
       },
       {
         "title": "COMPASS Pathways ADR Aktie (CMPS) | Aktienkurs » US20451W1018 - wallstreetONLINE",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8yN1cwQ05Kb1pJTVN6RzJsNEVubzNUc0E5T1l6LXlCTHpqZXlpTFJ0X0VwZk1YSXltam5uVWYtbnQxVFlHcFBvVGs5ak5rRWhLa3RCdnMwMVQ2V29ySU1wa3pyck9yd0d6RVRPY01mVGFNWEJa?oc=5",
         "published_at": "2026-11-17T13:14:58Z",
         "source": "wallstreetONLINE",
-        "query": "COMPASS Pathways CMPS COMP360 stock news",
+        "query": "COMPASS Pathways CMPS stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
         "trigger_level": "low",
@@ -801,6 +569,22 @@
         "title": "Compass Pathways-Aktie legt nach FDA-Zulassungsantrag für Depressionsmedikament zu - Investing.com Deutsch",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV1F3U0lUa2JPTW9wdnhxdklqWmtTNE9Lbkl3dUtWaFlzMVo1SVRWeGdYdUUwVF8yUEMtX0M2UGVZTm5jelNYS1lyUUE0SUlyQ0tJd2YzOENwVjNFeDJKcVVnRjBmaGpRWnJOQ2pBR3Q1bFQ3eDF0UjdHcDR6OXRyNXJHdlBZT200ekprQ0R6WFpSNWdpN01QR1dDOEJGVUxEbm9mN2pjWmtVQWhoNUlXR0dkMzlITWpzUnNkN1Zsb1g1Z3NUczRLZld6VkJKOE01SVE?oc=5",
         "published_at": "2026-11-09T08:00:00Z",
+        "source": "Investing.com Deutsch",
+        "query": "COMPASS Pathways CMPS COMP360 stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "FDA / Regulatorik",
+        "trigger_level": "high",
+        "trigger_reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "relevance_score": 17
+      },
+      {
+        "title": "Compass Pathways: Stifel bekräftigt Kaufempfehlung vor Abschluss des Zulassungsantrags - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLXYtampKZHMzSEY1c1lab3Q5Smx2X0JLZFN1WXRjUlFhbGtoUllrRjgzZHFUYmpRV0FwYzR2OXVWX1hLZWNRVWR4dG9QV256ZHpDNTE4ZUduQlpkTFJ2dVpQTkREckpfT3AwMEloTEhGTHVETW1JaGJpNGdacW5jd2dFQ3ZfMl9zVENXU1RZOXNjZEVrM3VjV0xYbGRlNWtrWWd6MkFieDRGRUZBNmV5Z3djSmstdnlfQmZacS11QTJlSmY1OWlBRlljNkRiS3NLTm04WUloVmp0WFhO?oc=5",
+        "published_at": "2026-11-03T08:00:00Z",
         "source": "Investing.com Deutsch",
         "query": "COMPASS Pathways CMPS COMP360 stock news",
         "source_type": "google_news_rss",
@@ -930,7 +714,7 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMklpWkdyQVdFaDZKUjU5V2p4V2RiVldBUlZJa0ZOS1Jpa0p2cWxzT2w5OVl3ZDZuc1Q4b1VyNGtGMDkxNERzVmprcjJUcFk3MTlZc21XZVZmSm5XZlpNYmlfS09XX2V0TnhnTDdWdjhmWlBzX21SY29KRFNjbDlMOWVhTnQxbDREZjZEb2tIQXd5N2J6bUMxaVFqRmJBRTVDNmdVV3E0TExIUzJmQTdUTnFXNC1RalIzV2c?oc=5",
         "published_at": "2026-07-07T07:00:00Z",
         "source": "Investing.com Deutsch",
-        "query": "COMPASS Pathways CMPS stock news",
+        "query": "COMPASS Pathways CMPS COMP360 stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
         "trigger_level": "low",
@@ -1036,22 +820,6 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 17
-      },
-      {
-        "title": "COMPASS Pathways plc (CMPS) Aktuelle Nachrichten und Schlagzeilen zu Aktien - Yahoo Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83a05ydG1vamVrY0tkYlZsM3lrUkx3VjhPTmh1LVl2ZVlDUzV6blgxTW5DVXQzRm5PV2RETlFPeXkwd3lUVlpTdlpVbFpJR0oyTVkxVHJ4SDQ?oc=5",
-        "published_at": "2021-01-28T07:33:27Z",
-        "source": "Yahoo Finanzen Deutschland",
-        "query": "COMPASS Pathways CMPS stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 20
       },
       {
         "title": "COMPASS Pathways plc (CMPS) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
@@ -1214,54 +982,84 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT07341919",
-        "title": "Subtenon Autologous Platelet-Rich Plasma in Inherited and Degenerative Retinal Diseases",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "Extensive Macular Atrophy With Pseudodrusen (EMAP), Retinitis Pigmentosa (RP)",
+        "nct_id": "NCT06132178",
+        "title": "Psilocybin rTMS for Treatment Resistant Depression",
+        "status": "RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "Treatment Resistant Depression, MDD, Major Depressive Disorder, Recurrent Depression",
         "last_update": "",
-        "start_date": "2025-01-04",
-        "url": "https://clinicaltrials.gov/study/NCT07341919"
+        "start_date": "2025-01-10",
+        "url": "https://clinicaltrials.gov/study/NCT06132178"
       },
       {
-        "nct_id": "NCT04015258",
-        "title": "Blueberry Study Aimed at Improving Cognition and Peripheral Blood Flow",
+        "nct_id": "NCT01297491",
+        "title": "Safety and Efficacy of BKM120 in Patients With Metastatic Non-small Cell Lung Cancer",
         "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Vascular Stiffness, Cognitive Change, Blood Pressure",
+        "phase": "PHASE2",
+        "conditions": "Non-small Cell Lung Cancer",
         "last_update": "",
-        "start_date": "2019-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT04015258"
+        "start_date": "2011-05",
+        "url": "https://clinicaltrials.gov/study/NCT01297491"
       },
       {
-        "nct_id": "NCT05481736",
-        "title": "Efficacy and Safety of COMP360 Psilocybin Therapy in Anorexia Nervosa: a Proof-of-concept Study",
+        "nct_id": "NCT05381974",
+        "title": "The Effects of Psilocybin on Self-Focus and Self-Related Processing in Treatment Resistant MDD",
+        "status": "WITHDRAWN",
+        "phase": "PHASE2",
+        "conditions": "Treatment-Resistant Major Depressive Disorder",
+        "last_update": "",
+        "start_date": "2022-09-15",
+        "url": "https://clinicaltrials.gov/study/NCT05381974"
+      },
+      {
+        "nct_id": "NCT07252856",
+        "title": "Transcultural Digital Solutions in Phase III Cardiac Rehabilitation",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Heart Failure, Myocardial Infarction",
+        "last_update": "",
+        "start_date": "2026-04-20",
+        "url": "https://clinicaltrials.gov/study/NCT07252856"
+      },
+      {
+        "nct_id": "NCT05312151",
+        "title": "The Safety and Tolerability of COMP360 in Participants With Post-traumatic Stress Disorder",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "conditions": "Post Traumatic Stress Disorder",
+        "last_update": "",
+        "start_date": "2022-06-10",
+        "url": "https://clinicaltrials.gov/study/NCT05312151"
+      },
+      {
+        "nct_id": "NCT07570654",
+        "title": "Redefine Study: A Study Evaluating the Efficacy, Safety, and Tolerability of COMP360 in Participants With Post-traumatic Stress Disorder",
+        "status": "RECRUITING",
+        "phase": "PHASE2, PHASE3",
+        "conditions": "PTSD - Post Traumatic Stress Disorder, PTSD, PTSD Symptoms, PTSD, Post Traumatic Stress Disorder",
+        "last_update": "",
+        "start_date": "2026-09-14",
+        "url": "https://clinicaltrials.gov/study/NCT07570654"
+      },
+      {
+        "nct_id": "NCT01833169",
+        "title": "BKM120 for Patients With PI3K-activated Tumors",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "conditions": "PI3K Pathway Activated Tumors",
+        "last_update": "",
+        "start_date": "2013-03-29",
+        "url": "https://clinicaltrials.gov/study/NCT01833169"
+      },
+      {
+        "nct_id": "NCT04661514",
+        "title": "Evaluation of Psilocybin in Anorexia Nervosa: Safety and Efficacy",
         "status": "COMPLETED",
         "phase": "PHASE2",
         "conditions": "Anorexia Nervosa",
         "last_update": "",
-        "start_date": "2022-10-12",
-        "url": "https://clinicaltrials.gov/study/NCT05481736"
-      },
-      {
-        "nct_id": "NCT07348588",
-        "title": "Intravitreal Adalimumab in Inherited and Degenerative Retinal Diseases",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "Retinitis Pigmentosa (RP), Extensive Macular Atrophy With Pseudodrusen (EMAP)",
-        "last_update": "",
-        "start_date": "2025-07-10",
-        "url": "https://clinicaltrials.gov/study/NCT07348588"
-      },
-      {
-        "nct_id": "NCT06222359",
-        "title": "Identifying and Managing Psychological Distress in Multiple Sclerosis: The COMPASS-MS Study",
-        "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "Multiple Sclerosis, Depression, Anxiety",
-        "last_update": "",
-        "start_date": "2024-02",
-        "url": "https://clinicaltrials.gov/study/NCT06222359"
+        "start_date": "2021-05-01",
+        "url": "https://clinicaltrials.gov/study/NCT04661514"
       },
       {
         "nct_id": "NCT05733546",
@@ -1274,46 +1072,6 @@
         "url": "https://clinicaltrials.gov/study/NCT05733546"
       },
       {
-        "nct_id": "NCT07613879",
-        "title": "Mulligan Mobilization and Stabilization Exercises for Sensorimotor Function in Women With Text Neck Syndrome",
-        "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Neck Pain, Text Neck Syndrome, Cumulative Trauma Disorders, Posture",
-        "last_update": "",
-        "start_date": "2025-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT07613879"
-      },
-      {
-        "nct_id": "NCT06258031",
-        "title": "PsilOCD: A Pharmacological-Challenge Feasibility Study",
-        "status": "COMPLETED",
-        "phase": "PHASE1",
-        "conditions": "Obsessive-Compulsive Disorder",
-        "last_update": "",
-        "start_date": "2022-10-28",
-        "url": "https://clinicaltrials.gov/study/NCT06258031"
-      },
-      {
-        "nct_id": "NCT05711940",
-        "title": "Efficacy, Safety, and Tolerability of Two Administrations of COMP360 in Participants With TRD",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "phase": "PHASE3",
-        "conditions": "Treatment Resistant Depression",
-        "last_update": "",
-        "start_date": "2023-02-14",
-        "url": "https://clinicaltrials.gov/study/NCT05711940"
-      },
-      {
-        "nct_id": "NCT04433858",
-        "title": "An Open Label Study of the Safety and Efficacy of Psilocybin in Participants With Treatment-Resistant Depression (P-TRD)",
-        "status": "UNKNOWN",
-        "phase": "PHASE2",
-        "conditions": "Treatment Resistant Depression",
-        "last_update": "",
-        "start_date": "2021-03-01",
-        "url": "https://clinicaltrials.gov/study/NCT04433858"
-      },
-      {
         "nct_id": "NCT00847288",
         "title": "OptiVol® Care Pathway",
         "status": "COMPLETED",
@@ -1322,26 +1080,6 @@
         "last_update": "",
         "start_date": "2009-03",
         "url": "https://clinicaltrials.gov/study/NCT00847288"
-      },
-      {
-        "nct_id": "NCT05624268",
-        "title": "Efficacy, Safety, and Tolerability of COMP360 in Participants With TRD",
-        "status": "COMPLETED",
-        "phase": "PHASE3",
-        "conditions": "Treatment Resistant Depression",
-        "last_update": "",
-        "start_date": "2023-01-24",
-        "url": "https://clinicaltrials.gov/study/NCT05624268"
-      },
-      {
-        "nct_id": "NCT02242929",
-        "title": "Surgery Versus Combined Treatment With Curettage and Imiquimod for Nodular Basal Cell Carcinoma",
-        "status": "UNKNOWN",
-        "phase": "PHASE3",
-        "conditions": "Nodular Basal Cell Carcinoma",
-        "last_update": "",
-        "start_date": "2016-01",
-        "url": "https://clinicaltrials.gov/study/NCT02242929"
       },
       {
         "nct_id": "NCT07226232",
@@ -1354,14 +1092,44 @@
         "url": "https://clinicaltrials.gov/study/NCT07226232"
       },
       {
-        "nct_id": "NCT04241796",
-        "title": "Assessment of the Implementation of an Investigational Multi-Cancer Early Detection Test Into Clinical Practice",
+        "nct_id": "NCT04519957",
+        "title": "Long Term Follow Up Study to COMP 001 And COMP 003 Trials (P-TRD LTFU)",
         "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Cancer",
+        "phase": "",
+        "conditions": "Treatment Resistant Depression",
         "last_update": "",
-        "start_date": "2019-12-12",
-        "url": "https://clinicaltrials.gov/study/NCT04241796"
+        "start_date": "2020-07-20",
+        "url": "https://clinicaltrials.gov/study/NCT04519957"
+      },
+      {
+        "nct_id": "NCT06896695",
+        "title": "A Financial Intervention (Financial Compass) to Identify and Address Financial Hardship Among Head and Neck Cancer Patients, Financial Compass Trial",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Head and Neck Carcinoma",
+        "last_update": "",
+        "start_date": "2025-09-23",
+        "url": "https://clinicaltrials.gov/study/NCT06896695"
+      },
+      {
+        "nct_id": "NCT05220410",
+        "title": "The Safety and Efficacy of Psilocybin in Patients With Treatment-resistant Depression and Chronic Suicidal Ideation",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "conditions": "Treatment Resistant Depression, Suicidal Ideation",
+        "last_update": "",
+        "start_date": "2022-03-28",
+        "url": "https://clinicaltrials.gov/study/NCT05220410"
+      },
+      {
+        "nct_id": "NCT04656301",
+        "title": "Safety and Efficacy of Psilocybin for Body Dysmorphic Disorder",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "conditions": "Body Dysmorphic Disorders",
+        "last_update": "",
+        "start_date": "2021-02-26",
+        "url": "https://clinicaltrials.gov/study/NCT04656301"
       }
     ],
     "detected_triggers": [
@@ -1400,6 +1168,18 @@
       {
         "type": "FDA / Regulatorik",
         "level": "high",
+        "title": "Compass Pathways: Stifel bekräftigt Kaufempfehlung vor Abschluss des Zulassungsantrags - Investing.com Deutsch",
+        "reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "source": "Investing.com Deutsch",
+        "date": "2026-11-03T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLXYtampKZHMzSEY1c1lab3Q5Smx2X0JLZFN1WXRjUlFhbGtoUllrRjgzZHFUYmpRV0FwYzR2OXVWX1hLZWNRVWR4dG9QV256ZHpDNTE4ZUduQlpkTFJ2dVpQTkREckpfT3AwMEloTEhGTHVETW1JaGJpNGdacW5jd2dFQ3ZfMl9zVENXU1RZOXNjZEVrM3VjV0xYbGRlNWtrWWd6MkFieDRGRUZBNmV5Z3djSmstdnlfQmZacS11QTJlSmY1OWlBRlljNkRiS3NLTm04WUloVmp0WFhO?oc=5"
+      },
+      {
+        "type": "FDA / Regulatorik",
+        "level": "high",
         "title": "Compass Pathways-Aktie legt nach FDA-Zulassungsantrag für Depressionsmedikament zu - Investing.com Deutsch",
         "reason": "Trigger erkannt: FDA / Regulatorik.",
         "impact": "potenziell hoher Kurshebel",
@@ -1408,18 +1188,6 @@
         "source": "Investing.com Deutsch",
         "date": "2026-11-09T08:00:00Z",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV1F3U0lUa2JPTW9wdnhxdklqWmtTNE9Lbkl3dUtWaFlzMVo1SVRWeGdYdUUwVF8yUEMtX0M2UGVZTm5jelNYS1lyUUE0SUlyQ0tJd2YzOENwVjNFeDJKcVVnRjBmaGpRWnJOQ2pBR3Q1bFQ3eDF0UjdHcDR6OXRyNXJHdlBZT200ekprQ0R6WFpSNWdpN01QR1dDOEJGVUxEbm9mN2pjWmtVQWhoNUlXR0dkMzlITWpzUnNkN1Zsb1g1Z3NUczRLZld6VkJKOE01SVE?oc=5"
-      },
-      {
-        "type": "FDA / Regulatorik",
-        "level": "high",
-        "title": "Needham nimmt Compass Pathways mit „Buy“ auf – Aussicht auf FDA-Zulassung beflügelt - Investing.com Deutsch",
-        "reason": "Trigger erkannt: FDA / Regulatorik.",
-        "impact": "potenziell hoher Kurshebel",
-        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
-        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
-        "source": "Investing.com Deutsch",
-        "date": "2026-12-03T12:17:00Z",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeTJ1SmxDU0pCUWMxdUFsdm9EQjB4UFBLcnc1bWtDa0o1WVJrdDBKcDl5bWxGNjZvU2JBNHJpWmJidjF0d01TS19wOUVzbFkyNFJERkkxbGx1SkV3SVNUaUNUVmdxODVwc3NtdzdWRENrcmRlczI4V21hdUZoNUZNQjAzcndJbXdCU29ieEc1Z05FbHNuVkl4bjl3MFl3RkNNbTVxUWZjZF9WWV9IOG5hTXdlTmlKWDdsQjFVaXc1UUFPdVZaMUFDVXpMbFh6VmUyeWk2RA?oc=5"
       },
       {
         "type": "ClinicalTrials.gov",
@@ -1432,58 +1200,58 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Surgery Versus Combined Treatment With Curettage and Imiquimod for Nodular Basal Cell Carcinoma",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE3",
-        "source": "NCT02242929",
-        "date": "2016-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Blueberry Study Aimed at Improving Cognition and Peripheral Blood Flow",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT04015258",
-        "date": "2019-01-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Assessment of the Implementation of an Investigational Multi-Cancer Early Detection Test Into Clinical Practice",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT04241796",
-        "date": "2019-12-12"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "An Open Label Study of the Safety and Efficacy of Psilocybin in Participants With Treatment-Resistant Depression (P-TRD)",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
-        "source": "NCT04433858",
-        "date": "2021-03-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Efficacy and Safety of COMP360 Psilocybin Therapy in Anorexia Nervosa: a Proof-of-concept Study",
+        "title": "Safety and Efficacy of BKM120 in Patients With Metastatic Non-small Cell Lung Cancer",
         "reason": "Studienregister-Treffer: COMPLETED PHASE2",
-        "source": "NCT05481736",
-        "date": "2022-10-12"
+        "source": "NCT01297491",
+        "date": "2011-05"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "PsilOCD: A Pharmacological-Challenge Feasibility Study",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE1",
-        "source": "NCT06258031",
-        "date": "2022-10-28"
+        "title": "BKM120 for Patients With PI3K-activated Tumors",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
+        "source": "NCT01833169",
+        "date": "2013-03-29"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Efficacy, Safety, and Tolerability of COMP360 in Participants With TRD",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE3",
-        "source": "NCT05624268",
-        "date": "2023-01-24"
+        "title": "Safety and Efficacy of Psilocybin for Body Dysmorphic Disorder",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
+        "source": "NCT04656301",
+        "date": "2021-02-26"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Evaluation of Psilocybin in Anorexia Nervosa: Safety and Efficacy",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
+        "source": "NCT04661514",
+        "date": "2021-05-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "The Safety and Efficacy of Psilocybin in Patients With Treatment-resistant Depression and Chronic Suicidal Ideation",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
+        "source": "NCT05220410",
+        "date": "2022-03-28"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "The Safety and Tolerability of COMP360 in Participants With Post-traumatic Stress Disorder",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
+        "source": "NCT05312151",
+        "date": "2022-06-10"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "The Effects of Psilocybin on Self-Focus and Self-Related Processing in Treatment Resistant MDD",
+        "reason": "Studienregister-Treffer: WITHDRAWN PHASE2",
+        "source": "NCT05381974",
+        "date": "2022-09-15"
       },
       {
         "type": "ClinicalTrials.gov",
@@ -1496,34 +1264,26 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Efficacy, Safety, and Tolerability of Two Administrations of COMP360 in Participants With TRD",
-        "reason": "Studienregister-Treffer: ACTIVE_NOT_RECRUITING PHASE3",
-        "source": "NCT05711940",
-        "date": "2023-02-14"
+        "title": "Psilocybin rTMS for Treatment Resistant Depression",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
+        "source": "NCT06132178",
+        "date": "2025-01-10"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Subtenon Autologous Platelet-Rich Plasma in Inherited and Degenerative Retinal Diseases",
-        "reason": "Studienregister-Treffer: ACTIVE_NOT_RECRUITING PHASE1, PHASE2",
-        "source": "NCT07341919",
-        "date": "2025-01-04"
+        "title": "A Financial Intervention (Financial Compass) to Identify and Address Financial Hardship Among Head and Neck Cancer Patients, Financial Compass Trial",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT06896695",
+        "date": "2025-09-23"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Intravitreal Adalimumab in Inherited and Degenerative Retinal Diseases",
-        "reason": "Studienregister-Treffer: ACTIVE_NOT_RECRUITING PHASE1, PHASE2",
-        "source": "NCT07348588",
-        "date": "2025-07-10"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Mulligan Mobilization and Stabilization Exercises for Sensorimotor Function in Women With Text Neck Syndrome",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT07613879",
-        "date": "2025-09-01"
+        "title": "Transcultural Digital Solutions in Phase III Cardiac Rehabilitation",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT07252856",
+        "date": "2026-04-20"
       },
       {
         "type": "SEC · Unternehmensereignis",
@@ -1556,6 +1316,14 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-08-05"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Redefine Study: A Study Evaluating the Efficacy, Safety, and Tolerability of COMP360 in Participants With Post-traumatic Stress Disorder",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE2, PHASE3",
+        "source": "NCT07570654",
+        "date": "2026-09-14"
       },
       {
         "type": "SEC · Unternehmensereignis",
@@ -1596,10 +1364,10 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Identifying and Managing Psychological Distress in Multiple Sclerosis: The COMPASS-MS Study",
-        "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT06222359",
-        "date": "2024-02"
+        "title": "Long Term Follow Up Study to COMP 001 And COMP 003 Trials (P-TRD LTFU)",
+        "reason": "Studienregister-Treffer: COMPLETED ",
+        "source": "NCT04519957",
+        "date": "2020-07-20"
       },
       {
         "type": "SEC Filing",

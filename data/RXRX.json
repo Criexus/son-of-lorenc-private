@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$3.11",
-      "note": "Auto-Update: 2.3% vs. vorheriger Schlusskurs",
+      "value": "$3.09",
+      "note": "Auto-Update: -7.21% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -290,15 +290,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-08T04:43:46Z",
+    "last_update_utc": "2026-12-08T16:04:45Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 3.11,
-      "previousClose": 3.04,
-      "change": 0.07,
-      "changePercent": 2.3,
-      "regularMarketTime": "2026-12-07T21:00:00Z",
+      "regularMarketPrice": 3.09,
+      "previousClose": 3.33,
+      "change": -0.24,
+      "changePercent": -7.21,
+      "regularMarketTime": "2026-12-08T16:04:34Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -392,324 +392,92 @@
       {
         "t": "2026-12-07T14:30:00Z",
         "price": 3.11
+      },
+      {
+        "t": "2026-12-08T14:30:00Z",
+        "price": 3.09
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-07T14:30:00Z",
+        "t": "2026-12-08T14:30:00Z",
+        "price": 3.1
+      },
+      {
+        "t": "2026-12-08T14:35:00Z",
+        "price": 3.1154
+      },
+      {
+        "t": "2026-12-08T14:40:00Z",
+        "price": 3.1088
+      },
+      {
+        "t": "2026-12-08T14:45:00Z",
         "price": 3.11
       },
       {
-        "t": "2026-12-07T14:35:00Z",
-        "price": 3.0817
+        "t": "2026-12-08T14:50:00Z",
+        "price": 3.105
       },
       {
-        "t": "2026-12-07T14:40:00Z",
-        "price": 3.13
+        "t": "2026-12-08T14:55:00Z",
+        "price": 3.1097
       },
       {
-        "t": "2026-12-07T14:45:00Z",
-        "price": 3.15
+        "t": "2026-12-08T15:00:00Z",
+        "price": 3.0955
       },
       {
-        "t": "2026-12-07T14:50:00Z",
-        "price": 3.16
-      },
-      {
-        "t": "2026-12-07T14:55:00Z",
-        "price": 3.115
-      },
-      {
-        "t": "2026-12-07T15:00:00Z",
+        "t": "2026-12-08T15:05:00Z",
         "price": 3.095
       },
       {
-        "t": "2026-12-07T15:05:00Z",
-        "price": 3.045
-      },
-      {
-        "t": "2026-12-07T15:10:00Z",
-        "price": 3.0499
-      },
-      {
-        "t": "2026-12-07T15:15:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T15:20:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T15:25:00Z",
-        "price": 3.07
-      },
-      {
-        "t": "2026-12-07T15:30:00Z",
-        "price": 3.07
-      },
-      {
-        "t": "2026-12-07T15:35:00Z",
-        "price": 3.1413
-      },
-      {
-        "t": "2026-12-07T15:40:00Z",
-        "price": 3.14
-      },
-      {
-        "t": "2026-12-07T15:45:00Z",
-        "price": 3.14
-      },
-      {
-        "t": "2026-12-07T15:50:00Z",
-        "price": 3.115
-      },
-      {
-        "t": "2026-12-07T15:55:00Z",
+        "t": "2026-12-08T15:10:00Z",
         "price": 3.09
       },
       {
-        "t": "2026-12-07T16:00:00Z",
-        "price": 3.065
+        "t": "2026-12-08T15:15:00Z",
+        "price": 3.125
       },
       {
-        "t": "2026-12-07T16:05:00Z",
-        "price": 3.075
-      },
-      {
-        "t": "2026-12-07T16:10:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T16:15:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T16:20:00Z",
-        "price": 3.0701
-      },
-      {
-        "t": "2026-12-07T16:25:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T16:30:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T16:35:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T16:40:00Z",
-        "price": 3.075
-      },
-      {
-        "t": "2026-12-07T16:45:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T16:50:00Z",
-        "price": 3.0988
-      },
-      {
-        "t": "2026-12-07T16:55:00Z",
-        "price": 3.0906
-      },
-      {
-        "t": "2026-12-07T17:00:00Z",
-        "price": 3.095
-      },
-      {
-        "t": "2026-12-07T17:05:00Z",
-        "price": 3.0864
-      },
-      {
-        "t": "2026-12-07T17:10:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T17:15:00Z",
-        "price": 3.0701
-      },
-      {
-        "t": "2026-12-07T17:20:00Z",
-        "price": 3.06
-      },
-      {
-        "t": "2026-12-07T17:25:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T17:30:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T17:35:00Z",
-        "price": 3.0574
-      },
-      {
-        "t": "2026-12-07T17:40:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T17:45:00Z",
-        "price": 3.046
-      },
-      {
-        "t": "2026-12-07T17:50:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T17:55:00Z",
-        "price": 3.045
-      },
-      {
-        "t": "2026-12-07T18:00:00Z",
-        "price": 3.045
-      },
-      {
-        "t": "2026-12-07T18:05:00Z",
-        "price": 3.045
-      },
-      {
-        "t": "2026-12-07T18:10:00Z",
-        "price": 3.0572
-      },
-      {
-        "t": "2026-12-07T18:15:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T18:20:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T18:25:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T18:30:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T18:35:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T18:40:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T18:45:00Z",
-        "price": 3.06
-      },
-      {
-        "t": "2026-12-07T18:50:00Z",
-        "price": 3.06
-      },
-      {
-        "t": "2026-12-07T18:55:00Z",
-        "price": 3.0501
-      },
-      {
-        "t": "2026-12-07T19:00:00Z",
-        "price": 3.06
-      },
-      {
-        "t": "2026-12-07T19:05:00Z",
-        "price": 3.06
-      },
-      {
-        "t": "2026-12-07T19:10:00Z",
-        "price": 3.06
-      },
-      {
-        "t": "2026-12-07T19:15:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T19:20:00Z",
-        "price": 3.06
-      },
-      {
-        "t": "2026-12-07T19:25:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T19:30:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T19:35:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T19:40:00Z",
-        "price": 3.0602
-      },
-      {
-        "t": "2026-12-07T19:45:00Z",
-        "price": 3.07
-      },
-      {
-        "t": "2026-12-07T19:50:00Z",
-        "price": 3.07
-      },
-      {
-        "t": "2026-12-07T19:55:00Z",
-        "price": 3.055
-      },
-      {
-        "t": "2026-12-07T20:00:00Z",
-        "price": 3.065
-      },
-      {
-        "t": "2026-12-07T20:05:00Z",
-        "price": 3.07
-      },
-      {
-        "t": "2026-12-07T20:10:00Z",
-        "price": 3.08
-      },
-      {
-        "t": "2026-12-07T20:15:00Z",
-        "price": 3.07
-      },
-      {
-        "t": "2026-12-07T20:20:00Z",
-        "price": 3.075
-      },
-      {
-        "t": "2026-12-07T20:25:00Z",
-        "price": 3.075
-      },
-      {
-        "t": "2026-12-07T20:30:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T20:35:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T20:40:00Z",
-        "price": 3.075
-      },
-      {
-        "t": "2026-12-07T20:45:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T20:50:00Z",
-        "price": 3.085
-      },
-      {
-        "t": "2026-12-07T20:55:00Z",
+        "t": "2026-12-08T15:20:00Z",
         "price": 3.12
       },
       {
-        "t": "2026-12-07T21:00:00Z",
-        "price": 3.11
+        "t": "2026-12-08T15:25:00Z",
+        "price": 3.13
+      },
+      {
+        "t": "2026-12-08T15:30:00Z",
+        "price": 3.155
+      },
+      {
+        "t": "2026-12-08T15:35:00Z",
+        "price": 3.125
+      },
+      {
+        "t": "2026-12-08T15:40:00Z",
+        "price": 3.1099
+      },
+      {
+        "t": "2026-12-08T15:45:00Z",
+        "price": 3.1094
+      },
+      {
+        "t": "2026-12-08T15:50:00Z",
+        "price": 3.085
+      },
+      {
+        "t": "2026-12-08T15:55:00Z",
+        "price": 3.1099
+      },
+      {
+        "t": "2026-12-08T16:00:00Z",
+        "price": 3.0901
+      },
+      {
+        "t": "2026-12-08T16:04:34Z",
+        "price": 3.09
       }
     ],
     "price_history_range": "1mo",
@@ -748,22 +516,6 @@
         "relevance_score": 7
       },
       {
-        "title": "Recursion Pharmaceuticals Stock Climbs 13% As AI Drug Pipeline Progress And Spending Cuts Boost Sentiment - TIKR.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXZucEV1RVhmR2hueWw5YzhVd3FwM3VwbGFQOEdNeHlrTFVtaVpldW1EaW5jM0RNa2dKLXdEVE9yWExmWjBuYWw2S19HQU56RTMzRV96N0V5R1V5MnBqdGNRWkpIeVB0aXRfQlBNNDJENHp5T0RCZXZlMFVqcWxQNlVsU2VGTTVYZFdQelVJTWFOd01jQXJBaw?oc=5",
-        "published_at": "2026-08-20T07:00:00Z",
-        "source": "TIKR.com",
-        "query": "Recursion Pharmaceuticals RXRX stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 19
-      },
-      {
         "title": "RXRX Prognose — Kursziel für 2027 - TradingView",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02NmRRWTJ1NjJLSm5rTUVUeTZoTndlQ0tyV3RwbGlrQ2laOGhKNXVxV2hYZzgzcExqY3BFRWhPd3ZmMkNUR21zUnFMWGozeDd6UkpWV09PTmVDeUJhTTM5b2Fld2d2Rzk4RkUzN1pER3JPbF9rME1xdg?oc=5",
         "published_at": "2026-06-25T12:31:22Z",
@@ -794,6 +546,22 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 25
+      },
+      {
+        "title": "Recursion Pharmaceuticals, Inc. (RXRX) Aktuelle Nachrichten und Schlagzeilen zu Aktien - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mVThhb1Z3elo1RGVReXNyN0pMV2YxUGZ1MlVaalV4bjloV2FZb19Kc28za3Q0OXRPaHhPS19aSXFFeEdha2R4c3hfYmRtYmZPdWFxRlhPLXg?oc=5",
+        "published_at": "2021-05-05T23:38:28Z",
+        "source": "Yahoo! Finanzen Deutschland",
+        "query": "Recursion Pharmaceuticals RXRX stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 26
       },
       {
         "title": "Recursion Pharmaceuticals, Inc. (RXRX) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
@@ -932,7 +700,7 @@
       {
         "form": "424B5",
         "filingDate": "2026-10-15",
-        "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000134/rxrx-finalprosuppxoct2026o.htm",
+        "url": "https://www.sec.gov/Archives/edgar/data/1601830/000160183026000134/exfilingfees.htm",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
       },
@@ -988,24 +756,14 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT05085561",
-        "title": "The Symptomatic Cerebral Cavernous Malformation Trial of REC-994",
-        "status": "COMPLETED",
-        "phase": "PHASE2",
-        "conditions": "Cerebral Cavernous Malformation",
+        "nct_id": "NCT06678659",
+        "title": "A Study of REC-1245 in Participants With Unresectable, Locally Advanced, or Metastatic Cancer",
+        "status": "RECRUITING",
+        "phase": "PHASE1, PHASE2",
+        "conditions": "Unresectable, Locally Advanced, Metastatic Cancers, Relapsed/Refractory Lymphomas",
         "last_update": "",
-        "start_date": "2022-03-17",
-        "url": "https://clinicaltrials.gov/study/NCT05085561"
-      },
-      {
-        "nct_id": "NCT06980116",
-        "title": "Dose Determining Study of EXS73565 in Participants With Relapsed or Refractory B-Cell Malignancies",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "phase": "PHASE1",
-        "conditions": "Relapsed or Refractory B-cell Malignancies, Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL), Follicular Lymphoma (FL), Marginal Zone Lymphoma (MZL)",
-        "last_update": "",
-        "start_date": "2025-03-31",
-        "url": "https://clinicaltrials.gov/study/NCT06980116"
+        "start_date": "2024-11-21",
+        "url": "https://clinicaltrials.gov/study/NCT06678659"
       },
       {
         "nct_id": "NCT05130866",
@@ -1018,6 +776,26 @@
         "url": "https://clinicaltrials.gov/study/NCT05130866"
       },
       {
+        "nct_id": "NCT06005974",
+        "title": "A Study of REC-4881 in Participants With Cancers Which Have an AXIN1 or APC Mutation",
+        "status": "TERMINATED",
+        "phase": "PHASE2",
+        "conditions": "AXIN1 Gene Mutation, APC Gene Mutation, Solid Tumor",
+        "last_update": "",
+        "start_date": "2024-01-15",
+        "url": "https://clinicaltrials.gov/study/NCT06005974"
+      },
+      {
+        "nct_id": "NCT06980116",
+        "title": "Dose Determining Study of EXS73565 in Participants With Relapsed or Refractory B-Cell Malignancies",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "PHASE1",
+        "conditions": "Relapsed or Refractory B-cell Malignancies, Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL), Follicular Lymphoma (FL), Marginal Zone Lymphoma (MZL)",
+        "last_update": "",
+        "start_date": "2025-03-31",
+        "url": "https://clinicaltrials.gov/study/NCT06980116"
+      },
+      {
         "nct_id": "NCT07517198",
         "title": "Dose Determining Study of EXS74539 (REC-4539) in Participants With Select Solid Tumors",
         "status": "RECRUITING",
@@ -1026,6 +804,36 @@
         "last_update": "",
         "start_date": "2026-04-13",
         "url": "https://clinicaltrials.gov/study/NCT07517198"
+      },
+      {
+        "nct_id": "NCT06536465",
+        "title": "The Clostridioides Difficile Trial of REC-3964",
+        "status": "TERMINATED",
+        "phase": "PHASE2",
+        "conditions": "Recurrent Clostridioides Difficile Infection",
+        "last_update": "",
+        "start_date": "2024-10-14",
+        "url": "https://clinicaltrials.gov/study/NCT06536465"
+      },
+      {
+        "nct_id": "NCT05085561",
+        "title": "The Symptomatic Cerebral Cavernous Malformation Trial of REC-994",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "conditions": "Cerebral Cavernous Malformation",
+        "last_update": "",
+        "start_date": "2022-03-17",
+        "url": "https://clinicaltrials.gov/study/NCT05085561"
+      },
+      {
+        "nct_id": "NCT05985655",
+        "title": "Study to Assess GTAEXS617 in Participants With Advanced Solid Tumors",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "PHASE1, PHASE2",
+        "conditions": "Head and Neck Squamous Cell Carcinoma (HNSCC), Pancreatic Adenocarcinoma, Non-small Cell Lung Cancer (NSCLC), Platinum-resistant High-grade Epithelial Ovarian, Primary Peritoneal, or Fallopian Tube Cancers (HGSOC)",
+        "last_update": "",
+        "start_date": "2023-07-06",
+        "url": "https://clinicaltrials.gov/study/NCT05985655"
       },
       {
         "nct_id": "NCT07819136",
@@ -1046,46 +854,6 @@
         "last_update": "",
         "start_date": "2023-07-10",
         "url": "https://clinicaltrials.gov/study/NCT05552755"
-      },
-      {
-        "nct_id": "NCT06536465",
-        "title": "The Clostridioides Difficile Trial of REC-3964",
-        "status": "TERMINATED",
-        "phase": "PHASE2",
-        "conditions": "Recurrent Clostridioides Difficile Infection",
-        "last_update": "",
-        "start_date": "2024-10-14",
-        "url": "https://clinicaltrials.gov/study/NCT06536465"
-      },
-      {
-        "nct_id": "NCT06678659",
-        "title": "A Study of REC-1245 in Participants With Unresectable, Locally Advanced, or Metastatic Cancer",
-        "status": "RECRUITING",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "Unresectable, Locally Advanced, Metastatic Cancers, Relapsed/Refractory Lymphomas",
-        "last_update": "",
-        "start_date": "2024-11-21",
-        "url": "https://clinicaltrials.gov/study/NCT06678659"
-      },
-      {
-        "nct_id": "NCT06005974",
-        "title": "A Study of REC-4881 in Participants With Cancers Which Have an AXIN1 or APC Mutation",
-        "status": "TERMINATED",
-        "phase": "PHASE2",
-        "conditions": "AXIN1 Gene Mutation, APC Gene Mutation, Solid Tumor",
-        "last_update": "",
-        "start_date": "2024-01-15",
-        "url": "https://clinicaltrials.gov/study/NCT06005974"
-      },
-      {
-        "nct_id": "NCT05985655",
-        "title": "Study to Assess GTAEXS617 in Participants With Advanced Solid Tumors",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "Head and Neck Squamous Cell Carcinoma (HNSCC), Pancreatic Adenocarcinoma, Non-small Cell Lung Cancer (NSCLC), Platinum-resistant High-grade Epithelial Ovarian, Primary Peritoneal, or Fallopian Tube Cancers (HGSOC)",
-        "last_update": "",
-        "start_date": "2023-07-06",
-        "url": "https://clinicaltrials.gov/study/NCT05985655"
       }
     ],
     "detected_triggers": [
