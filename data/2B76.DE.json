@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$16.83",
-      "note": "Auto-Update: -3.66% vs. vorheriger Schlusskurs",
+      "value": "$16.76",
+      "note": "Auto-Update: -4.1% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -137,15 +137,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-08T16:04:51Z",
+    "last_update_utc": "2026-12-09T01:59:12Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 16.834,
+      "regularMarketPrice": 16.758,
       "previousClose": 17.474,
-      "change": -0.64,
-      "changePercent": -3.66,
-      "regularMarketTime": "2026-12-08T15:45:26Z",
+      "change": -0.716,
+      "changePercent": -4.1,
+      "regularMarketTime": "2026-12-08T16:35:52Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -243,10 +243,6 @@
       {
         "t": "2026-12-07T08:00:00Z",
         "price": 16.798
-      },
-      {
-        "t": "2026-12-08T08:00:00Z",
-        "price": 16.834
       }
     ],
     "price_history_1d": [
@@ -531,13 +527,65 @@
         "price": 16.82
       },
       {
-        "t": "2026-12-08T15:45:26Z",
+        "t": "2026-12-08T15:45:00Z",
         "price": 16.834
+      },
+      {
+        "t": "2026-12-08T15:50:00Z",
+        "price": 16.838
+      },
+      {
+        "t": "2026-12-08T15:55:00Z",
+        "price": 16.788
+      },
+      {
+        "t": "2026-12-08T16:00:00Z",
+        "price": 16.76
+      },
+      {
+        "t": "2026-12-08T16:05:00Z",
+        "price": 16.78
+      },
+      {
+        "t": "2026-12-08T16:10:00Z",
+        "price": 16.762
+      },
+      {
+        "t": "2026-12-08T16:15:00Z",
+        "price": 16.758
+      },
+      {
+        "t": "2026-12-08T16:20:00Z",
+        "price": 16.758
+      },
+      {
+        "t": "2026-12-08T16:25:00Z",
+        "price": 16.766
+      },
+      {
+        "t": "2026-12-08T16:30:00Z",
+        "price": 16.758
       }
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [
+      {
+        "title": "L&G Cyber Security UCITS ETF (USPY.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HMG9BaGVVNy1FT1pXMjZwdXR6NzlXeG5GMmpNXzVEb3dlSEY2M3ZvNU1SNFZMQ3hfU0dQMDhsMFdWcjlLUnZLRHFqcU9XelFGMzRtVlBB?oc=5",
+        "published_at": "2026-12-05T14:44:13Z",
+        "source": "Yahoo Finanzen Deutschland",
+        "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 5
+      },
       {
         "title": "iShares MSCI Global Semiconductors UCITS ETF USD Acc (SEC0.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PNE4tbEVtNENqZ3pNNnN4aDY3eko2dk9KZUxmWmVOaW03SHZMUVJEVG5SclB2ZGFsT0NaSGpXb2pKUlM2SXdtajBoclRGWEU0LXRVTlV3?oc=5",
@@ -639,22 +687,6 @@
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LOXgyZnpaVzBHamRWZzhrVU9rdHRmSjZQRDRZRm9vdFBHWV9oQVhKTW1FRTNhNFhZR2xTVUZyZF93WHh4MXNPSUpKenBQTEZIa2VrOG9R?oc=5",
         "published_at": "2019-10-13T05:43:12Z",
         "source": "Yahoo! Finanzen Deutschland",
-        "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 9
-      },
-      {
-        "title": "iShares MSCI China UCITS ETF USD Acc (ICGA.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LMG1iemtwbF9PRWM5Vm00MU9KdlVVVnNqeWtuSHQyY2ZWazZqSjNBTzZFTGk1N1FHYXRtRVhRV0M4T3ZmOHljSXhOSHRVWldSalQ4RzNR?oc=5",
-        "published_at": "2019-10-12T05:47:33Z",
-        "source": "Yahoo Finanzen Deutschland",
         "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
