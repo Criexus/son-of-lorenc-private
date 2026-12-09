@@ -192,7 +192,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-09T01:59:00Z",
+    "last_update_utc": "2026-12-09T14:11:34Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -294,6 +294,10 @@
       {
         "t": "2026-12-07T14:30:00Z",
         "price": 1.873
+      },
+      {
+        "t": "2026-12-08T14:30:00Z",
+        "price": 1.77
       }
     ],
     "price_history_1d": [
@@ -344,24 +348,7 @@
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
-    "news": [
-      {
-        "title": "Haoxi Health Technology Limited (HAO) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VN19Cbmo0TFFERHVWbmVmMHFDaWlmS1ZHQXhSN2N0eWFjR2RGRjJKVnBTcERLT3ZYdEZTYUtpVE5sNWhaazdMNzNnNGlEWjR2?oc=5",
-        "published_at": "2017-11-06T16:19:20Z",
-        "source": "Yahoo! Finanzen Deutschland",
-        "query": "HAO stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 23
-      }
-    ],
+    "news": [],
     "sec_filings": [
       {
         "form": "6-K",
@@ -506,154 +493,154 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT06333821",
-        "title": "A Study of Nimotuzumab Plus Concurrent Chemoradiotherapy Sequential Maintenance Treatment for Cervical Carcinoma",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE3",
-        "conditions": "Cervical Cancer",
+        "nct_id": "NCT06926439",
+        "title": "Prediction of Detoxification Effect of Fat Emulsion Based on Drug Diffusion Law",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phase": "",
+        "conditions": "Poisoning, Toxicokinetics, Lipid Emulsion",
         "last_update": "",
-        "start_date": "2024-04-01",
-        "url": "https://clinicaltrials.gov/study/NCT06333821"
+        "start_date": "2024-06-01",
+        "url": "https://clinicaltrials.gov/study/NCT06926439"
       },
       {
-        "nct_id": "NCT07912606",
-        "title": "D2 Gastrectomy With or Without Para-Aortic Lymph Node Dissection After Chemoimmunotherapy for Gastric Cancer",
+        "nct_id": "NCT06941948",
+        "title": "Sleep Disorders and Tumor Immune Microenvironment",
+        "status": "RECRUITING",
+        "phase": "",
+        "conditions": "Impact of Sleep Disorders on Tumor Immune Microenvironment and Clinical Outcomes in Lung Cancer",
+        "last_update": "",
+        "start_date": "2025-05-01",
+        "url": "https://clinicaltrials.gov/study/NCT06941948"
+      },
+      {
+        "nct_id": "NCT04525209",
+        "title": "Integrative Proteomic Characterization of Pancreatic Ductal Adenocarcinoma",
+        "status": "UNKNOWN",
+        "phase": "",
+        "conditions": "Tumor Tissues and Non-tumor Tissues From PDAC Patients Were Used for Genomic and Transcriptome Sequencing Analysis and Proteomics and Phosphorylated Proteomics",
+        "last_update": "",
+        "start_date": "2020-10-01",
+        "url": "https://clinicaltrials.gov/study/NCT04525209"
+      },
+      {
+        "nct_id": "NCT07416058",
+        "title": "PHOENIX: QL1706 Plus Chemotherapy and Bevacizumab in AGA-Resistant, PD-L1 ≥50% Non-Squamous NSCLC",
+        "status": "RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "Lung Adenocarcinoma",
+        "last_update": "",
+        "start_date": "2026-04-30",
+        "url": "https://clinicaltrials.gov/study/NCT07416058"
+      },
+      {
+        "nct_id": "NCT06978933",
+        "title": "FGF19 Overexpression Combination Unified Study in HCC-19",
+        "status": "RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "HCC - Hepatocellular Carcinoma",
+        "last_update": "",
+        "start_date": "2025-04-30",
+        "url": "https://clinicaltrials.gov/study/NCT06978933"
+      },
+      {
+        "nct_id": "NCT04218916",
+        "title": "Rhodiola Rosea for Coronary Microvascular Disease",
+        "status": "UNKNOWN",
+        "phase": "PHASE2, PHASE3",
+        "conditions": "Coronary Microvascular Disease",
+        "last_update": "",
+        "start_date": "2020-01",
+        "url": "https://clinicaltrials.gov/study/NCT04218916"
+      },
+      {
+        "nct_id": "NCT06300216",
+        "title": "A Real-world Study of Octreotide Microspheres in Chinese Patients With Neuroendocrine Tumors",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "",
+        "conditions": "Neuroendocrine Tumors",
+        "last_update": "",
+        "start_date": "2024-03-26",
+        "url": "https://clinicaltrials.gov/study/NCT06300216"
+      },
+      {
+        "nct_id": "NCT07902258",
+        "title": "An Exploratory Study of Single-Dose Neoadjuvant Nivolumab Without Surgical Delay in Patients With Resectable HCC",
         "status": "NOT_YET_RECRUITING",
         "phase": "PHASE2",
-        "conditions": "Gastric Adenocarcinoma, Gastroesophageal Junction Adenocarcinoma",
+        "conditions": "Hepato Cellular Carcinoma (HCC), Immune Checkpoint Inhibitor, Neoadjuvant Therapy",
         "last_update": "",
-        "start_date": "2026-11-01",
-        "url": "https://clinicaltrials.gov/study/NCT07912606"
+        "start_date": "2026-11-02",
+        "url": "https://clinicaltrials.gov/study/NCT07902258"
       },
       {
-        "nct_id": "NCT07737938",
-        "title": "Lactic Acid Bacteria for Reducing Blue Light-Induced Eye Fatigue",
-        "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Digital Eye Strain (DES)",
-        "last_update": "",
-        "start_date": "2026-09-04",
-        "url": "https://clinicaltrials.gov/study/NCT07737938"
-      },
-      {
-        "nct_id": "NCT05215457",
-        "title": "Severity Indices of Diquat Poisoning for Triage and Prognosis in Acute Diquat Poisoning",
+        "nct_id": "NCT01237483",
+        "title": "Reirradiation and Erbitux in the HNSCC",
         "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Diquat Poisoning",
+        "phase": "PHASE2",
+        "conditions": "Head and Neck Cancer Squamous Cell",
         "last_update": "",
-        "start_date": "2022-02-01",
-        "url": "https://clinicaltrials.gov/study/NCT05215457"
+        "start_date": "2010-10",
+        "url": "https://clinicaltrials.gov/study/NCT01237483"
       },
       {
-        "nct_id": "NCT05362201",
-        "title": "Application of the Visualization of Treatment Objective (VTO) Analyses in Fabricating Anterior Repositioning Splints",
-        "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Temporomandibular Joint Disorders",
-        "last_update": "",
-        "start_date": "2022-04-01",
-        "url": "https://clinicaltrials.gov/study/NCT05362201"
-      },
-      {
-        "nct_id": "NCT02292030",
-        "title": "Cardioversion of Atrial Fibrillation Accompanied by Chronic Heart Faliure",
+        "nct_id": "NCT04812600",
+        "title": "Microfluidic-based Tactile Sensor in Cardiac Rehabilitation",
         "status": "UNKNOWN",
         "phase": "",
-        "conditions": "Chronic Heart Failure",
+        "conditions": "Cardiovascular Diseases, Vascular Stiffness, Endothelial Dysfunction",
         "last_update": "",
-        "start_date": "2014-11",
-        "url": "https://clinicaltrials.gov/study/NCT02292030"
+        "start_date": "2021-03-20",
+        "url": "https://clinicaltrials.gov/study/NCT04812600"
       },
       {
-        "nct_id": "NCT07767409",
-        "title": "Outpatient Physiotherapy vs. mHealth Exercise and Self-Management for Knee Osteoarthritis (MOKneeTOR)",
-        "status": "RECRUITING",
+        "nct_id": "NCT01862172",
+        "title": "Focal Cortical Atrophy After Myocardial Internal Capsule",
+        "status": "COMPLETED",
         "phase": "NA",
-        "conditions": "Knee Osteoarthristis",
+        "conditions": "Ischemic Stroke",
         "last_update": "",
-        "start_date": "2026-06-18",
-        "url": "https://clinicaltrials.gov/study/NCT07767409"
+        "start_date": "2013-02",
+        "url": "https://clinicaltrials.gov/study/NCT01862172"
       },
       {
-        "nct_id": "NCT02830711",
-        "title": "The Impact of a 3-day High-altitude Mountain Trek on the Emotional States of Children",
-        "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "Emotions",
-        "last_update": "",
-        "start_date": "2011-05",
-        "url": "https://clinicaltrials.gov/study/NCT02830711"
-      },
-      {
-        "nct_id": "NCT06834971",
-        "title": "Colistin Methanesulfonate Sodium Inhalation for Prophylaxis of Ventilator-Associated Pneumonia (CIVAP): A Prospective, Multicentre, Double-Blind, Randomized, Placebo-Controlled Trial",
-        "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Ventilator-Associated Pneumonia (VAP)",
-        "last_update": "",
-        "start_date": "2025-07-15",
-        "url": "https://clinicaltrials.gov/study/NCT06834971"
-      },
-      {
-        "nct_id": "NCT07253181",
-        "title": "Tenecteplase Before Interhospital Transfer for EVT in Acute Anterior Circulation LVO at 4.5-24 Hours",
+        "nct_id": "NCT06781944",
+        "title": "OBINOTUZUMAB Versus Cyclophosphamide + Glucocorticoids in Primary Membranous Nephropathy(Blossom Study)",
         "status": "RECRUITING",
         "phase": "PHASE3",
-        "conditions": "Acute Ischemic Stroke, Large Vessel Occlusion, Transportation of Patients",
+        "conditions": "Primary Membranous Nephropathy",
         "last_update": "",
-        "start_date": "2026-01-06",
-        "url": "https://clinicaltrials.gov/study/NCT07253181"
+        "start_date": "2024-10-23",
+        "url": "https://clinicaltrials.gov/study/NCT06781944"
       },
       {
-        "nct_id": "NCT02534545",
-        "title": "Remote Ischemic Conditioning for Avoiding Recurrence of Symptomatic Intracranial Atherosclerotic Stenosis (sICAS)",
-        "status": "UNKNOWN",
+        "nct_id": "NCT07964177",
+        "title": "Effects of Sucralose in Hypercholesterolemic Adults",
+        "status": "NOT_YET_RECRUITING",
         "phase": "NA",
-        "conditions": "Intracranial Atherosclerosis",
+        "conditions": "Hypercholesterolaemia",
         "last_update": "",
-        "start_date": "2015-10",
-        "url": "https://clinicaltrials.gov/study/NCT02534545"
+        "start_date": "2026-11-30",
+        "url": "https://clinicaltrials.gov/study/NCT07964177"
       },
       {
-        "nct_id": "NCT03084809",
-        "title": "Chemotherapy Combined With CIK Treating Colon Cancer",
-        "status": "COMPLETED",
-        "phase": "PHASE4",
-        "conditions": "Colorectal Cancer, Cytokine-induced Killer Cells, Postoperative Complications, Survival",
-        "last_update": "",
-        "start_date": "2012-05-06",
-        "url": "https://clinicaltrials.gov/study/NCT03084809"
-      },
-      {
-        "nct_id": "NCT03636165",
-        "title": "Scalp Infiltration With Methylprednisolone Plus Ropivacaine for Post-Craniotomy Pain in Children",
+        "nct_id": "NCT03046407",
+        "title": "Treatment of Dry Age Related Macular Degeneration Disease With Retinal Pigment Epithelium Derived From Human Embryonic Stem Cells",
         "status": "UNKNOWN",
-        "phase": "PHASE4",
-        "conditions": "Pain, Postoperative, Post-Craniotomy Headache",
-        "last_update": "",
-        "start_date": "2022-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT03636165"
-      },
-      {
-        "nct_id": "NCT03438812",
-        "title": "Dehydroepiandrosterone Maintain Mitochondrial Quality of Cumulus Cells in Poor Ovarian Responders",
-        "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Poor Responders, Dehydroepiandrosterone",
+        "phase": "PHASE1, PHASE2",
+        "conditions": "Dry Age-related Macular Degeneration",
         "last_update": "",
         "start_date": "2017-09-06",
-        "url": "https://clinicaltrials.gov/study/NCT03438812"
+        "url": "https://clinicaltrials.gov/study/NCT03046407"
       },
       {
-        "nct_id": "NCT06699407",
-        "title": "Qishenyiqi for Ventricular Remodeling After Myocardial Infarction",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE4",
-        "conditions": "Chronic Stable Heart Failure",
+        "nct_id": "NCT01409967",
+        "title": "The Impact of Red Packed Cells Transfusion on the Main Biological Markers to Determine the Etiology of Anemias",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "Anemia",
         "last_update": "",
-        "start_date": "2024-11-20",
-        "url": "https://clinicaltrials.gov/study/NCT06699407"
+        "start_date": "2011-05",
+        "url": "https://clinicaltrials.gov/study/NCT01409967"
       }
     ],
     "detected_triggers": [
@@ -684,74 +671,50 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Chemotherapy Combined With CIK Treating Colon Cancer",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE4",
-        "source": "NCT03084809",
-        "date": "2012-05-06"
+        "title": "Reirradiation and Erbitux in the HNSCC",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
+        "source": "NCT01237483",
+        "date": "2010-10"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Remote Ischemic Conditioning for Avoiding Recurrence of Symptomatic Intracranial Atherosclerotic Stenosis (sICAS)",
-        "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT02534545",
-        "date": "2015-10"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Dehydroepiandrosterone Maintain Mitochondrial Quality of Cumulus Cells in Poor Ovarian Responders",
+        "title": "Focal Cortical Atrophy After Myocardial Internal Capsule",
         "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT03438812",
+        "source": "NCT01862172",
+        "date": "2013-02"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Treatment of Dry Age Related Macular Degeneration Disease With Retinal Pigment Epithelium Derived From Human Embryonic Stem Cells",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE1, PHASE2",
+        "source": "NCT03046407",
         "date": "2017-09-06"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Application of the Visualization of Treatment Objective (VTO) Analyses in Fabricating Anterior Repositioning Splints",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT05362201",
-        "date": "2022-04-01"
+        "title": "Rhodiola Rosea for Coronary Microvascular Disease",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE2, PHASE3",
+        "source": "NCT04218916",
+        "date": "2020-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Scalp Infiltration With Methylprednisolone Plus Ropivacaine for Post-Craniotomy Pain in Children",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE4",
-        "source": "NCT03636165",
-        "date": "2022-09-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "A Study of Nimotuzumab Plus Concurrent Chemoradiotherapy Sequential Maintenance Treatment for Cervical Carcinoma",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE3",
-        "source": "NCT06333821",
-        "date": "2024-04-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Qishenyiqi for Ventricular Remodeling After Myocardial Infarction",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE4",
-        "source": "NCT06699407",
-        "date": "2024-11-20"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Colistin Methanesulfonate Sodium Inhalation for Prophylaxis of Ventilator-Associated Pneumonia (CIVAP): A Prospective, Multicentre, Double-Blind, Randomized, Placebo-Controlled Trial",
-        "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT06834971",
-        "date": "2025-07-15"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Tenecteplase Before Interhospital Transfer for EVT in Acute Anterior Circulation LVO at 4.5-24 Hours",
+        "title": "OBINOTUZUMAB Versus Cyclophosphamide + Glucocorticoids in Primary Membranous Nephropathy(Blossom Study)",
         "reason": "Studienregister-Treffer: RECRUITING PHASE3",
-        "source": "NCT07253181",
-        "date": "2026-01-06"
+        "source": "NCT06781944",
+        "date": "2024-10-23"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "FGF19 Overexpression Combination Unified Study in HCC-19",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
+        "source": "NCT06978933",
+        "date": "2025-04-30"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -768,6 +731,14 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-04-22"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "PHOENIX: QL1706 Plus Chemotherapy and Bevacizumab in AGA-Resistant, PD-L1 ≥50% Non-Squamous NSCLC",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
+        "source": "NCT07416058",
+        "date": "2026-04-30"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -802,14 +773,6 @@
         "date": "2026-06-04"
       },
       {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Outpatient Physiotherapy vs. mHealth Exercise and Self-Management for Knee Osteoarthritis (MOKneeTOR)",
-        "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT07767409",
-        "date": "2026-06-18"
-      },
-      {
         "type": "SEC · Finanzbericht",
         "level": "medium",
         "title": "6-K · 2026-06-24",
@@ -834,14 +797,6 @@
         "date": "2026-07-13"
       },
       {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Lactic Acid Bacteria for Reducing Blue Light-Induced Eye Fatigue",
-        "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT07737938",
-        "date": "2026-09-04"
-      },
-      {
         "type": "SEC · Finanzbericht",
         "level": "medium",
         "title": "20-F · 2026-09-30",
@@ -852,10 +807,18 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "D2 Gastrectomy With or Without Para-Aortic Lymph Node Dissection After Chemoimmunotherapy for Gastric Cancer",
+        "title": "An Exploratory Study of Single-Dose Neoadjuvant Nivolumab Without Surgical Delay in Patients With Resectable HCC",
         "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
-        "source": "NCT07912606",
-        "date": "2026-11-01"
+        "source": "NCT07902258",
+        "date": "2026-11-02"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Effects of Sucralose in Hypercholesterolemic Adults",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
+        "source": "NCT07964177",
+        "date": "2026-11-30"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -868,26 +831,50 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "The Impact of a 3-day High-altitude Mountain Trek on the Emotional States of Children",
-        "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT02830711",
+        "title": "The Impact of Red Packed Cells Transfusion on the Main Biological Markers to Determine the Etiology of Anemias",
+        "reason": "Studienregister-Treffer: COMPLETED ",
+        "source": "NCT01409967",
         "date": "2011-05"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Cardioversion of Atrial Fibrillation Accompanied by Chronic Heart Faliure",
+        "title": "Integrative Proteomic Characterization of Pancreatic Ductal Adenocarcinoma",
         "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT02292030",
-        "date": "2014-11"
+        "source": "NCT04525209",
+        "date": "2020-10-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Severity Indices of Diquat Poisoning for Triage and Prognosis in Acute Diquat Poisoning",
-        "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT05215457",
-        "date": "2022-02-01"
+        "title": "Microfluidic-based Tactile Sensor in Cardiac Rehabilitation",
+        "reason": "Studienregister-Treffer: UNKNOWN ",
+        "source": "NCT04812600",
+        "date": "2021-03-20"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "A Real-world Study of Octreotide Microspheres in Chinese Patients With Neuroendocrine Tumors",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING ",
+        "source": "NCT06300216",
+        "date": "2024-03-26"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "Prediction of Detoxification Effect of Fat Emulsion Based on Drug Diffusion Law",
+        "reason": "Studienregister-Treffer: ACTIVE_NOT_RECRUITING ",
+        "source": "NCT06926439",
+        "date": "2024-06-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "Sleep Disorders and Tumor Immune Microenvironment",
+        "reason": "Studienregister-Treffer: RECRUITING ",
+        "source": "NCT06941948",
+        "date": "2025-05-01"
       },
       {
         "type": "SEC Filing",
