@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.72",
-      "note": "Auto-Update: -12.69% vs. vorheriger Schlusskurs",
+      "value": "$1.68",
+      "note": "Auto-Update: -6.09% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,15 +192,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-10T05:08:04Z",
+    "last_update_utc": "2026-12-10T21:06:52Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.72,
-      "previousClose": 1.97,
-      "change": -0.25,
-      "changePercent": -12.69,
-      "regularMarketTime": "2026-12-09T21:00:00Z",
+      "regularMarketPrice": 1.68,
+      "previousClose": 1.789,
+      "change": -0.109,
+      "changePercent": -6.09,
+      "regularMarketTime": "2026-12-10T20:23:29Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -215,10 +215,6 @@
       "fiftyTwoWeekRange": "1.53 – 4352.0"
     },
     "price_history": [
-      {
-        "t": "2026-11-10T14:30:00Z",
-        "price": 1.93
-      },
       {
         "t": "2026-11-11T14:30:00Z",
         "price": 1.855
@@ -298,68 +294,80 @@
       {
         "t": "2026-12-09T14:30:00Z",
         "price": 1.72
+      },
+      {
+        "t": "2026-12-10T14:30:00Z",
+        "price": 1.68
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-09T14:35:00Z",
-        "price": 1.7514
+        "t": "2026-12-10T14:40:00Z",
+        "price": 1.68
       },
       {
-        "t": "2026-12-09T14:45:00Z",
-        "price": 1.77
+        "t": "2026-12-10T14:50:00Z",
+        "price": 1.695
       },
       {
-        "t": "2026-12-09T15:00:00Z",
-        "price": 1.78
+        "t": "2026-12-10T15:20:00Z",
+        "price": 1.6807
       },
       {
-        "t": "2026-12-09T15:05:00Z",
-        "price": 1.78
+        "t": "2026-12-10T15:50:00Z",
+        "price": 1.695
       },
       {
-        "t": "2026-12-09T15:10:00Z",
-        "price": 1.66
+        "t": "2026-12-10T16:55:00Z",
+        "price": 1.67
       },
       {
-        "t": "2026-12-09T15:25:00Z",
+        "t": "2026-12-10T17:10:00Z",
+        "price": 1.695
+      },
+      {
+        "t": "2026-12-10T17:45:00Z",
         "price": 1.7
       },
       {
-        "t": "2026-12-09T15:45:00Z",
-        "price": 1.725
+        "t": "2026-12-10T17:55:00Z",
+        "price": 1.7101
       },
       {
-        "t": "2026-12-09T15:50:00Z",
-        "price": 1.75
+        "t": "2026-12-10T18:00:00Z",
+        "price": 1.77
       },
       {
-        "t": "2026-12-09T16:35:00Z",
-        "price": 1.74
+        "t": "2026-12-10T18:05:00Z",
+        "price": 1.95
       },
       {
-        "t": "2026-12-09T16:40:00Z",
-        "price": 1.75
+        "t": "2026-12-10T18:10:00Z",
+        "price": 2.03
       },
       {
-        "t": "2026-12-09T19:40:00Z",
-        "price": 1.73
+        "t": "2026-12-10T18:20:00Z",
+        "price": 1.78
       },
       {
-        "t": "2026-12-09T20:30:00Z",
-        "price": 1.72
+        "t": "2026-12-10T18:25:00Z",
+        "price": 1.8999
       },
       {
-        "t": "2026-12-09T20:45:00Z",
-        "price": 1.72
+        "t": "2026-12-10T18:50:00Z",
+        "price": 1.7801
       },
       {
-        "t": "2026-12-09T20:50:00Z",
-        "price": 1.72
+        "t": "2026-12-10T19:20:00Z",
+        "price": 1.8
       },
       {
-        "t": "2026-12-09T21:00:00Z",
-        "price": 1.72
+        "t": "2026-12-10T19:25:00Z",
+        "price": 1.651
+      },
+      {
+        "t": "2026-12-10T20:20:00Z",
+        "price": 1.65
       }
     ],
     "price_history_range": "1mo",
@@ -509,154 +517,154 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT06926439",
-        "title": "Prediction of Detoxification Effect of Fat Emulsion Based on Drug Diffusion Law",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "phase": "",
-        "conditions": "Poisoning, Toxicokinetics, Lipid Emulsion",
-        "last_update": "",
-        "start_date": "2024-06-01",
-        "url": "https://clinicaltrials.gov/study/NCT06926439"
-      },
-      {
-        "nct_id": "NCT06941948",
-        "title": "Sleep Disorders and Tumor Immune Microenvironment",
-        "status": "RECRUITING",
-        "phase": "",
-        "conditions": "Impact of Sleep Disorders on Tumor Immune Microenvironment and Clinical Outcomes in Lung Cancer",
-        "last_update": "",
-        "start_date": "2025-05-01",
-        "url": "https://clinicaltrials.gov/study/NCT06941948"
-      },
-      {
-        "nct_id": "NCT04525209",
-        "title": "Integrative Proteomic Characterization of Pancreatic Ductal Adenocarcinoma",
-        "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "Tumor Tissues and Non-tumor Tissues From PDAC Patients Were Used for Genomic and Transcriptome Sequencing Analysis and Proteomics and Phosphorylated Proteomics",
-        "last_update": "",
-        "start_date": "2020-10-01",
-        "url": "https://clinicaltrials.gov/study/NCT04525209"
-      },
-      {
-        "nct_id": "NCT07416058",
-        "title": "PHOENIX: QL1706 Plus Chemotherapy and Bevacizumab in AGA-Resistant, PD-L1 ≥50% Non-Squamous NSCLC",
-        "status": "RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "Lung Adenocarcinoma",
-        "last_update": "",
-        "start_date": "2026-04-30",
-        "url": "https://clinicaltrials.gov/study/NCT07416058"
-      },
-      {
-        "nct_id": "NCT06978933",
-        "title": "FGF19 Overexpression Combination Unified Study in HCC-19",
-        "status": "RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "HCC - Hepatocellular Carcinoma",
-        "last_update": "",
-        "start_date": "2025-04-30",
-        "url": "https://clinicaltrials.gov/study/NCT06978933"
-      },
-      {
-        "nct_id": "NCT04218916",
-        "title": "Rhodiola Rosea for Coronary Microvascular Disease",
-        "status": "UNKNOWN",
-        "phase": "PHASE2, PHASE3",
-        "conditions": "Coronary Microvascular Disease",
-        "last_update": "",
-        "start_date": "2020-01",
-        "url": "https://clinicaltrials.gov/study/NCT04218916"
-      },
-      {
-        "nct_id": "NCT06300216",
-        "title": "A Real-world Study of Octreotide Microspheres in Chinese Patients With Neuroendocrine Tumors",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "",
-        "conditions": "Neuroendocrine Tumors",
-        "last_update": "",
-        "start_date": "2024-03-26",
-        "url": "https://clinicaltrials.gov/study/NCT06300216"
-      },
-      {
-        "nct_id": "NCT07902258",
-        "title": "An Exploratory Study of Single-Dose Neoadjuvant Nivolumab Without Surgical Delay in Patients With Resectable HCC",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "Hepato Cellular Carcinoma (HCC), Immune Checkpoint Inhibitor, Neoadjuvant Therapy",
-        "last_update": "",
-        "start_date": "2026-11-02",
-        "url": "https://clinicaltrials.gov/study/NCT07902258"
-      },
-      {
-        "nct_id": "NCT01237483",
-        "title": "Reirradiation and Erbitux in the HNSCC",
-        "status": "COMPLETED",
-        "phase": "PHASE2",
-        "conditions": "Head and Neck Cancer Squamous Cell",
-        "last_update": "",
-        "start_date": "2010-10",
-        "url": "https://clinicaltrials.gov/study/NCT01237483"
-      },
-      {
-        "nct_id": "NCT04812600",
-        "title": "Microfluidic-based Tactile Sensor in Cardiac Rehabilitation",
-        "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "Cardiovascular Diseases, Vascular Stiffness, Endothelial Dysfunction",
-        "last_update": "",
-        "start_date": "2021-03-20",
-        "url": "https://clinicaltrials.gov/study/NCT04812600"
-      },
-      {
-        "nct_id": "NCT01862172",
-        "title": "Focal Cortical Atrophy After Myocardial Internal Capsule",
+        "nct_id": "NCT06271187",
+        "title": "Dynamic-orthosis Programs for Stroke Hand Function",
         "status": "COMPLETED",
         "phase": "NA",
-        "conditions": "Ischemic Stroke",
+        "conditions": "Stroke",
         "last_update": "",
-        "start_date": "2013-02",
-        "url": "https://clinicaltrials.gov/study/NCT01862172"
+        "start_date": "2024-01-22",
+        "url": "https://clinicaltrials.gov/study/NCT06271187"
       },
       {
-        "nct_id": "NCT06781944",
-        "title": "OBINOTUZUMAB Versus Cyclophosphamide + Glucocorticoids in Primary Membranous Nephropathy(Blossom Study)",
+        "nct_id": "NCT03391687",
+        "title": "Incidence of Pancreatic Fistula After Radical Gastrectomy",
+        "status": "UNKNOWN",
+        "phase": "",
+        "conditions": "Gastric Cancer, Pancreatic Fistula, Complication",
+        "last_update": "",
+        "start_date": "2017-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT03391687"
+      },
+      {
+        "nct_id": "NCT06205771",
+        "title": "The Role and Mechanism of GPER-Hippo-CBS/H2S Pathway in Preeclampsia",
+        "status": "ENROLLING_BY_INVITATION",
+        "phase": "NA",
+        "conditions": "Preeclampsia",
+        "last_update": "",
+        "start_date": "2024-04-10",
+        "url": "https://clinicaltrials.gov/study/NCT06205771"
+      },
+      {
+        "nct_id": "NCT02292030",
+        "title": "Cardioversion of Atrial Fibrillation Accompanied by Chronic Heart Faliure",
+        "status": "UNKNOWN",
+        "phase": "",
+        "conditions": "Chronic Heart Failure",
+        "last_update": "",
+        "start_date": "2014-11",
+        "url": "https://clinicaltrials.gov/study/NCT02292030"
+      },
+      {
+        "nct_id": "NCT07772557",
+        "title": "Adjuvant Therapy for Potentially Immunotherapy-Responsive Gastric or Gastroesophageal Junction Adenocarcinoma",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "Gastric or Gastroesophageal Junction Adenocarcinoma",
+        "last_update": "",
+        "start_date": "2026-09-01",
+        "url": "https://clinicaltrials.gov/study/NCT07772557"
+      },
+      {
+        "nct_id": "NCT07894328",
+        "title": "A Phase III Clinical Study of HRS-6209 Plus Letrozole as First-line Therapy in Patients With Advanced or Metastatic Breast Cancer",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "PHASE3",
+        "conditions": "Breast Cancer",
+        "last_update": "",
+        "start_date": "2026-11-20",
+        "url": "https://clinicaltrials.gov/study/NCT07894328"
+      },
+      {
+        "nct_id": "NCT02923830",
+        "title": "Maintaining Patency in BioFlo Implanted Port Catheters With Saline Only Flushes",
+        "status": "TERMINATED",
+        "phase": "PHASE4",
+        "conditions": "Obstruction; Catheter, Infusion Catheter (Vascular), Catheter; Complications (Indwelling Catheter)",
+        "last_update": "",
+        "start_date": "2016-04",
+        "url": "https://clinicaltrials.gov/study/NCT02923830"
+      },
+      {
+        "nct_id": "NCT00887536",
+        "title": "A Clinical Trial Comparing the Combination of TC Plus Bevacizumab to TC Alone and to TAC for Women With Node-Positive or High-Risk Node-Negative, HER2-Negative Breast Cancer",
+        "status": "COMPLETED",
+        "phase": "PHASE3",
+        "conditions": "Breast Cancer",
+        "last_update": "",
+        "start_date": "2009-05",
+        "url": "https://clinicaltrials.gov/study/NCT00887536"
+      },
+      {
+        "nct_id": "NCT06918834",
+        "title": "Efficacy of Immediate Allogeneic Hematopoietic Stem Cell Transplantation Versus Bridging Therapy Followed by Transplantation in Higher-Risk Myelodysplastic Syndrome Patients",
+        "status": "RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "Myelodysplastic Syndromes",
+        "last_update": "",
+        "start_date": "2025-07-24",
+        "url": "https://clinicaltrials.gov/study/NCT06918834"
+      },
+      {
+        "nct_id": "NCT05602831",
+        "title": "Assessment of Prognosis Using Peripheral Blood Circulating Tumor DNA in Patients With Cervical Cancer",
+        "status": "UNKNOWN",
+        "phase": "",
+        "conditions": "Locally Advanced Cervical Cancer",
+        "last_update": "",
+        "start_date": "2022-08-10",
+        "url": "https://clinicaltrials.gov/study/NCT05602831"
+      },
+      {
+        "nct_id": "NCT02161172",
+        "title": "Cognitive and Psychosocial Outcome After Mild Traumatic Brain Injury",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "Mild Traumatic Brain Injury",
+        "last_update": "",
+        "start_date": "2012-04",
+        "url": "https://clinicaltrials.gov/study/NCT02161172"
+      },
+      {
+        "nct_id": "NCT02863367",
+        "title": "A One-Arm Exploratory Clinical Trial of Apatinib Plus Gemcitabine in Patients With Advanced Metastatic Pancreatic Cancer",
+        "status": "UNKNOWN",
+        "phase": "PHASE2",
+        "conditions": "Metastatic Pancreatic Cancer",
+        "last_update": "",
+        "start_date": "2016-08",
+        "url": "https://clinicaltrials.gov/study/NCT02863367"
+      },
+      {
+        "nct_id": "NCT07721961",
+        "title": "A Study of MI078 for Postpartum Depression",
         "status": "RECRUITING",
         "phase": "PHASE3",
-        "conditions": "Primary Membranous Nephropathy",
+        "conditions": "Postpartum Depression (PPD)",
         "last_update": "",
-        "start_date": "2024-10-23",
-        "url": "https://clinicaltrials.gov/study/NCT06781944"
+        "start_date": "2026-07-10",
+        "url": "https://clinicaltrials.gov/study/NCT07721961"
       },
       {
-        "nct_id": "NCT07964177",
-        "title": "Effects of Sucralose in Hypercholesterolemic Adults",
-        "status": "NOT_YET_RECRUITING",
+        "nct_id": "NCT07815119",
+        "title": "TEE-Guided Versus CCTA-Guided Preprocedural Imaging for Left Atrial Appendage Closure",
+        "status": "RECRUITING",
         "phase": "NA",
-        "conditions": "Hypercholesterolaemia",
+        "conditions": "Nonvalvular Atrial Fibrillation",
         "last_update": "",
-        "start_date": "2026-11-30",
-        "url": "https://clinicaltrials.gov/study/NCT07964177"
+        "start_date": "2026-09-01",
+        "url": "https://clinicaltrials.gov/study/NCT07815119"
       },
       {
-        "nct_id": "NCT03046407",
-        "title": "Treatment of Dry Age Related Macular Degeneration Disease With Retinal Pigment Epithelium Derived From Human Embryonic Stem Cells",
-        "status": "UNKNOWN",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "Dry Age-related Macular Degeneration",
-        "last_update": "",
-        "start_date": "2017-09-06",
-        "url": "https://clinicaltrials.gov/study/NCT03046407"
-      },
-      {
-        "nct_id": "NCT01409967",
-        "title": "The Impact of Red Packed Cells Transfusion on the Main Biological Markers to Determine the Etiology of Anemias",
+        "nct_id": "NCT01577992",
+        "title": "Evaluation of the Subjective and Objective Painful Threshold in Multiple System Atrophy Pain and Multiple System Atrophy",
         "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Anemia",
+        "phase": "NA",
+        "conditions": "Pain Threshold, Multiple System Atrophy",
         "last_update": "",
-        "start_date": "2011-05",
-        "url": "https://clinicaltrials.gov/study/NCT01409967"
+        "start_date": "2011-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT01577992"
       }
     ],
     "detected_triggers": [
@@ -687,50 +695,58 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Reirradiation and Erbitux in the HNSCC",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
-        "source": "NCT01237483",
-        "date": "2010-10"
+        "title": "A Clinical Trial Comparing the Combination of TC Plus Bevacizumab to TC Alone and to TAC for Women With Node-Positive or High-Risk Node-Negative, HER2-Negative Breast Cancer",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE3",
+        "source": "NCT00887536",
+        "date": "2009-05"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Focal Cortical Atrophy After Myocardial Internal Capsule",
+        "title": "Evaluation of the Subjective and Objective Painful Threshold in Multiple System Atrophy Pain and Multiple System Atrophy",
         "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT01862172",
-        "date": "2013-02"
+        "source": "NCT01577992",
+        "date": "2011-12-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Treatment of Dry Age Related Macular Degeneration Disease With Retinal Pigment Epithelium Derived From Human Embryonic Stem Cells",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE1, PHASE2",
-        "source": "NCT03046407",
-        "date": "2017-09-06"
+        "title": "Maintaining Patency in BioFlo Implanted Port Catheters With Saline Only Flushes",
+        "reason": "Studienregister-Treffer: TERMINATED PHASE4",
+        "source": "NCT02923830",
+        "date": "2016-04"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Rhodiola Rosea for Coronary Microvascular Disease",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE2, PHASE3",
-        "source": "NCT04218916",
-        "date": "2020-01"
+        "title": "A One-Arm Exploratory Clinical Trial of Apatinib Plus Gemcitabine in Patients With Advanced Metastatic Pancreatic Cancer",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
+        "source": "NCT02863367",
+        "date": "2016-08"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "OBINOTUZUMAB Versus Cyclophosphamide + Glucocorticoids in Primary Membranous Nephropathy(Blossom Study)",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
-        "source": "NCT06781944",
-        "date": "2024-10-23"
+        "title": "Dynamic-orthosis Programs for Stroke Hand Function",
+        "reason": "Studienregister-Treffer: COMPLETED NA",
+        "source": "NCT06271187",
+        "date": "2024-01-22"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "FGF19 Overexpression Combination Unified Study in HCC-19",
+        "title": "The Role and Mechanism of GPER-Hippo-CBS/H2S Pathway in Preeclampsia",
+        "reason": "Studienregister-Treffer: ENROLLING_BY_INVITATION NA",
+        "source": "NCT06205771",
+        "date": "2024-04-10"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Efficacy of Immediate Allogeneic Hematopoietic Stem Cell Transplantation Versus Bridging Therapy Followed by Transplantation in Higher-Risk Myelodysplastic Syndrome Patients",
         "reason": "Studienregister-Treffer: RECRUITING PHASE2",
-        "source": "NCT06978933",
-        "date": "2025-04-30"
+        "source": "NCT06918834",
+        "date": "2025-07-24"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -747,14 +763,6 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-04-22"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "PHOENIX: QL1706 Plus Chemotherapy and Bevacizumab in AGA-Resistant, PD-L1 ≥50% Non-Squamous NSCLC",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
-        "source": "NCT07416058",
-        "date": "2026-04-30"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -805,12 +813,36 @@
         "date": "2026-07-06"
       },
       {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "A Study of MI078 for Postpartum Depression",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
+        "source": "NCT07721961",
+        "date": "2026-07-10"
+      },
+      {
         "type": "SEC · Finanzbericht",
         "level": "medium",
         "title": "6-K · 2026-07-13",
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-07-13"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Adjuvant Therapy for Potentially Immunotherapy-Responsive Gastric or Gastroesophageal Junction Adenocarcinoma",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
+        "source": "NCT07772557",
+        "date": "2026-09-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "TEE-Guided Versus CCTA-Guided Preprocedural Imaging for Left Atrial Appendage Closure",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT07815119",
+        "date": "2026-09-01"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -823,18 +855,10 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "An Exploratory Study of Single-Dose Neoadjuvant Nivolumab Without Surgical Delay in Patients With Resectable HCC",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
-        "source": "NCT07902258",
-        "date": "2026-11-02"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Effects of Sucralose in Hypercholesterolemic Adults",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
-        "source": "NCT07964177",
-        "date": "2026-11-30"
+        "title": "A Phase III Clinical Study of HRS-6209 Plus Letrozole as First-line Therapy in Patients With Advanced or Metastatic Breast Cancer",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE3",
+        "source": "NCT07894328",
+        "date": "2026-11-20"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -847,50 +871,34 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "The Impact of Red Packed Cells Transfusion on the Main Biological Markers to Determine the Etiology of Anemias",
+        "title": "Cognitive and Psychosocial Outcome After Mild Traumatic Brain Injury",
         "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT01409967",
-        "date": "2011-05"
+        "source": "NCT02161172",
+        "date": "2012-04"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Integrative Proteomic Characterization of Pancreatic Ductal Adenocarcinoma",
+        "title": "Cardioversion of Atrial Fibrillation Accompanied by Chronic Heart Faliure",
         "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT04525209",
-        "date": "2020-10-01"
+        "source": "NCT02292030",
+        "date": "2014-11"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Microfluidic-based Tactile Sensor in Cardiac Rehabilitation",
+        "title": "Incidence of Pancreatic Fistula After Radical Gastrectomy",
         "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT04812600",
-        "date": "2021-03-20"
+        "source": "NCT03391687",
+        "date": "2017-12-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "A Real-world Study of Octreotide Microspheres in Chinese Patients With Neuroendocrine Tumors",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING ",
-        "source": "NCT06300216",
-        "date": "2024-03-26"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "Prediction of Detoxification Effect of Fat Emulsion Based on Drug Diffusion Law",
-        "reason": "Studienregister-Treffer: ACTIVE_NOT_RECRUITING ",
-        "source": "NCT06926439",
-        "date": "2024-06-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "Sleep Disorders and Tumor Immune Microenvironment",
-        "reason": "Studienregister-Treffer: RECRUITING ",
-        "source": "NCT06941948",
-        "date": "2025-05-01"
+        "title": "Assessment of Prognosis Using Peripheral Blood Circulating Tumor DNA in Patients With Cervical Cancer",
+        "reason": "Studienregister-Treffer: UNKNOWN ",
+        "source": "NCT05602831",
+        "date": "2022-08-10"
       },
       {
         "type": "SEC Filing",
