@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$43.85",
-      "note": "Auto-Update: -2.15% vs. vorheriger Schlusskurs",
+      "value": "$44.03",
+      "note": "Auto-Update: -1.74% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -135,15 +135,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-09T14:11:53Z",
+    "last_update_utc": "2026-12-10T05:08:22Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 43.85,
+      "regularMarketPrice": 44.035,
       "previousClose": 44.815,
-      "change": -0.965,
-      "changePercent": -2.15,
-      "regularMarketTime": "2026-12-09T12:58:12Z",
+      "change": -0.78,
+      "changePercent": -1.74,
+      "regularMarketTime": "2026-12-09T16:35:46Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -245,10 +245,6 @@
       {
         "t": "2026-12-08T08:00:00Z",
         "price": 43.779
-      },
-      {
-        "t": "2026-12-09T08:00:00Z",
-        "price": 43.85
       }
     ],
     "price_history_1d": [
@@ -281,8 +277,40 @@
         "price": 43.85
       },
       {
-        "t": "2026-12-09T12:58:12Z",
-        "price": 43.85
+        "t": "2026-12-09T14:00:00Z",
+        "price": 43.882
+      },
+      {
+        "t": "2026-12-09T14:30:00Z",
+        "price": 43.955
+      },
+      {
+        "t": "2026-12-09T15:05:00Z",
+        "price": 44.128
+      },
+      {
+        "t": "2026-12-09T15:15:00Z",
+        "price": 44.1
+      },
+      {
+        "t": "2026-12-09T15:30:00Z",
+        "price": 43.991
+      },
+      {
+        "t": "2026-12-09T15:45:00Z",
+        "price": 44.055
+      },
+      {
+        "t": "2026-12-09T15:50:00Z",
+        "price": 44.086
+      },
+      {
+        "t": "2026-12-09T16:25:00Z",
+        "price": 44.025
+      },
+      {
+        "t": "2026-12-09T16:30:00Z",
+        "price": 44.035
       }
     ],
     "price_history_range": "1mo",
