@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.65",
-      "note": "Auto-Update: -7.77% vs. vorheriger Schlusskurs",
+      "value": "$1.64",
+      "note": "Auto-Update: -12.3% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,15 +192,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-11T10:59:43Z",
+    "last_update_utc": "2026-12-12T03:57:44Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.65,
-      "previousClose": 1.789,
-      "change": -0.139,
-      "changePercent": -7.77,
-      "regularMarketTime": "2026-12-10T21:00:00Z",
+      "regularMarketPrice": 1.64,
+      "previousClose": 1.87,
+      "change": -0.23,
+      "changePercent": -12.3,
+      "regularMarketTime": "2026-12-11T21:00:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -215,10 +215,6 @@
       "fiftyTwoWeekRange": "1.53 – 4352.0"
     },
     "price_history": [
-      {
-        "t": "2026-11-11T14:30:00Z",
-        "price": 1.855
-      },
       {
         "t": "2026-11-12T14:30:00Z",
         "price": 1.81
@@ -298,80 +294,56 @@
       {
         "t": "2026-12-10T14:30:00Z",
         "price": 1.65
+      },
+      {
+        "t": "2026-12-11T14:30:00Z",
+        "price": 1.64
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-10T14:40:00Z",
+        "t": "2026-12-11T14:55:00Z",
+        "price": 1.6501
+      },
+      {
+        "t": "2026-12-11T15:00:00Z",
         "price": 1.68
       },
       {
-        "t": "2026-12-10T14:50:00Z",
-        "price": 1.695
+        "t": "2026-12-11T16:20:00Z",
+        "price": 1.64
       },
       {
-        "t": "2026-12-10T15:20:00Z",
-        "price": 1.6807
+        "t": "2026-12-11T16:25:00Z",
+        "price": 1.615
       },
       {
-        "t": "2026-12-10T15:50:00Z",
-        "price": 1.695
+        "t": "2026-12-11T16:30:00Z",
+        "price": 1.63
       },
       {
-        "t": "2026-12-10T16:55:00Z",
-        "price": 1.67
+        "t": "2026-12-11T16:35:00Z",
+        "price": 1.59
       },
       {
-        "t": "2026-12-10T17:10:00Z",
-        "price": 1.695
-      },
-      {
-        "t": "2026-12-10T17:45:00Z",
-        "price": 1.7
-      },
-      {
-        "t": "2026-12-10T17:55:00Z",
-        "price": 1.7101
-      },
-      {
-        "t": "2026-12-10T18:00:00Z",
-        "price": 1.77
-      },
-      {
-        "t": "2026-12-10T18:05:00Z",
-        "price": 1.95
-      },
-      {
-        "t": "2026-12-10T18:10:00Z",
-        "price": 2.03
-      },
-      {
-        "t": "2026-12-10T18:20:00Z",
-        "price": 1.78
-      },
-      {
-        "t": "2026-12-10T18:25:00Z",
-        "price": 1.8999
-      },
-      {
-        "t": "2026-12-10T18:50:00Z",
-        "price": 1.7801
-      },
-      {
-        "t": "2026-12-10T19:20:00Z",
-        "price": 1.8
-      },
-      {
-        "t": "2026-12-10T19:25:00Z",
-        "price": 1.651
-      },
-      {
-        "t": "2026-12-10T20:20:00Z",
+        "t": "2026-12-11T16:55:00Z",
         "price": 1.65
       },
       {
-        "t": "2026-12-10T21:00:00Z",
-        "price": 1.65
+        "t": "2026-12-11T17:40:00Z",
+        "price": 1.64
+      },
+      {
+        "t": "2026-12-11T19:35:00Z",
+        "price": 1.68
+      },
+      {
+        "t": "2026-12-11T19:55:00Z",
+        "price": 1.64
+      },
+      {
+        "t": "2026-12-11T21:00:00Z",
+        "price": 1.64
       }
     ],
     "price_history_range": "1mo",
@@ -521,154 +493,154 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT06271187",
-        "title": "Dynamic-orthosis Programs for Stroke Hand Function",
+        "nct_id": "NCT07958743",
+        "title": "FWD1802 vs Physician's Choice Endocrine Therapy in ER+/HER2- Locally Advanced or Metastatic Breast Cancer With ESR1 Mutation",
+        "status": "RECRUITING",
+        "phase": "PHASE3",
+        "conditions": "Breast Cancer, ER-Positive Breast Cancer, Locally Advanced Breast Cancer, ESR1 Mutation",
+        "last_update": "",
+        "start_date": "2026-10-30",
+        "url": "https://clinicaltrials.gov/study/NCT07958743"
+      },
+      {
+        "nct_id": "NCT05752097",
+        "title": "[18F]AlF-NOTA-FAPI-04 PET/CT in Inflammation and Fibrosis in Renal Diseases",
+        "status": "UNKNOWN",
+        "phase": "",
+        "conditions": "18F-FAPI PET/CT Examination, Renal Puncture Biopsy",
+        "last_update": "",
+        "start_date": "2023-02-01",
+        "url": "https://clinicaltrials.gov/study/NCT05752097"
+      },
+      {
+        "nct_id": "NCT07789184",
+        "title": "Radical Surgery Versus Non-Surgery in Gastric Cancer Patients With Peritoneal Metastasis After Successful Conversion Therapy",
+        "status": "RECRUITING",
+        "phase": "PHASE3",
+        "conditions": "Gastric Cancer, Peritoneal Metastasis",
+        "last_update": "",
+        "start_date": "2026-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT07789184"
+      },
+      {
+        "nct_id": "NCT02482740",
+        "title": "A Trial of Tamoxifen and Letrozole in Recurrent and Persistent Squamous Cell Carcinoma of the Cervix",
+        "status": "UNKNOWN",
+        "phase": "PHASE2",
+        "conditions": "Uterine Cervical Neoplasms",
+        "last_update": "",
+        "start_date": "2015-05",
+        "url": "https://clinicaltrials.gov/study/NCT02482740"
+      },
+      {
+        "nct_id": "NCT06030804",
+        "title": "Perioperative Dexmedetomidine and Long-term Survival After Cancer Surgery",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Elderly, Cancer Surgery, Dexmedetomidine, Long-Term Survivors",
+        "last_update": "",
+        "start_date": "2023-09-12",
+        "url": "https://clinicaltrials.gov/study/NCT06030804"
+      },
+      {
+        "nct_id": "NCT05940987",
+        "title": "Phone-based Smoking Cessation Intervention for Patients With Chronic Pancreatitis.(START)",
         "status": "COMPLETED",
         "phase": "NA",
-        "conditions": "Stroke",
+        "conditions": "Pancreatitis, Chronic",
         "last_update": "",
-        "start_date": "2024-01-22",
-        "url": "https://clinicaltrials.gov/study/NCT06271187"
+        "start_date": "2023-06-28",
+        "url": "https://clinicaltrials.gov/study/NCT05940987"
       },
       {
-        "nct_id": "NCT03391687",
-        "title": "Incidence of Pancreatic Fistula After Radical Gastrectomy",
+        "nct_id": "NCT04140552",
+        "title": "Chinese Research Group of Gallbladder Cancer",
         "status": "UNKNOWN",
         "phase": "",
-        "conditions": "Gastric Cancer, Pancreatic Fistula, Complication",
+        "conditions": "Gallbladder Neoplasms",
         "last_update": "",
-        "start_date": "2017-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT03391687"
+        "start_date": "2008-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT04140552"
       },
       {
-        "nct_id": "NCT06205771",
-        "title": "The Role and Mechanism of GPER-Hippo-CBS/H2S Pathway in Preeclampsia",
-        "status": "ENROLLING_BY_INVITATION",
+        "nct_id": "NCT03325764",
+        "title": "Fitness, Physical Activity and Movement Analysis in Obese Patients Undergoing Bariatric Surgery",
+        "status": "COMPLETED",
         "phase": "NA",
-        "conditions": "Preeclampsia",
+        "conditions": "Sleeve Gastrectomy",
         "last_update": "",
-        "start_date": "2024-04-10",
-        "url": "https://clinicaltrials.gov/study/NCT06205771"
+        "start_date": "2017-11-02",
+        "url": "https://clinicaltrials.gov/study/NCT03325764"
       },
       {
-        "nct_id": "NCT02292030",
-        "title": "Cardioversion of Atrial Fibrillation Accompanied by Chronic Heart Faliure",
+        "nct_id": "NCT04014478",
+        "title": "A Clinical Trial to Evaluate Safety and Efficacy of Endovascualr Denervation in Treatment of Cancer Pain",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "conditions": "Liver Cancer, Pancreas Cancer, Stomach Cancer, Bile Duct Cancer",
+        "last_update": "",
+        "start_date": "2019-07-15",
+        "url": "https://clinicaltrials.gov/study/NCT04014478"
+      },
+      {
+        "nct_id": "NCT05997147",
+        "title": "A Preoperative Model to Predict the Lymphovascular Invasion in Pancreatic Ductal Adenocarcinoma",
         "status": "UNKNOWN",
         "phase": "",
-        "conditions": "Chronic Heart Failure",
+        "conditions": "Predictive Cancer Model, Pancreas Cancer",
         "last_update": "",
-        "start_date": "2014-11",
-        "url": "https://clinicaltrials.gov/study/NCT02292030"
+        "start_date": "2023-05-01",
+        "url": "https://clinicaltrials.gov/study/NCT05997147"
       },
       {
-        "nct_id": "NCT07772557",
-        "title": "Adjuvant Therapy for Potentially Immunotherapy-Responsive Gastric or Gastroesophageal Junction Adenocarcinoma",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "Gastric or Gastroesophageal Junction Adenocarcinoma",
-        "last_update": "",
-        "start_date": "2026-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT07772557"
-      },
-      {
-        "nct_id": "NCT07894328",
-        "title": "A Phase III Clinical Study of HRS-6209 Plus Letrozole as First-line Therapy in Patients With Advanced or Metastatic Breast Cancer",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE3",
-        "conditions": "Breast Cancer",
-        "last_update": "",
-        "start_date": "2026-11-20",
-        "url": "https://clinicaltrials.gov/study/NCT07894328"
-      },
-      {
-        "nct_id": "NCT02923830",
-        "title": "Maintaining Patency in BioFlo Implanted Port Catheters With Saline Only Flushes",
-        "status": "TERMINATED",
+        "nct_id": "NCT06093932",
+        "title": "Efficacy of Songling Xuemaikang Capsules on Grade 1 Hypertension: a Randomized Controlled Trial",
+        "status": "RECRUITING",
         "phase": "PHASE4",
-        "conditions": "Obstruction; Catheter, Infusion Catheter (Vascular), Catheter; Complications (Indwelling Catheter)",
+        "conditions": "Hypertension,Essential",
         "last_update": "",
-        "start_date": "2016-04",
-        "url": "https://clinicaltrials.gov/study/NCT02923830"
+        "start_date": "2024-04-07",
+        "url": "https://clinicaltrials.gov/study/NCT06093932"
       },
       {
-        "nct_id": "NCT00887536",
-        "title": "A Clinical Trial Comparing the Combination of TC Plus Bevacizumab to TC Alone and to TAC for Women With Node-Positive or High-Risk Node-Negative, HER2-Negative Breast Cancer",
-        "status": "COMPLETED",
-        "phase": "PHASE3",
-        "conditions": "Breast Cancer",
-        "last_update": "",
-        "start_date": "2009-05",
-        "url": "https://clinicaltrials.gov/study/NCT00887536"
-      },
-      {
-        "nct_id": "NCT06918834",
-        "title": "Efficacy of Immediate Allogeneic Hematopoietic Stem Cell Transplantation Versus Bridging Therapy Followed by Transplantation in Higher-Risk Myelodysplastic Syndrome Patients",
-        "status": "RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "Myelodysplastic Syndromes",
-        "last_update": "",
-        "start_date": "2025-07-24",
-        "url": "https://clinicaltrials.gov/study/NCT06918834"
-      },
-      {
-        "nct_id": "NCT05602831",
-        "title": "Assessment of Prognosis Using Peripheral Blood Circulating Tumor DNA in Patients With Cervical Cancer",
-        "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "Locally Advanced Cervical Cancer",
-        "last_update": "",
-        "start_date": "2022-08-10",
-        "url": "https://clinicaltrials.gov/study/NCT05602831"
-      },
-      {
-        "nct_id": "NCT02161172",
-        "title": "Cognitive and Psychosocial Outcome After Mild Traumatic Brain Injury",
+        "nct_id": "NCT03829852",
+        "title": "Regorafenib in Taiwan Metastatic Colorectal Cancer (mCRC) Patients",
         "status": "COMPLETED",
         "phase": "",
-        "conditions": "Mild Traumatic Brain Injury",
+        "conditions": "Metastatic Colorectal Cancer",
         "last_update": "",
-        "start_date": "2012-04",
-        "url": "https://clinicaltrials.gov/study/NCT02161172"
+        "start_date": "2019-02-11",
+        "url": "https://clinicaltrials.gov/study/NCT03829852"
       },
       {
-        "nct_id": "NCT02863367",
-        "title": "A One-Arm Exploratory Clinical Trial of Apatinib Plus Gemcitabine in Patients With Advanced Metastatic Pancreatic Cancer",
-        "status": "UNKNOWN",
-        "phase": "PHASE2",
-        "conditions": "Metastatic Pancreatic Cancer",
+        "nct_id": "NCT06727890",
+        "title": "Compound Danshen Dripping Pill for Diabetic Microvascular Angina",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "PHASE4",
+        "conditions": "Diabetic Microvascular Angina",
         "last_update": "",
-        "start_date": "2016-08",
-        "url": "https://clinicaltrials.gov/study/NCT02863367"
+        "start_date": "2025-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT06727890"
       },
       {
-        "nct_id": "NCT07721961",
-        "title": "A Study of MI078 for Postpartum Depression",
-        "status": "RECRUITING",
-        "phase": "PHASE3",
-        "conditions": "Postpartum Depression (PPD)",
-        "last_update": "",
-        "start_date": "2026-07-10",
-        "url": "https://clinicaltrials.gov/study/NCT07721961"
-      },
-      {
-        "nct_id": "NCT07815119",
-        "title": "TEE-Guided Versus CCTA-Guided Preprocedural Imaging for Left Atrial Appendage Closure",
-        "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Nonvalvular Atrial Fibrillation",
-        "last_update": "",
-        "start_date": "2026-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT07815119"
-      },
-      {
-        "nct_id": "NCT01577992",
-        "title": "Evaluation of the Subjective and Objective Painful Threshold in Multiple System Atrophy Pain and Multiple System Atrophy",
+        "nct_id": "NCT05458713",
+        "title": "The Effect of Laser Acupuncture in Different Meridians on the Autonomic Nervous System and Its Brain Mechanisms",
         "status": "COMPLETED",
         "phase": "NA",
-        "conditions": "Pain Threshold, Multiple System Atrophy",
+        "conditions": "Laser Acupuncture, Meridian, Heart Rate Variability, Brain Mechanism",
         "last_update": "",
-        "start_date": "2011-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT01577992"
+        "start_date": "2022-11-13",
+        "url": "https://clinicaltrials.gov/study/NCT05458713"
+      },
+      {
+        "nct_id": "NCT07795450",
+        "title": "Clinical Validation of a Pre-trained and Fine-tuned Model for Analyzing Time-Series Electronic Health Records in Critical Care",
+        "status": "RECRUITING",
+        "phase": "",
+        "conditions": "Critical Care Medicine, Mortality Prediction",
+        "last_update": "",
+        "start_date": "2026-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT07795450"
       }
     ],
     "detected_triggers": [
@@ -699,58 +671,66 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "A Clinical Trial Comparing the Combination of TC Plus Bevacizumab to TC Alone and to TAC for Women With Node-Positive or High-Risk Node-Negative, HER2-Negative Breast Cancer",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE3",
-        "source": "NCT00887536",
-        "date": "2009-05"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Evaluation of the Subjective and Objective Painful Threshold in Multiple System Atrophy Pain and Multiple System Atrophy",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT01577992",
-        "date": "2011-12-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Maintaining Patency in BioFlo Implanted Port Catheters With Saline Only Flushes",
-        "reason": "Studienregister-Treffer: TERMINATED PHASE4",
-        "source": "NCT02923830",
-        "date": "2016-04"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "A One-Arm Exploratory Clinical Trial of Apatinib Plus Gemcitabine in Patients With Advanced Metastatic Pancreatic Cancer",
+        "title": "A Trial of Tamoxifen and Letrozole in Recurrent and Persistent Squamous Cell Carcinoma of the Cervix",
         "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
-        "source": "NCT02863367",
-        "date": "2016-08"
+        "source": "NCT02482740",
+        "date": "2015-05"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Dynamic-orthosis Programs for Stroke Hand Function",
+        "title": "Fitness, Physical Activity and Movement Analysis in Obese Patients Undergoing Bariatric Surgery",
         "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT06271187",
-        "date": "2024-01-22"
+        "source": "NCT03325764",
+        "date": "2017-11-02"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "The Role and Mechanism of GPER-Hippo-CBS/H2S Pathway in Preeclampsia",
-        "reason": "Studienregister-Treffer: ENROLLING_BY_INVITATION NA",
-        "source": "NCT06205771",
-        "date": "2024-04-10"
+        "title": "A Clinical Trial to Evaluate Safety and Efficacy of Endovascualr Denervation in Treatment of Cancer Pain",
+        "reason": "Studienregister-Treffer: UNKNOWN NA",
+        "source": "NCT04014478",
+        "date": "2019-07-15"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Efficacy of Immediate Allogeneic Hematopoietic Stem Cell Transplantation Versus Bridging Therapy Followed by Transplantation in Higher-Risk Myelodysplastic Syndrome Patients",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
-        "source": "NCT06918834",
-        "date": "2025-07-24"
+        "title": "The Effect of Laser Acupuncture in Different Meridians on the Autonomic Nervous System and Its Brain Mechanisms",
+        "reason": "Studienregister-Treffer: COMPLETED NA",
+        "source": "NCT05458713",
+        "date": "2022-11-13"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Phone-based Smoking Cessation Intervention for Patients With Chronic Pancreatitis.(START)",
+        "reason": "Studienregister-Treffer: COMPLETED NA",
+        "source": "NCT05940987",
+        "date": "2023-06-28"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Perioperative Dexmedetomidine and Long-term Survival After Cancer Surgery",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT06030804",
+        "date": "2023-09-12"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Efficacy of Songling Xuemaikang Capsules on Grade 1 Hypertension: a Randomized Controlled Trial",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE4",
+        "source": "NCT06093932",
+        "date": "2024-04-07"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Compound Danshen Dripping Pill for Diabetic Microvascular Angina",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE4",
+        "source": "NCT06727890",
+        "date": "2025-01-01"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -817,36 +797,12 @@
         "date": "2026-07-06"
       },
       {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "A Study of MI078 for Postpartum Depression",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
-        "source": "NCT07721961",
-        "date": "2026-07-10"
-      },
-      {
         "type": "SEC · Finanzbericht",
         "level": "medium",
         "title": "6-K · 2026-07-13",
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-07-13"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Adjuvant Therapy for Potentially Immunotherapy-Responsive Gastric or Gastroesophageal Junction Adenocarcinoma",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
-        "source": "NCT07772557",
-        "date": "2026-09-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "TEE-Guided Versus CCTA-Guided Preprocedural Imaging for Left Atrial Appendage Closure",
-        "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT07815119",
-        "date": "2026-09-01"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -859,10 +815,18 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "A Phase III Clinical Study of HRS-6209 Plus Letrozole as First-line Therapy in Patients With Advanced or Metastatic Breast Cancer",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE3",
-        "source": "NCT07894328",
-        "date": "2026-11-20"
+        "title": "FWD1802 vs Physician's Choice Endocrine Therapy in ER+/HER2- Locally Advanced or Metastatic Breast Cancer With ESR1 Mutation",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
+        "source": "NCT07958743",
+        "date": "2026-10-30"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Radical Surgery Versus Non-Surgery in Gastric Cancer Patients With Peritoneal Metastasis After Successful Conversion Therapy",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
+        "source": "NCT07789184",
+        "date": "2026-12-01"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -875,34 +839,42 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Cognitive and Psychosocial Outcome After Mild Traumatic Brain Injury",
+        "title": "Chinese Research Group of Gallbladder Cancer",
+        "reason": "Studienregister-Treffer: UNKNOWN ",
+        "source": "NCT04140552",
+        "date": "2008-01-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "Regorafenib in Taiwan Metastatic Colorectal Cancer (mCRC) Patients",
         "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT02161172",
-        "date": "2012-04"
+        "source": "NCT03829852",
+        "date": "2019-02-11"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Cardioversion of Atrial Fibrillation Accompanied by Chronic Heart Faliure",
+        "title": "[18F]AlF-NOTA-FAPI-04 PET/CT in Inflammation and Fibrosis in Renal Diseases",
         "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT02292030",
-        "date": "2014-11"
+        "source": "NCT05752097",
+        "date": "2023-02-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Incidence of Pancreatic Fistula After Radical Gastrectomy",
+        "title": "A Preoperative Model to Predict the Lymphovascular Invasion in Pancreatic Ductal Adenocarcinoma",
         "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT03391687",
-        "date": "2017-12-01"
+        "source": "NCT05997147",
+        "date": "2023-05-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Assessment of Prognosis Using Peripheral Blood Circulating Tumor DNA in Patients With Cervical Cancer",
-        "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT05602831",
-        "date": "2022-08-10"
+        "title": "Clinical Validation of a Pre-trained and Fine-tuned Model for Analyzing Time-Series Electronic Health Records in Critical Care",
+        "reason": "Studienregister-Treffer: RECRUITING ",
+        "source": "NCT07795450",
+        "date": "2026-01-01"
       },
       {
         "type": "SEC Filing",
