@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.64",
-      "note": "Auto-Update: -12.3% vs. vorheriger Schlusskurs",
+      "value": "$1.62",
+      "note": "Auto-Update: -13.51% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,15 +192,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-14T11:47:01Z",
+    "last_update_utc": "2026-12-15T09:04:39Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.64,
-      "previousClose": 1.87,
-      "change": -0.23,
-      "changePercent": -12.3,
-      "regularMarketTime": "2026-12-11T21:00:00Z",
+      "regularMarketPrice": 1.62,
+      "previousClose": 1.873,
+      "change": -0.253,
+      "changePercent": -13.51,
+      "regularMarketTime": "2026-12-14T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -215,14 +215,6 @@
       "fiftyTwoWeekRange": "1.53 – 4352.0"
     },
     "price_history": [
-      {
-        "t": "2026-11-12T14:30:00Z",
-        "price": 1.81
-      },
-      {
-        "t": "2026-11-13T14:30:00Z",
-        "price": 2.08
-      },
       {
         "t": "2026-11-16T14:30:00Z",
         "price": 1.995
@@ -298,52 +290,32 @@
       {
         "t": "2026-12-11T14:30:00Z",
         "price": 1.64
+      },
+      {
+        "t": "2026-12-14T14:30:00Z",
+        "price": 1.62
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-11T14:55:00Z",
-        "price": 1.6501
+        "t": "2026-12-14T15:00:00Z",
+        "price": 1.585
       },
       {
-        "t": "2026-12-11T15:00:00Z",
-        "price": 1.68
+        "t": "2026-12-14T15:35:00Z",
+        "price": 1.62
       },
       {
-        "t": "2026-12-11T16:20:00Z",
-        "price": 1.64
+        "t": "2026-12-14T17:20:00Z",
+        "price": 1.62
       },
       {
-        "t": "2026-12-11T16:25:00Z",
-        "price": 1.615
+        "t": "2026-12-14T17:35:00Z",
+        "price": 1.635
       },
       {
-        "t": "2026-12-11T16:30:00Z",
-        "price": 1.63
-      },
-      {
-        "t": "2026-12-11T16:35:00Z",
-        "price": 1.59
-      },
-      {
-        "t": "2026-12-11T16:55:00Z",
-        "price": 1.65
-      },
-      {
-        "t": "2026-12-11T17:40:00Z",
-        "price": 1.64
-      },
-      {
-        "t": "2026-12-11T19:35:00Z",
-        "price": 1.68
-      },
-      {
-        "t": "2026-12-11T19:55:00Z",
-        "price": 1.64
-      },
-      {
-        "t": "2026-12-11T21:00:00Z",
-        "price": 1.64
+        "t": "2026-12-14T21:00:00Z",
+        "price": 1.62
       }
     ],
     "price_history_range": "1mo",
@@ -493,154 +465,154 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT07958743",
-        "title": "FWD1802 vs Physician's Choice Endocrine Therapy in ER+/HER2- Locally Advanced or Metastatic Breast Cancer With ESR1 Mutation",
-        "status": "RECRUITING",
-        "phase": "PHASE3",
-        "conditions": "Breast Cancer, ER-Positive Breast Cancer, Locally Advanced Breast Cancer, ESR1 Mutation",
-        "last_update": "",
-        "start_date": "2026-10-30",
-        "url": "https://clinicaltrials.gov/study/NCT07958743"
-      },
-      {
-        "nct_id": "NCT05752097",
-        "title": "[18F]AlF-NOTA-FAPI-04 PET/CT in Inflammation and Fibrosis in Renal Diseases",
+        "nct_id": "NCT04175587",
+        "title": "Randomized,International Multi-center Clinical Trial of RIF Plus RA for Non-high-risk APL",
         "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "18F-FAPI PET/CT Examination, Renal Puncture Biopsy",
-        "last_update": "",
-        "start_date": "2023-02-01",
-        "url": "https://clinicaltrials.gov/study/NCT05752097"
-      },
-      {
-        "nct_id": "NCT07789184",
-        "title": "Radical Surgery Versus Non-Surgery in Gastric Cancer Patients With Peritoneal Metastasis After Successful Conversion Therapy",
-        "status": "RECRUITING",
         "phase": "PHASE3",
-        "conditions": "Gastric Cancer, Peritoneal Metastasis",
+        "conditions": "Acute Promyelocytic Leukaemia",
         "last_update": "",
-        "start_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT07789184"
+        "start_date": "2019-12-01",
+        "url": "https://clinicaltrials.gov/study/NCT04175587"
       },
       {
-        "nct_id": "NCT02482740",
-        "title": "A Trial of Tamoxifen and Letrozole in Recurrent and Persistent Squamous Cell Carcinoma of the Cervix",
+        "nct_id": "NCT07847671",
+        "title": "Fecal Microbiota Transplantation Combined With QL1706 Plus Bevacizumab for Advanced HCC",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "Advanced Hepatocellular Carcinoma (HCC)",
+        "last_update": "",
+        "start_date": "2026-10-10",
+        "url": "https://clinicaltrials.gov/study/NCT07847671"
+      },
+      {
+        "nct_id": "NCT00625898",
+        "title": "BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab",
+        "status": "TERMINATED",
+        "phase": "PHASE3",
+        "conditions": "Breast Cancer",
+        "last_update": "",
+        "start_date": "2008-04",
+        "url": "https://clinicaltrials.gov/study/NCT00625898"
+      },
+      {
+        "nct_id": "NCT05896787",
+        "title": "Candonilimab (AK104) Plus Preoperative Chemotherapy for Locally Advanced Esophageal Squamous Cell Carcinoma (ESCC)",
         "status": "UNKNOWN",
         "phase": "PHASE2",
-        "conditions": "Uterine Cervical Neoplasms",
+        "conditions": "Esophageal Squamous Cell Carcinoma",
         "last_update": "",
-        "start_date": "2015-05",
-        "url": "https://clinicaltrials.gov/study/NCT02482740"
+        "start_date": "2023-08-01",
+        "url": "https://clinicaltrials.gov/study/NCT05896787"
       },
       {
-        "nct_id": "NCT06030804",
-        "title": "Perioperative Dexmedetomidine and Long-term Survival After Cancer Surgery",
-        "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Elderly, Cancer Surgery, Dexmedetomidine, Long-Term Survivors",
-        "last_update": "",
-        "start_date": "2023-09-12",
-        "url": "https://clinicaltrials.gov/study/NCT06030804"
-      },
-      {
-        "nct_id": "NCT05940987",
-        "title": "Phone-based Smoking Cessation Intervention for Patients With Chronic Pancreatitis.(START)",
-        "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Pancreatitis, Chronic",
-        "last_update": "",
-        "start_date": "2023-06-28",
-        "url": "https://clinicaltrials.gov/study/NCT05940987"
-      },
-      {
-        "nct_id": "NCT04140552",
-        "title": "Chinese Research Group of Gallbladder Cancer",
-        "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "Gallbladder Neoplasms",
-        "last_update": "",
-        "start_date": "2008-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT04140552"
-      },
-      {
-        "nct_id": "NCT03325764",
-        "title": "Fitness, Physical Activity and Movement Analysis in Obese Patients Undergoing Bariatric Surgery",
-        "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Sleeve Gastrectomy",
-        "last_update": "",
-        "start_date": "2017-11-02",
-        "url": "https://clinicaltrials.gov/study/NCT03325764"
-      },
-      {
-        "nct_id": "NCT04014478",
-        "title": "A Clinical Trial to Evaluate Safety and Efficacy of Endovascualr Denervation in Treatment of Cancer Pain",
-        "status": "UNKNOWN",
-        "phase": "NA",
-        "conditions": "Liver Cancer, Pancreas Cancer, Stomach Cancer, Bile Duct Cancer",
-        "last_update": "",
-        "start_date": "2019-07-15",
-        "url": "https://clinicaltrials.gov/study/NCT04014478"
-      },
-      {
-        "nct_id": "NCT05997147",
-        "title": "A Preoperative Model to Predict the Lymphovascular Invasion in Pancreatic Ductal Adenocarcinoma",
-        "status": "UNKNOWN",
-        "phase": "",
-        "conditions": "Predictive Cancer Model, Pancreas Cancer",
-        "last_update": "",
-        "start_date": "2023-05-01",
-        "url": "https://clinicaltrials.gov/study/NCT05997147"
-      },
-      {
-        "nct_id": "NCT06093932",
-        "title": "Efficacy of Songling Xuemaikang Capsules on Grade 1 Hypertension: a Randomized Controlled Trial",
-        "status": "RECRUITING",
-        "phase": "PHASE4",
-        "conditions": "Hypertension,Essential",
-        "last_update": "",
-        "start_date": "2024-04-07",
-        "url": "https://clinicaltrials.gov/study/NCT06093932"
-      },
-      {
-        "nct_id": "NCT03829852",
-        "title": "Regorafenib in Taiwan Metastatic Colorectal Cancer (mCRC) Patients",
-        "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Metastatic Colorectal Cancer",
-        "last_update": "",
-        "start_date": "2019-02-11",
-        "url": "https://clinicaltrials.gov/study/NCT03829852"
-      },
-      {
-        "nct_id": "NCT06727890",
-        "title": "Compound Danshen Dripping Pill for Diabetic Microvascular Angina",
+        "nct_id": "NCT07404709",
+        "title": "Study on the Safety and Efficacy of Intratympanic Injection of Small Extracellular Vesicles Derived From Mesenchymal Stem Cells in Severe and Profound Sudden Sensorineural Hearing Loss",
         "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE4",
-        "conditions": "Diabetic Microvascular Angina",
+        "phase": "PHASE1, PHASE2",
+        "conditions": "Sudden Hearing Loss, Extracellular Vesicles",
         "last_update": "",
-        "start_date": "2025-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT06727890"
+        "start_date": "2026-02-28",
+        "url": "https://clinicaltrials.gov/study/NCT07404709"
       },
       {
-        "nct_id": "NCT05458713",
-        "title": "The Effect of Laser Acupuncture in Different Meridians on the Autonomic Nervous System and Its Brain Mechanisms",
-        "status": "COMPLETED",
-        "phase": "NA",
-        "conditions": "Laser Acupuncture, Meridian, Heart Rate Variability, Brain Mechanism",
-        "last_update": "",
-        "start_date": "2022-11-13",
-        "url": "https://clinicaltrials.gov/study/NCT05458713"
-      },
-      {
-        "nct_id": "NCT07795450",
-        "title": "Clinical Validation of a Pre-trained and Fine-tuned Model for Analyzing Time-Series Electronic Health Records in Critical Care",
-        "status": "RECRUITING",
+        "nct_id": "NCT04506398",
+        "title": "Heterogeneity and Evolution of hepatoceLlular Carcinoma in Post-transplant HCC Recurrence",
+        "status": "UNKNOWN",
         "phase": "",
-        "conditions": "Critical Care Medicine, Mortality Prediction",
+        "conditions": "Hepatocellular Carcinoma Recurrent, Liver Transplant; Complications",
         "last_update": "",
-        "start_date": "2026-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT07795450"
+        "start_date": "2020-09-10",
+        "url": "https://clinicaltrials.gov/study/NCT04506398"
+      },
+      {
+        "nct_id": "NCT05215457",
+        "title": "Severity Indices of Diquat Poisoning for Triage and Prognosis in Acute Diquat Poisoning",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "Diquat Poisoning",
+        "last_update": "",
+        "start_date": "2022-02-01",
+        "url": "https://clinicaltrials.gov/study/NCT05215457"
+      },
+      {
+        "nct_id": "NCT07774728",
+        "title": "Hearing Intervention Effects on Brain and Language Development in Children With Bilateral Mild Hearing Loss",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "NA",
+        "conditions": "Hearing Loss, Bilateral",
+        "last_update": "",
+        "start_date": "2026-11-15",
+        "url": "https://clinicaltrials.gov/study/NCT07774728"
+      },
+      {
+        "nct_id": "NCT06485232",
+        "title": "Universal CAR-T Cells in Patients with Refractory Autoimmune Diseases of the Nervous System.",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "EARLY_PHASE1",
+        "conditions": "Neuromyelitis Optica Spectrum Disorders, Myasthenia Gravis, Generalized, Multiple Sclerosis, Chronic Inflammatory Demyelinating Polyradiculoneuropathy",
+        "last_update": "",
+        "start_date": "2025-02-28",
+        "url": "https://clinicaltrials.gov/study/NCT06485232"
+      },
+      {
+        "nct_id": "NCT02304588",
+        "title": "Stem Cell Therapy for Patients With Vascular Occlusive Diseases Such as Diabetic Foot",
+        "status": "UNKNOWN",
+        "phase": "PHASE1",
+        "conditions": "Diabetic Foot, Lower Limb Ischemia",
+        "last_update": "",
+        "start_date": "2013-01",
+        "url": "https://clinicaltrials.gov/study/NCT02304588"
+      },
+      {
+        "nct_id": "NCT05947370",
+        "title": "Berberine on the Secretion of Incretin",
+        "status": "COMPLETED",
+        "phase": "EARLY_PHASE1",
+        "conditions": "Diabetes Mellitus",
+        "last_update": "",
+        "start_date": "2022-10-12",
+        "url": "https://clinicaltrials.gov/study/NCT05947370"
+      },
+      {
+        "nct_id": "NCT07070349",
+        "title": "A Trial of HRS-6213 in Healthy Subjects and Patients With Solid Tumors",
+        "status": "RECRUITING",
+        "phase": "PHASE1, PHASE2",
+        "conditions": "Patients With Solid Tumors",
+        "last_update": "",
+        "start_date": "2025-07-10",
+        "url": "https://clinicaltrials.gov/study/NCT07070349"
+      },
+      {
+        "nct_id": "NCT05887505",
+        "title": "Effects of Vitamin D Status and Multiple Mega-dose Supplementation on Health Care Disparities in Perioperative Patients With Hepatocellular Carcinoma Receiving Hepatectomy",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "NA",
+        "conditions": "Hepatocellular Carcinoma, Liver Function, Postoperative Complications",
+        "last_update": "",
+        "start_date": "2023-06-09",
+        "url": "https://clinicaltrials.gov/study/NCT05887505"
+      },
+      {
+        "nct_id": "NCT00615056",
+        "title": "A Study Combining FOLFOX or FOLFIRI With AG-013736 or Bevacizumab (Avastin) in Patients With Metastatic Colorectal Cancer After Failure Of One First Line Regimen",
+        "status": "COMPLETED",
+        "phase": "PHASE2",
+        "conditions": "Colorectal Neoplasms",
+        "last_update": "",
+        "start_date": "2008-03",
+        "url": "https://clinicaltrials.gov/study/NCT00615056"
+      },
+      {
+        "nct_id": "NCT06409351",
+        "title": "Multi-modal Training Program to Promote Physical Activity After Stroke",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Stroke, Physical Inactivity",
+        "last_update": "",
+        "start_date": "2024-06-11",
+        "url": "https://clinicaltrials.gov/study/NCT06409351"
       }
     ],
     "detected_triggers": [
@@ -671,66 +643,90 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "A Trial of Tamoxifen and Letrozole in Recurrent and Persistent Squamous Cell Carcinoma of the Cervix",
+        "title": "A Study Combining FOLFOX or FOLFIRI With AG-013736 or Bevacizumab (Avastin) in Patients With Metastatic Colorectal Cancer After Failure Of One First Line Regimen",
+        "reason": "Studienregister-Treffer: COMPLETED PHASE2",
+        "source": "NCT00615056",
+        "date": "2008-03"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "BETH Study: Treatment of HER2 Positive Breast Cancer With Chemotherapy Plus Trastuzumab vs Chemotherapy Plus Trastuzumab Plus Bevacizumab",
+        "reason": "Studienregister-Treffer: TERMINATED PHASE3",
+        "source": "NCT00625898",
+        "date": "2008-04"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Stem Cell Therapy for Patients With Vascular Occlusive Diseases Such as Diabetic Foot",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE1",
+        "source": "NCT02304588",
+        "date": "2013-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Randomized,International Multi-center Clinical Trial of RIF Plus RA for Non-high-risk APL",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE3",
+        "source": "NCT04175587",
+        "date": "2019-12-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Berberine on the Secretion of Incretin",
+        "reason": "Studienregister-Treffer: COMPLETED EARLY_PHASE1",
+        "source": "NCT05947370",
+        "date": "2022-10-12"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Effects of Vitamin D Status and Multiple Mega-dose Supplementation on Health Care Disparities in Perioperative Patients With Hepatocellular Carcinoma Receiving Hepatectomy",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
+        "source": "NCT05887505",
+        "date": "2023-06-09"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Candonilimab (AK104) Plus Preoperative Chemotherapy for Locally Advanced Esophageal Squamous Cell Carcinoma (ESCC)",
         "reason": "Studienregister-Treffer: UNKNOWN PHASE2",
-        "source": "NCT02482740",
-        "date": "2015-05"
+        "source": "NCT05896787",
+        "date": "2023-08-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Fitness, Physical Activity and Movement Analysis in Obese Patients Undergoing Bariatric Surgery",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT03325764",
-        "date": "2017-11-02"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "A Clinical Trial to Evaluate Safety and Efficacy of Endovascualr Denervation in Treatment of Cancer Pain",
-        "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT04014478",
-        "date": "2019-07-15"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "The Effect of Laser Acupuncture in Different Meridians on the Autonomic Nervous System and Its Brain Mechanisms",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT05458713",
-        "date": "2022-11-13"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Phone-based Smoking Cessation Intervention for Patients With Chronic Pancreatitis.(START)",
-        "reason": "Studienregister-Treffer: COMPLETED NA",
-        "source": "NCT05940987",
-        "date": "2023-06-28"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Perioperative Dexmedetomidine and Long-term Survival After Cancer Surgery",
+        "title": "Multi-modal Training Program to Promote Physical Activity After Stroke",
         "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT06030804",
-        "date": "2023-09-12"
+        "source": "NCT06409351",
+        "date": "2024-06-11"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Efficacy of Songling Xuemaikang Capsules on Grade 1 Hypertension: a Randomized Controlled Trial",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE4",
-        "source": "NCT06093932",
-        "date": "2024-04-07"
+        "title": "Universal CAR-T Cells in Patients with Refractory Autoimmune Diseases of the Nervous System.",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING EARLY_PHASE1",
+        "source": "NCT06485232",
+        "date": "2025-02-28"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Compound Danshen Dripping Pill for Diabetic Microvascular Angina",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE4",
-        "source": "NCT06727890",
-        "date": "2025-01-01"
+        "title": "A Trial of HRS-6213 in Healthy Subjects and Patients With Solid Tumors",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE1, PHASE2",
+        "source": "NCT07070349",
+        "date": "2025-07-10"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Study on the Safety and Efficacy of Intratympanic Injection of Small Extracellular Vesicles Derived From Mesenchymal Stem Cells in Severe and Profound Sudden Sensorineural Hearing Loss",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE1, PHASE2",
+        "source": "NCT07404709",
+        "date": "2026-02-28"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -815,18 +811,18 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "FWD1802 vs Physician's Choice Endocrine Therapy in ER+/HER2- Locally Advanced or Metastatic Breast Cancer With ESR1 Mutation",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
-        "source": "NCT07958743",
-        "date": "2026-10-30"
+        "title": "Fecal Microbiota Transplantation Combined With QL1706 Plus Bevacizumab for Advanced HCC",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
+        "source": "NCT07847671",
+        "date": "2026-10-10"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Radical Surgery Versus Non-Surgery in Gastric Cancer Patients With Peritoneal Metastasis After Successful Conversion Therapy",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
-        "source": "NCT07789184",
-        "date": "2026-12-01"
+        "title": "Hearing Intervention Effects on Brain and Language Development in Children With Bilateral Mild Hearing Loss",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
+        "source": "NCT07774728",
+        "date": "2026-11-15"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -839,42 +835,18 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Chinese Research Group of Gallbladder Cancer",
+        "title": "Heterogeneity and Evolution of hepatoceLlular Carcinoma in Post-transplant HCC Recurrence",
         "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT04140552",
-        "date": "2008-01-01"
+        "source": "NCT04506398",
+        "date": "2020-09-10"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Regorafenib in Taiwan Metastatic Colorectal Cancer (mCRC) Patients",
+        "title": "Severity Indices of Diquat Poisoning for Triage and Prognosis in Acute Diquat Poisoning",
         "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT03829852",
-        "date": "2019-02-11"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "[18F]AlF-NOTA-FAPI-04 PET/CT in Inflammation and Fibrosis in Renal Diseases",
-        "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT05752097",
-        "date": "2023-02-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "A Preoperative Model to Predict the Lymphovascular Invasion in Pancreatic Ductal Adenocarcinoma",
-        "reason": "Studienregister-Treffer: UNKNOWN ",
-        "source": "NCT05997147",
-        "date": "2023-05-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "Clinical Validation of a Pre-trained and Fine-tuned Model for Analyzing Time-Series Electronic Health Records in Critical Care",
-        "reason": "Studienregister-Treffer: RECRUITING ",
-        "source": "NCT07795450",
-        "date": "2026-01-01"
+        "source": "NCT05215457",
+        "date": "2022-02-01"
       },
       {
         "type": "SEC Filing",
