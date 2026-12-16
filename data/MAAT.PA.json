@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$0.59",
-      "note": "Auto-Update: -1.83% vs. vorheriger Schlusskurs",
+      "value": "$0.57",
+      "note": "Auto-Update: 0.52% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -131,15 +131,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-16T04:28:22Z",
+    "last_update_utc": "2026-12-16T15:32:21Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 0.589,
-      "previousClose": 0.6,
-      "change": -0.011,
-      "changePercent": -1.83,
-      "regularMarketTime": "2026-12-15T16:35:06Z",
+      "regularMarketPrice": 0.575,
+      "previousClose": 0.572,
+      "change": 0.003,
+      "changePercent": 0.52,
+      "regularMarketTime": "2026-12-16T15:07:43Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -150,8 +150,8 @@
       "postMarketChangePercent": null,
       "postMarketTime": null,
       "fiftyTwoWeekHigh": 8.62,
-      "fiftyTwoWeekLow": 0.571,
-      "fiftyTwoWeekRange": "0.571 – 8.62"
+      "fiftyTwoWeekLow": 0.556,
+      "fiftyTwoWeekRange": "0.556 – 8.62"
     },
     "price_history": [
       {
@@ -237,72 +237,100 @@
       {
         "t": "2026-12-14T08:00:00Z",
         "price": 0.596
+      },
+      {
+        "t": "2026-12-15T08:00:00Z",
+        "price": 0.589
+      },
+      {
+        "t": "2026-12-16T08:00:00Z",
+        "price": 0.575
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-15T08:00:00Z",
-        "price": 0.59
+        "t": "2026-12-16T08:00:00Z",
+        "price": 0.556
       },
       {
-        "t": "2026-12-15T08:50:00Z",
-        "price": 0.591
+        "t": "2026-12-16T08:10:00Z",
+        "price": 0.558
       },
       {
-        "t": "2026-12-15T08:55:00Z",
-        "price": 0.597
+        "t": "2026-12-16T08:20:00Z",
+        "price": 0.561
       },
       {
-        "t": "2026-12-15T09:35:00Z",
-        "price": 0.585
+        "t": "2026-12-16T08:25:00Z",
+        "price": 0.561
       },
       {
-        "t": "2026-12-15T10:10:00Z",
-        "price": 0.581
+        "t": "2026-12-16T08:35:00Z",
+        "price": 0.569
       },
       {
-        "t": "2026-12-15T10:20:00Z",
-        "price": 0.582
+        "t": "2026-12-16T08:40:00Z",
+        "price": 0.566
       },
       {
-        "t": "2026-12-15T10:35:00Z",
-        "price": 0.582
+        "t": "2026-12-16T08:45:00Z",
+        "price": 0.562
       },
       {
-        "t": "2026-12-15T11:15:00Z",
-        "price": 0.582
+        "t": "2026-12-16T09:15:00Z",
+        "price": 0.577
       },
       {
-        "t": "2026-12-15T11:45:00Z",
-        "price": 0.586
+        "t": "2026-12-16T09:20:00Z",
+        "price": 0.575
       },
       {
-        "t": "2026-12-15T12:20:00Z",
-        "price": 0.586
+        "t": "2026-12-16T09:25:00Z",
+        "price": 0.576
       },
       {
-        "t": "2026-12-15T13:10:00Z",
-        "price": 0.592
+        "t": "2026-12-16T10:00:00Z",
+        "price": 0.576
       },
       {
-        "t": "2026-12-15T13:40:00Z",
-        "price": 0.596
+        "t": "2026-12-16T10:05:00Z",
+        "price": 0.575
       },
       {
-        "t": "2026-12-15T14:30:00Z",
-        "price": 0.594
+        "t": "2026-12-16T11:05:00Z",
+        "price": 0.574
       },
       {
-        "t": "2026-12-15T14:40:00Z",
-        "price": 0.594
+        "t": "2026-12-16T11:50:00Z",
+        "price": 0.569
       },
       {
-        "t": "2026-12-15T16:20:00Z",
-        "price": 0.59
+        "t": "2026-12-16T12:00:00Z",
+        "price": 0.573
       },
       {
-        "t": "2026-12-15T16:30:00Z",
-        "price": 0.589
+        "t": "2026-12-16T12:20:00Z",
+        "price": 0.574
+      },
+      {
+        "t": "2026-12-16T12:40:00Z",
+        "price": 0.574
+      },
+      {
+        "t": "2026-12-16T12:50:00Z",
+        "price": 0.574
+      },
+      {
+        "t": "2026-12-16T14:55:00Z",
+        "price": 0.575
+      },
+      {
+        "t": "2026-12-16T15:00:00Z",
+        "price": 0.573
+      },
+      {
+        "t": "2026-12-16T15:07:43Z",
+        "price": 0.575
       }
     ],
     "price_history_range": "1mo",
@@ -329,6 +357,22 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR24yR3ZEOEt1WllIdWtFb1djRVdPMU41dzc2Zy1sTktlbnM4cDBPMjJLSEl0ZGVoZERtd0xpQUpxcExualVUSUM5cmRMY1VKTk9FaHlfTDJodkRTV2hzd2lOSS1mU0wtXzJScWFTV2hjME5Gc0dsWjQtd1BCelYza1dZbUplTUlGaGNzMG9wSnZZems3ekNvU21IUnkzZEI2MXFVMXJGeXVJXzk5RjRlbFljZ2pyVUkxOXkwUTlnTnBpYXM?oc=5",
         "published_at": "2026-10-07T07:00:00Z",
         "source": "Onvista",
+        "query": "\"MaaT Pharma\" stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 10
+      },
+      {
+        "title": "MAAT PHARMA AKTIE | Aktienkurs & News | A3C7A5 - boerse.de",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aR0kxZUI0eFdzZ0Utb1BuWkxIc1F3Vmp6RkFRWm1Nc1BGQzJlREVaLTBtZWNuZ0hsam9EWkE1WVQ3X2tJelFwTzFJd0lFRFhzc1hDcXo2OU9YQTdoYmpaOUpGZThreEVQNzNB?oc=5",
+        "published_at": "2025-05-13T22:07:35Z",
+        "source": "boerse.de",
         "query": "\"MaaT Pharma\" stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
