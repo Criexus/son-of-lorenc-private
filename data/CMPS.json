@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$10.92",
-      "note": "Auto-Update: 32.04% vs. vorheriger Schlusskurs",
+      "value": "$11.21",
+      "note": "Auto-Update: 35.55% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -308,15 +308,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-17T20:06:41Z",
+    "last_update_utc": "2026-12-17T23:43:14Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 10.92,
+      "regularMarketPrice": 11.21,
       "previousClose": 8.27,
-      "change": 2.65,
-      "changePercent": 32.04,
-      "regularMarketTime": "2026-12-17T20:06:10Z",
+      "change": 2.94,
+      "changePercent": 35.55,
+      "regularMarketTime": "2026-12-17T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -331,10 +331,6 @@
       "fiftyTwoWeekRange": "4.88 – 15.87"
     },
     "price_history": [
-      {
-        "t": "2026-11-17T14:30:00Z",
-        "price": 7.98
-      },
       {
         "t": "2026-11-18T14:30:00Z",
         "price": 8.12
@@ -417,7 +413,7 @@
       },
       {
         "t": "2026-12-17T14:30:00Z",
-        "price": 10.92
+        "price": 11.21
       }
     ],
     "price_history_1d": [
@@ -691,11 +687,51 @@
       },
       {
         "t": "2026-12-17T20:05:00Z",
-        "price": 10.91
+        "price": 10.905
       },
       {
-        "t": "2026-12-17T20:06:10Z",
-        "price": 10.92
+        "t": "2026-12-17T20:10:00Z",
+        "price": 10.9
+      },
+      {
+        "t": "2026-12-17T20:15:00Z",
+        "price": 10.955
+      },
+      {
+        "t": "2026-12-17T20:20:00Z",
+        "price": 10.97
+      },
+      {
+        "t": "2026-12-17T20:25:00Z",
+        "price": 11.02
+      },
+      {
+        "t": "2026-12-17T20:30:00Z",
+        "price": 11.045
+      },
+      {
+        "t": "2026-12-17T20:35:00Z",
+        "price": 10.935
+      },
+      {
+        "t": "2026-12-17T20:40:00Z",
+        "price": 10.93
+      },
+      {
+        "t": "2026-12-17T20:45:00Z",
+        "price": 11.0036
+      },
+      {
+        "t": "2026-12-17T20:50:00Z",
+        "price": 11.14
+      },
+      {
+        "t": "2026-12-17T20:55:00Z",
+        "price": 11.21
+      },
+      {
+        "t": "2026-12-17T21:00:00Z",
+        "price": 11.21
       }
     ],
     "price_history_range": "1mo",

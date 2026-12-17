@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$3.01",
-      "note": "Auto-Update: 6.17% vs. vorheriger Schlusskurs",
+      "value": "$3.03",
+      "note": "Auto-Update: 6.88% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -290,15 +290,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-17T20:07:33Z",
+    "last_update_utc": "2026-12-17T23:44:05Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 3.01,
+      "regularMarketPrice": 3.03,
       "previousClose": 2.835,
-      "change": 0.175,
-      "changePercent": 6.17,
-      "regularMarketTime": "2026-12-17T20:07:22Z",
+      "change": 0.195,
+      "changePercent": 6.88,
+      "regularMarketTime": "2026-12-17T21:00:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -313,10 +313,6 @@
       "fiftyTwoWeekRange": "2.4 – 5.24"
     },
     "price_history": [
-      {
-        "t": "2026-11-17T14:30:00Z",
-        "price": 2.72
-      },
       {
         "t": "2026-11-18T14:30:00Z",
         "price": 2.825
@@ -399,7 +395,7 @@
       },
       {
         "t": "2026-12-17T14:30:00Z",
-        "price": 3.0099
+        "price": 3.03
       }
     ],
     "price_history_1d": [
@@ -673,11 +669,51 @@
       },
       {
         "t": "2026-12-17T20:05:00Z",
-        "price": 3.01
+        "price": 3.005
       },
       {
-        "t": "2026-12-17T20:07:22Z",
-        "price": 3.0099
+        "t": "2026-12-17T20:10:00Z",
+        "price": 3.02
+      },
+      {
+        "t": "2026-12-17T20:15:00Z",
+        "price": 3.025
+      },
+      {
+        "t": "2026-12-17T20:20:00Z",
+        "price": 3.0208
+      },
+      {
+        "t": "2026-12-17T20:25:00Z",
+        "price": 3.035
+      },
+      {
+        "t": "2026-12-17T20:30:00Z",
+        "price": 3.065
+      },
+      {
+        "t": "2026-12-17T20:35:00Z",
+        "price": 3.055
+      },
+      {
+        "t": "2026-12-17T20:40:00Z",
+        "price": 3.055
+      },
+      {
+        "t": "2026-12-17T20:45:00Z",
+        "price": 3.0401
+      },
+      {
+        "t": "2026-12-17T20:50:00Z",
+        "price": 3.03
+      },
+      {
+        "t": "2026-12-17T20:55:00Z",
+        "price": 3.035
+      },
+      {
+        "t": "2026-12-17T21:00:00Z",
+        "price": 3.03
       }
     ],
     "price_history_range": "1mo",
@@ -698,6 +734,22 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 19
+      },
+      {
+        "title": "Recursion-Aktie: J.P.-Morgan-Analystin Priyanka Grover senkt das Kursziel auf 7 Dollar – bleibt aber bei „Overweight“ - AktienCheck.de",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaW9VSFhtREF6YzNIZkF3VWQwRVJGeDBrY2dLVjhXZnFKaWRBSG9hZXJ0SnRhM1NFNFpRLV9kb3I1OFdUSTV0OHNKcUUwZTR6bVFsYi0yVng5UHJaQmNpN21xM2VVc0hfZmtOTXA5a21jWkw3QlljeW9ZWGlFenU4UXNEVlFPZWNYWHI5NmhIbC14SGlWX3JyX3BjTGlqaGJlMHpSV3pKODh5ZFU?oc=5",
+        "published_at": "2026-11-16T08:00:00Z",
+        "source": "AktienCheck.de",
+        "query": "Recursion Pharmaceuticals RXRX stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Analysten / Kursziel",
+        "trigger_level": "low",
+        "trigger_reason": "Trigger erkannt: Analysten / Kursziel.",
+        "impact": "Stimmungs- und Momentum-Trigger",
+        "assessment": "Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert.",
+        "watch": "Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "summary": "Trigger erkannt: Analysten / Kursziel. Einordnung: Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert. Beobachten: Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "relevance_score": 7
       },
       {
         "title": "Recursion's Q3 Earnings Beat Estimates on Sanofi Milestone Revenues - TradingView",
@@ -1262,6 +1314,18 @@
         "date": "2026-11-13"
       },
       {
+        "type": "Analysten / Kursziel",
+        "level": "low",
+        "title": "Recursion-Aktie: J.P.-Morgan-Analystin Priyanka Grover senkt das Kursziel auf 7 Dollar – bleibt aber bei „Overweight“ - AktienCheck.de",
+        "reason": "Trigger erkannt: Analysten / Kursziel.",
+        "impact": "Stimmungs- und Momentum-Trigger",
+        "assessment": "Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert.",
+        "watch": "Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "source": "AktienCheck.de",
+        "date": "2026-11-16T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaW9VSFhtREF6YzNIZkF3VWQwRVJGeDBrY2dLVjhXZnFKaWRBSG9hZXJ0SnRhM1NFNFpRLV9kb3I1OFdUSTV0OHNKcUUwZTR6bVFsYi0yVng5UHJaQmNpN21xM2VVc0hfZmtOTXA5a21jWkw3QlljeW9ZWGlFenU4UXNEVlFPZWNYWHI5NmhIbC14SGlWX3JyX3BjTGlqaGJlMHpSV3pKODh5ZFU?oc=5"
+      },
+      {
         "type": "SEC Filing",
         "level": "low",
         "title": "4 · 2026-11-18",
@@ -1292,14 +1356,6 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-12-07"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-12-08",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-12-08"
       }
     ],
     "queries_used": [
