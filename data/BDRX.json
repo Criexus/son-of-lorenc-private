@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$2.32",
-      "note": "Auto-Update: -21.62% vs. vorheriger Schlusskurs",
+      "value": "$2.27",
+      "note": "Auto-Update: -23.31% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -191,15 +191,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-18T20:18:52Z",
+    "last_update_utc": "2026-12-18T23:46:35Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 2.3201,
+      "regularMarketPrice": 2.27,
       "previousClose": 2.96,
-      "change": -0.6399,
-      "changePercent": -21.62,
-      "regularMarketTime": "2026-12-18T20:18:44Z",
+      "change": -0.69,
+      "changePercent": -23.31,
+      "regularMarketTime": "2026-12-18T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -214,10 +214,6 @@
       "fiftyTwoWeekRange": "0.86 – 153.2"
     },
     "price_history": [
-      {
-        "t": "2026-11-18T14:30:00Z",
-        "price": 2.035
-      },
       {
         "t": "2026-11-19T14:30:00Z",
         "price": 1.995
@@ -300,7 +296,7 @@
       },
       {
         "t": "2026-12-18T14:30:00Z",
-        "price": 2.3201
+        "price": 2.27
       }
     ],
     "price_history_1d": [
@@ -574,11 +570,43 @@
       },
       {
         "t": "2026-12-18T20:15:00Z",
-        "price": 2.3174
+        "price": 2.335
       },
       {
-        "t": "2026-12-18T20:18:44Z",
-        "price": 2.3201
+        "t": "2026-12-18T20:20:00Z",
+        "price": 2.34
+      },
+      {
+        "t": "2026-12-18T20:25:00Z",
+        "price": 2.35
+      },
+      {
+        "t": "2026-12-18T20:30:00Z",
+        "price": 2.39
+      },
+      {
+        "t": "2026-12-18T20:35:00Z",
+        "price": 2.3587
+      },
+      {
+        "t": "2026-12-18T20:40:00Z",
+        "price": 2.34
+      },
+      {
+        "t": "2026-12-18T20:45:00Z",
+        "price": 2.34
+      },
+      {
+        "t": "2026-12-18T20:50:00Z",
+        "price": 2.35
+      },
+      {
+        "t": "2026-12-18T20:55:00Z",
+        "price": 2.32
+      },
+      {
+        "t": "2026-12-18T21:00:00Z",
+        "price": 2.27
       }
     ],
     "price_history_range": "1mo",
@@ -634,6 +662,13 @@
       }
     ],
     "sec_filings": [
+      {
+        "form": "F-1/A",
+        "filingDate": "2026-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015626/z1217264f1a1.htm",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
       {
         "form": "6-K",
         "filingDate": "2026-12-17",
@@ -766,13 +801,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926011934/y917262f1.htm",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "424B3",
-        "filingDate": "2026-09-15",
-        "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926011695/bio424b3_333297473ps2.htm",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [
@@ -818,14 +846,6 @@
       }
     ],
     "detected_triggers": [
-      {
-        "type": "SEC · Finanzierung/Verwässerung",
-        "level": "high",
-        "title": "424B3 · 2026-09-15",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-09-15"
-      },
       {
         "type": "SEC · Finanzierung/Verwässerung",
         "level": "high",
@@ -921,6 +941,14 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-12-14"
+      },
+      {
+        "type": "SEC · Finanzierung/Verwässerung",
+        "level": "high",
+        "title": "F-1/A · 2026-12-18",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-18"
       },
       {
         "type": "ClinicalTrials.gov",

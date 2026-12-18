@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$10.98",
-      "note": "Auto-Update: 30.0% vs. vorheriger Schlusskurs",
+      "value": "$11.20",
+      "note": "Auto-Update: 32.54% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -308,15 +308,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-18T20:19:07Z",
+    "last_update_utc": "2026-12-18T23:46:51Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 10.985,
+      "regularMarketPrice": 11.2,
       "previousClose": 8.45,
-      "change": 2.535,
-      "changePercent": 30.0,
-      "regularMarketTime": "2026-12-18T20:18:48Z",
+      "change": 2.75,
+      "changePercent": 32.54,
+      "regularMarketTime": "2026-12-18T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -331,10 +331,6 @@
       "fiftyTwoWeekRange": "4.88 – 15.87"
     },
     "price_history": [
-      {
-        "t": "2026-11-18T14:30:00Z",
-        "price": 8.12
-      },
       {
         "t": "2026-11-19T14:30:00Z",
         "price": 8.65
@@ -417,7 +413,7 @@
       },
       {
         "t": "2026-12-18T14:30:00Z",
-        "price": 10.985
+        "price": 11.2
       }
     ],
     "price_history_1d": [
@@ -699,11 +695,43 @@
       },
       {
         "t": "2026-12-18T20:15:00Z",
+        "price": 10.995
+      },
+      {
+        "t": "2026-12-18T20:20:00Z",
+        "price": 10.965
+      },
+      {
+        "t": "2026-12-18T20:25:00Z",
         "price": 11.015
       },
       {
-        "t": "2026-12-18T20:18:48Z",
-        "price": 10.985
+        "t": "2026-12-18T20:30:00Z",
+        "price": 11.035
+      },
+      {
+        "t": "2026-12-18T20:35:00Z",
+        "price": 11.025
+      },
+      {
+        "t": "2026-12-18T20:40:00Z",
+        "price": 11.035
+      },
+      {
+        "t": "2026-12-18T20:45:00Z",
+        "price": 11.075
+      },
+      {
+        "t": "2026-12-18T20:50:00Z",
+        "price": 11.13
+      },
+      {
+        "t": "2026-12-18T20:55:00Z",
+        "price": 11.2
+      },
+      {
+        "t": "2026-12-18T21:00:00Z",
+        "price": 11.2
       }
     ],
     "price_history_range": "1mo",
@@ -934,6 +962,22 @@
         "relevance_score": 19
       },
       {
+        "title": "Nicht COMPASS Pathways: Warum Emyria auf Kliniken statt auf eine einzelne Substanz setzt - Small Microcap",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVB0Tnp3QjgtNzlRMHNYcjJCR2xLTHdhMllJSFRhbGZBWXRLcjZsRnFkZnQ1VmxDNFd3em82NThIamZ2UlBQR040STl3U0w0TXVya3BKaHZNN0FFVXBtakNYLW1mZHVVaXg1bTQ4MWJxNVdyUE1VZkVHQW04NWN3U0pIakhnQ09lTFFjd0R1M3gwUTdBYXFqSTFiSlVZTlZnTEx1N1BzSnpiaE9JOHdOQklpZ0k?oc=5",
+        "published_at": "2026-10-14T07:00:00Z",
+        "source": "Small Microcap",
+        "query": "COMPASS Pathways COMP360 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 17
+      },
+      {
         "title": "COMPASS Pathways: Details zu Markteinführung, Daten und FDA-Prozess für COMP360 - Investing.com Deutsch",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOVlWaWVURmpKbXJtbURvZkdDSk1YMXVuWnZhbWotMmp6UjBwUzlUN3hYd21ZTE9OVnJGekZoRDc1M2dxNEtIUUJxX0QzS3BtWDJTekkzTDVGd3FtYkVpWTFWWWM1ckJCWlUwVGpKdVZWcFNTWHhjRHFGd0xrM0tuMmVXVW8zM2hHR2xTcHFrdnNLU2tYY0ZoV2ZQdGdaMWpXdTVDVHRXS3R4MzNwT1JDd3FKOUxtVVMyMXhsTFZzRTFCTTl0d2ZPRWh3VQ?oc=5",
         "published_at": "2026-09-16T07:00:00Z",
@@ -948,22 +992,6 @@
         "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
         "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
         "relevance_score": 21
-      },
-      {
-        "title": "Compass Pathways: Oppenheimer bekräftigt Einstufung nach positiven Studiendaten - Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVzZpX0Jjb0lhV3pfZGJIVzZabm5iZkdsYVhQMnhFb1NGeVpPOTJaNjlQdGFhM1ZlVVo2OERQbWFNdzNpNmg1dWZFY29Oamk5cjFBb1pjTVhTcWxieVZLOEtkMXNqRkQyUldHQUV4Y1R0b05ZZUROX1FYOEpfbHEybUtrdWJIcWM2N2lMOXFsc3B0TUZJZ01WWEI2UEVfc2YyclJ6UTlWcUJ0VFZfNHdKdDZPSUNldGhZeVZHTlhaRFU3ajhkLVZJa2FvVjV0bUI1b2d3?oc=5",
-        "published_at": "2026-09-09T07:00:00Z",
-        "source": "Investing.com",
-        "query": "COMPASS Pathways CMPS COMP360 stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 17
       },
       {
         "title": "Compass Pathways und Definium nähern sich dem Markt: Warum der nächste Engpass bei Psychedelika Emyria in den Fokus rückt - FinanzNachrichten.de",
@@ -995,6 +1023,22 @@
         "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
         "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
         "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "relevance_score": 17
+      },
+      {
+        "title": "Compass Pathways: B.Riley bestätigt Buy-Rating und Kursziel $17 nach MMV-Summit - Goldesel",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXZzUUVoWG1WVkdEMFdXcGN1TmZtaXZqTl9idW9LNk5kN3RKTEw0QjIyd3FqNnp3MU1yeS11MGJGYktNTTFieHA0SWtGLVA4VE40OVJOaDlEMFRuQ0FpUWFzaGJvdng4MXM2YjJqYkQtMUVCbEh2UzRGTlhncWlpdUt5VXBBT1pQc0VNalROVUNSUW1ycWk5dWJNRlRJY2NodDFWMl9FV29Qdklv?oc=5",
+        "published_at": "2026-07-20T07:00:00Z",
+        "source": "Goldesel",
+        "query": "COMPASS Pathways CMPS COMP360 stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Analysten / Kursziel",
+        "trigger_level": "low",
+        "trigger_reason": "Trigger erkannt: Analysten / Kursziel.",
+        "impact": "Stimmungs- und Momentum-Trigger",
+        "assessment": "Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert.",
+        "watch": "Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "summary": "Trigger erkannt: Analysten / Kursziel. Einordnung: Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert. Beobachten: Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
         "relevance_score": 17
       },
       {

@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$174.41",
-      "note": "Auto-Update: 7.64% vs. vorheriger Schlusskurs",
+      "value": "$175.98",
+      "note": "Auto-Update: 8.61% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -225,15 +225,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-18T20:19:34Z",
+    "last_update_utc": "2026-12-18T23:47:18Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 174.41,
+      "regularMarketPrice": 175.98,
       "previousClose": 162.03,
-      "change": 12.38,
-      "changePercent": 7.64,
-      "regularMarketTime": "2026-12-18T20:19:22Z",
+      "change": 13.95,
+      "changePercent": 8.61,
+      "regularMarketTime": "2026-12-18T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -248,10 +248,6 @@
       "fiftyTwoWeekRange": "74.55 – 191.05"
     },
     "price_history": [
-      {
-        "t": "2026-11-18T14:30:00Z",
-        "price": 145.14
-      },
       {
         "t": "2026-11-19T14:30:00Z",
         "price": 145.59
@@ -334,7 +330,7 @@
       },
       {
         "t": "2026-12-18T14:30:00Z",
-        "price": 174.41
+        "price": 175.98
       }
     ],
     "price_history_1d": [
@@ -616,11 +612,43 @@
       },
       {
         "t": "2026-12-18T20:15:00Z",
-        "price": 174.5775
+        "price": 174.41
       },
       {
-        "t": "2026-12-18T20:19:22Z",
-        "price": 174.41
+        "t": "2026-12-18T20:20:00Z",
+        "price": 174.38
+      },
+      {
+        "t": "2026-12-18T20:25:00Z",
+        "price": 174.18
+      },
+      {
+        "t": "2026-12-18T20:30:00Z",
+        "price": 174.195
+      },
+      {
+        "t": "2026-12-18T20:35:00Z",
+        "price": 174.185
+      },
+      {
+        "t": "2026-12-18T20:40:00Z",
+        "price": 174.235
+      },
+      {
+        "t": "2026-12-18T20:45:00Z",
+        "price": 174.57
+      },
+      {
+        "t": "2026-12-18T20:50:00Z",
+        "price": 175.79
+      },
+      {
+        "t": "2026-12-18T20:55:00Z",
+        "price": 175.97
+      },
+      {
+        "t": "2026-12-18T21:00:00Z",
+        "price": 175.98
       }
     ],
     "price_history_range": "1mo",
@@ -630,22 +658,6 @@
         "title": "Guardant Health: CIO veräußert Aktien im Wert von 525.960 Dollar - Investing.com Deutsch",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNlhZMGprUUJscG02X3BuSHdjUjNZeENmc1Bld3ZFTGtRVGQ5Y3ViaVl5eU1SQXlyOUNIOTNVZk9tZTJDU2puTjFRWG8yeGJTckgwVXpMaTJ6dll2YTdfNndJRm1RZFFLT2VaZjhoTWhCeFZkdlE4LW5IejY3b2lvUDF1emc5UzdDT0FMVlROY0NKY0UtU05wUm5CcmJJWG0yRmdVSl9qQ1F5Qk90UkVXZzBBS29qOTQ0MklJRWVKY2FZbmJx?oc=5",
         "published_at": "2026-12-18T07:18:00Z",
-        "source": "Investing.com Deutsch",
-        "query": "\"Guardant Health\" GH stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 13
-      },
-      {
-        "title": "Guardant Health: Verwaltungsratsmitglied Alex M. Azar II verkauft Aktien im Wert von 11.598 $ - Investing.com Deutsch",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbjYzNnNZZUJJam4xeTBNMmEtSHJhS3huM2MyUmFBUmZiSUFJNUxYMnI2a0tiLTVPM3Z5QVJXMWoyLVc3amVsVUc5MTU4V3ZFeHVoblpsUHE2YzgzQU1Sd2dEdXRqNkRBVm1iNld0T1I2eWJwX1lnTzFFaGRWankwRXhRT0JuWlVTV1ZxMGlUaEZ0SHE4NlFDeGZGZ0V5eGxTTzh2VnY4dTktV29vWldSWFBVWG5mUnFOT0VIQUFvVzZXMUkyaXJlbTdBdkZDSDNhV3hQUW81a3FLWFc0dUhSd3gyMVhUMTd6?oc=5",
-        "published_at": "2026-12-18T07:03:00Z",
         "source": "Investing.com Deutsch",
         "query": "\"Guardant Health\" GH stock news",
         "source_type": "google_news_rss",
@@ -790,6 +802,13 @@
     "sec_filings": [
       {
         "form": "4",
+        "filingDate": "2026-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1576280/000186552526000036/xslF345X06/wk-form4_1797630983.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
+      {
+        "form": "4",
         "filingDate": "2026-12-17",
         "url": "https://www.sec.gov/Archives/edgar/data/1576280/000192783126000026/xslF345X06/wk-form4_1797548662.xml",
         "source": "SEC EDGAR",
@@ -920,13 +939,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1576280/000186552526000032/xslF345X06/wk-form4_1795041418.xml",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "144",
-        "filingDate": "2026-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/1576280/000192109426001215/xsl144X01/primary_doc.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [],
@@ -935,14 +947,6 @@
         "type": "SEC Filing",
         "level": "low",
         "title": "4 · 2026-11-18",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-11-18"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "144 · 2026-11-18",
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-11-18"
@@ -1090,6 +1094,14 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-12-17"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "4 · 2026-12-18",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-18"
       }
     ],
     "queries_used": [
