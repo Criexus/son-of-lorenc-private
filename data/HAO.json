@@ -12,7 +12,7 @@
     {
       "label": "Aktueller Kurs",
       "value": "$1.68",
-      "note": "Auto-Update: 1.94% vs. vorheriger Schlusskurs",
+      "note": "Auto-Update: 2.54% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,14 +192,14 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-18T09:55:02Z",
+    "last_update_utc": "2026-12-18T16:00:01Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.682,
-      "previousClose": 1.65,
-      "change": 0.032,
-      "changePercent": 1.94,
+      "regularMarketPrice": 1.6817,
+      "previousClose": 1.64,
+      "change": 0.0417,
+      "changePercent": 2.54,
       "regularMarketTime": "2026-12-17T21:00:00Z",
       "marketState": null,
       "preMarketPrice": null,
@@ -300,44 +300,7 @@
         "price": 1.682
       }
     ],
-    "price_history_1d": [
-      {
-        "t": "2026-12-17T14:45:00Z",
-        "price": 1.64
-      },
-      {
-        "t": "2026-12-17T15:25:00Z",
-        "price": 1.5956
-      },
-      {
-        "t": "2026-12-17T16:10:00Z",
-        "price": 1.53
-      },
-      {
-        "t": "2026-12-17T16:50:00Z",
-        "price": 1.655
-      },
-      {
-        "t": "2026-12-17T17:35:00Z",
-        "price": 1.655
-      },
-      {
-        "t": "2026-12-17T17:55:00Z",
-        "price": 1.59
-      },
-      {
-        "t": "2026-12-17T19:40:00Z",
-        "price": 1.59
-      },
-      {
-        "t": "2026-12-17T20:15:00Z",
-        "price": 1.6817
-      },
-      {
-        "t": "2026-12-17T21:00:00Z",
-        "price": 1.6817
-      }
-    ],
+    "price_history_1d": [],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [],
@@ -485,114 +448,14 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT04180514",
-        "title": "Applying Pulse Wave Analysis to Predict Intradialytic Hypotension",
-        "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Intradialytic Hypotension",
-        "last_update": "",
-        "start_date": "2014-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT04180514"
-      },
-      {
-        "nct_id": "NCT05260385",
-        "title": "To Evaluate KC1036 in the Patients with Advanced Digestive System Tumors",
-        "status": "UNKNOWN",
-        "phase": "PHASE1, PHASE2",
-        "conditions": "Digestive System Tumors",
-        "last_update": "",
-        "start_date": "2022-01-24",
-        "url": "https://clinicaltrials.gov/study/NCT05260385"
-      },
-      {
-        "nct_id": "NCT05571904",
-        "title": "The Comparison of Thick Split-thickness Skin Graft Versus Thin Split-thickness Skin Graft",
-        "status": "UNKNOWN",
-        "phase": "NA",
-        "conditions": "Reconstruction",
-        "last_update": "",
-        "start_date": "2022-05-01",
-        "url": "https://clinicaltrials.gov/study/NCT05571904"
-      },
-      {
-        "nct_id": "NCT05039034",
-        "title": "Screening and Management of High-risk Populations of Stroke in Dehui City",
-        "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Cerebrovascular Accident, Stroke, Hypertension, Diabetes Mellitus",
-        "last_update": "",
-        "start_date": "2016-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT05039034"
-      },
-      {
-        "nct_id": "NCT07839234",
-        "title": "Application Study of Individualized Mechanical Power Titration Strategy Based on PiCCO (Pulse Index Continuous Cardiac Output) Monitoring Parameters in ARDS Patients",
-        "status": "ENROLLING_BY_INVITATION",
-        "phase": "",
-        "conditions": "Acute Respiratory Distress Syndrome",
-        "last_update": "",
-        "start_date": "2025-11-04",
-        "url": "https://clinicaltrials.gov/study/NCT07839234"
-      },
-      {
-        "nct_id": "NCT07349693",
-        "title": "Comparison of Cerebraca Wafer Plus Temozolomide Versus Temozolomide Alone in Recurrent Glioblastoma",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE2, PHASE3",
-        "conditions": "Recurrent Glioblastoma, IDH-Wildtype",
-        "last_update": "",
-        "start_date": "2027-04-01",
-        "url": "https://clinicaltrials.gov/study/NCT07349693"
-      },
-      {
-        "nct_id": "NCT07093658",
-        "title": "High vs Low Fall Injuries in Asia: 7-Year Multicenter Study",
-        "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Fall Injury, Trauma",
-        "last_update": "",
-        "start_date": "2016-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT07093658"
-      },
-      {
-        "nct_id": "NCT06040814",
-        "title": "Microbiota, Sarcopenia, and Hepatic Encephalopathy Change in Cirrhotic Patients Before and After Rehabilitation",
-        "status": "UNKNOWN",
-        "phase": "NA",
-        "conditions": "Hepatic Encephalopathy",
-        "last_update": "",
-        "start_date": "2022-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT06040814"
-      },
-      {
-        "nct_id": "NCT07635355",
-        "title": "Real-World Data Linkage Research Platform",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "",
-        "conditions": "Chronic Diseases, Sub-optimal Health",
-        "last_update": "",
-        "start_date": "2026-05-30",
-        "url": "https://clinicaltrials.gov/study/NCT07635355"
-      },
-      {
-        "nct_id": "NCT03932084",
-        "title": "Effects of Glucose Fluctuation Intervention on the Prognosis of Patients With Type 2 Diabetes and Cerebral Infarction",
-        "status": "UNKNOWN",
-        "phase": "NA",
-        "conditions": "Type 2 Diabetes and Cerebral Infarction",
-        "last_update": "",
-        "start_date": "2017-02-01",
-        "url": "https://clinicaltrials.gov/study/NCT03932084"
-      },
-      {
-        "nct_id": "NCT05533060",
-        "title": "Clinical and Molecular Biological Data Collection and Analysis in Patients With TBI",
+        "nct_id": "NCT06764238",
+        "title": "Newly-diagnosed Intermediate/High Risk Pediatric B-cell ALL Protocol",
         "status": "RECRUITING",
-        "phase": "",
-        "conditions": "Traumatic Brain Injury",
+        "phase": "PHASE2, PHASE3",
+        "conditions": "Acute Lymphoblastic Leukemia ALL, Childhood Leukemia, Acute Lymphoblastic, B Cell Acute Lymphoblastic Leukemia (B-ALL)",
         "last_update": "",
-        "start_date": "2022-09-01",
-        "url": "https://clinicaltrials.gov/study/NCT05533060"
+        "start_date": "2025-01-03",
+        "url": "https://clinicaltrials.gov/study/NCT06764238"
       },
       {
         "nct_id": "NCT03589378",
@@ -605,34 +468,134 @@
         "url": "https://clinicaltrials.gov/study/NCT03589378"
       },
       {
-        "nct_id": "NCT01868620",
-        "title": "Non-inferiority Trial of Iontophoretic Corneal Collagen Crosslinking (CXL) Compared to Standard Corneal Collagen Crosslinking in Progressive Keratoconus.",
-        "status": "TERMINATED",
+        "nct_id": "NCT05815069",
+        "title": "[18F]AlF-NOTA-pentixather PET/CT in Patients With Suspected Primary Hyperaldosteronism",
+        "status": "COMPLETED",
         "phase": "NA",
-        "conditions": "Progressive Keratoconus",
+        "conditions": "Primary Hyperaldosteronism, Aldosterone-Producing Adenoma",
         "last_update": "",
-        "start_date": "2013-05",
-        "url": "https://clinicaltrials.gov/study/NCT01868620"
+        "start_date": "2023-01-07",
+        "url": "https://clinicaltrials.gov/study/NCT05815069"
       },
       {
-        "nct_id": "NCT06855810",
-        "title": "Newly-diagnosed Pediatric T-cell ALL Protocol",
+        "nct_id": "NCT07509788",
+        "title": "Effects of Binaural Hearing on Listening Effort and Cognitive Development in Mandarin-speaking Children With Cochlear Implants",
         "status": "RECRUITING",
-        "phase": "PHASE2, PHASE3",
-        "conditions": "Acute Lymphoblastic Leukemia, Childhood Leukemia, Acute Lymphoblastic, T Cell Acute Lymphoblastic Leukemia/Lymphoblastic Lymphoma",
+        "phase": "",
+        "conditions": "Cochlear Implant Users, Cochlear Hearing Loss",
         "last_update": "",
-        "start_date": "2025-03-11",
-        "url": "https://clinicaltrials.gov/study/NCT06855810"
+        "start_date": "2025-10-01",
+        "url": "https://clinicaltrials.gov/study/NCT07509788"
       },
       {
-        "nct_id": "NCT06259552",
-        "title": "A Study of SPX-303, a Bispecific Antibody Targeting LILRB2 and PD-L1 in Patients With Solid Tumors",
+        "nct_id": "NCT07652125",
+        "title": "RGL-270 + ICI in Advanced NSCLC",
         "status": "RECRUITING",
-        "phase": "PHASE1",
-        "conditions": "Solid Tumor, HNSCC, RCC, CRC",
+        "phase": "NA",
+        "conditions": "NSCLC",
         "last_update": "",
-        "start_date": "2024-03-20",
-        "url": "https://clinicaltrials.gov/study/NCT06259552"
+        "start_date": "2025-10-25",
+        "url": "https://clinicaltrials.gov/study/NCT07652125"
+      },
+      {
+        "nct_id": "NCT06485609",
+        "title": "Clinical Study of Radical Right Hemicolectomy Versus Radical Right Hemicolectomy Combined with Indocyanine Green Fluorescence Imaging Lymphatic Tracer Dissection for the Treatment of Right Colon Cancer",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Colon Cancer",
+        "last_update": "",
+        "start_date": "2024-08-10",
+        "url": "https://clinicaltrials.gov/study/NCT06485609"
+      },
+      {
+        "nct_id": "NCT04026282",
+        "title": "To Investigate the Cumulative Live Birth Rates Using GnRH Antagonist or Agonist Protocol for COS in ART Treatment",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "conditions": "Sterility",
+        "last_update": "",
+        "start_date": "2018-12-27",
+        "url": "https://clinicaltrials.gov/study/NCT04026282"
+      },
+      {
+        "nct_id": "NCT07168161",
+        "title": "BDB-001 Phase III Trial in ANCA-Associated Vasculitis",
+        "status": "RECRUITING",
+        "phase": "PHASE3",
+        "conditions": "ANCA Associated Vasculitis (AAV)",
+        "last_update": "",
+        "start_date": "2025-11-10",
+        "url": "https://clinicaltrials.gov/study/NCT07168161"
+      },
+      {
+        "nct_id": "NCT07079891",
+        "title": "Association Between Ambient Temperature and Myocardial Injury After Noncardiac Surgery in Adults",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "MINS",
+        "last_update": "",
+        "start_date": "2013-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT07079891"
+      },
+      {
+        "nct_id": "NCT05578183",
+        "title": "Therapeutic Effect of Transcranial Magnetic Stimulation on Memory Impairment in Patients After Stroke",
+        "status": "WITHDRAWN",
+        "phase": "NA",
+        "conditions": "Stroke, Stroke Sequelae, Cognitive Impairment",
+        "last_update": "",
+        "start_date": "2022-12-31",
+        "url": "https://clinicaltrials.gov/study/NCT05578183"
+      },
+      {
+        "nct_id": "NCT07948070",
+        "title": "A Phase I/II Open-label Study to Evaluate the Safety, Pharmacokinetics, and Preliminary Efficacy of Rejuvenated Tumor-Reactive T Cells (GKPTZ-01) in Subjects With Pancreatic Cancer",
+        "status": "RECRUITING",
+        "phase": "PHASE1, PHASE2",
+        "conditions": "Pancreatic Cancer",
+        "last_update": "",
+        "start_date": "2026-06-02",
+        "url": "https://clinicaltrials.gov/study/NCT07948070"
+      },
+      {
+        "nct_id": "NCT01813656",
+        "title": "An Study of Aripiprazole in the Treatment of Methamphetamine Dependence",
+        "status": "TERMINATED",
+        "phase": "PHASE4",
+        "conditions": "Methamphetamine Dependence",
+        "last_update": "",
+        "start_date": "2012-09",
+        "url": "https://clinicaltrials.gov/study/NCT01813656"
+      },
+      {
+        "nct_id": "NCT07125612",
+        "title": "Impact of Perioperative Allogeneic Red Blood Cell Transfusion on Postoperative Myocardial Injury After Liver Resection",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "Myocardial Injury, Acuter Kidney Injury",
+        "last_update": "",
+        "start_date": "2016-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT07125612"
+      },
+      {
+        "nct_id": "NCT06601075",
+        "title": "The Role of 18F-FDG and 68Ga-FAPI PET/CT in the Diagnosis and the Efficacy Evaluation of Advanced Colorectal Cancer (peritoneal Metastasis With/without Other Metastases)",
+        "status": "RECRUITING",
+        "phase": "",
+        "conditions": "Advanced Colorectal Cancer",
+        "last_update": "",
+        "start_date": "2025-02-01",
+        "url": "https://clinicaltrials.gov/study/NCT06601075"
+      },
+      {
+        "nct_id": "NCT07839234",
+        "title": "Application Study of Individualized Mechanical Power Titration Strategy Based on PiCCO (Pulse Index Continuous Cardiac Output) Monitoring Parameters in ARDS Patients",
+        "status": "ENROLLING_BY_INVITATION",
+        "phase": "",
+        "conditions": "Acute Respiratory Distress Syndrome",
+        "last_update": "",
+        "start_date": "2025-11-04",
+        "url": "https://clinicaltrials.gov/study/NCT07839234"
       }
     ],
     "detected_triggers": [
@@ -663,18 +626,10 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Non-inferiority Trial of Iontophoretic Corneal Collagen Crosslinking (CXL) Compared to Standard Corneal Collagen Crosslinking in Progressive Keratoconus.",
-        "reason": "Studienregister-Treffer: TERMINATED NA",
-        "source": "NCT01868620",
-        "date": "2013-05"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Effects of Glucose Fluctuation Intervention on the Prognosis of Patients With Type 2 Diabetes and Cerebral Infarction",
-        "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT03932084",
-        "date": "2017-02-01"
+        "title": "An Study of Aripiprazole in the Treatment of Methamphetamine Dependence",
+        "reason": "Studienregister-Treffer: TERMINATED PHASE4",
+        "source": "NCT01813656",
+        "date": "2012-09"
       },
       {
         "type": "ClinicalTrials.gov",
@@ -687,42 +642,58 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "To Evaluate KC1036 in the Patients with Advanced Digestive System Tumors",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE1, PHASE2",
-        "source": "NCT05260385",
-        "date": "2022-01-24"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "The Comparison of Thick Split-thickness Skin Graft Versus Thin Split-thickness Skin Graft",
+        "title": "To Investigate the Cumulative Live Birth Rates Using GnRH Antagonist or Agonist Protocol for COS in ART Treatment",
         "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT05571904",
-        "date": "2022-05-01"
+        "source": "NCT04026282",
+        "date": "2018-12-27"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Microbiota, Sarcopenia, and Hepatic Encephalopathy Change in Cirrhotic Patients Before and After Rehabilitation",
-        "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT06040814",
-        "date": "2022-12-01"
+        "title": "Therapeutic Effect of Transcranial Magnetic Stimulation on Memory Impairment in Patients After Stroke",
+        "reason": "Studienregister-Treffer: WITHDRAWN NA",
+        "source": "NCT05578183",
+        "date": "2022-12-31"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "A Study of SPX-303, a Bispecific Antibody Targeting LILRB2 and PD-L1 in Patients With Solid Tumors",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE1",
-        "source": "NCT06259552",
-        "date": "2024-03-20"
+        "title": "[18F]AlF-NOTA-pentixather PET/CT in Patients With Suspected Primary Hyperaldosteronism",
+        "reason": "Studienregister-Treffer: COMPLETED NA",
+        "source": "NCT05815069",
+        "date": "2023-01-07"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Newly-diagnosed Pediatric T-cell ALL Protocol",
+        "title": "Clinical Study of Radical Right Hemicolectomy Versus Radical Right Hemicolectomy Combined with Indocyanine Green Fluorescence Imaging Lymphatic Tracer Dissection for the Treatment of Right Colon Cancer",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT06485609",
+        "date": "2024-08-10"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Newly-diagnosed Intermediate/High Risk Pediatric B-cell ALL Protocol",
         "reason": "Studienregister-Treffer: RECRUITING PHASE2, PHASE3",
-        "source": "NCT06855810",
-        "date": "2025-03-11"
+        "source": "NCT06764238",
+        "date": "2025-01-03"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "RGL-270 + ICI in Advanced NSCLC",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT07652125",
+        "date": "2025-10-25"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "BDB-001 Phase III Trial in ANCA-Associated Vasculitis",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE3",
+        "source": "NCT07168161",
+        "date": "2025-11-10"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -763,6 +734,14 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-05-21"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "A Phase I/II Open-label Study to Evaluate the Safety, Pharmacokinetics, and Preliminary Efficacy of Rejuvenated Tumor-Reactive T Cells (GKPTZ-01) in Subjects With Pancreatic Cancer",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE1, PHASE2",
+        "source": "NCT07948070",
+        "date": "2026-06-02"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -814,43 +793,35 @@
       },
       {
         "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Comparison of Cerebraca Wafer Plus Temozolomide Versus Temozolomide Alone in Recurrent Glioblastoma",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2, PHASE3",
-        "source": "NCT07349693",
-        "date": "2027-04-01"
+        "level": "low",
+        "title": "Association Between Ambient Temperature and Myocardial Injury After Noncardiac Surgery in Adults",
+        "reason": "Studienregister-Treffer: COMPLETED ",
+        "source": "NCT07079891",
+        "date": "2013-01-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Applying Pulse Wave Analysis to Predict Intradialytic Hypotension",
+        "title": "Impact of Perioperative Allogeneic Red Blood Cell Transfusion on Postoperative Myocardial Injury After Liver Resection",
         "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT04180514",
-        "date": "2014-09-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "Screening and Management of High-risk Populations of Stroke in Dehui City",
-        "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT05039034",
+        "source": "NCT07125612",
         "date": "2016-01-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "High vs Low Fall Injuries in Asia: 7-Year Multicenter Study",
-        "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT07093658",
-        "date": "2016-01-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "Clinical and Molecular Biological Data Collection and Analysis in Patients With TBI",
+        "title": "The Role of 18F-FDG and 68Ga-FAPI PET/CT in the Diagnosis and the Efficacy Evaluation of Advanced Colorectal Cancer (peritoneal Metastasis With/without Other Metastases)",
         "reason": "Studienregister-Treffer: RECRUITING ",
-        "source": "NCT05533060",
-        "date": "2022-09-01"
+        "source": "NCT06601075",
+        "date": "2025-02-01"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "Effects of Binaural Hearing on Listening Effort and Cognitive Development in Mandarin-speaking Children With Cochlear Implants",
+        "reason": "Studienregister-Treffer: RECRUITING ",
+        "source": "NCT07509788",
+        "date": "2025-10-01"
       },
       {
         "type": "ClinicalTrials.gov",
@@ -859,14 +830,6 @@
         "reason": "Studienregister-Treffer: ENROLLING_BY_INVITATION ",
         "source": "NCT07839234",
         "date": "2025-11-04"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "3 · 2026-04-02",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-04-02"
       },
       {
         "type": "SEC Filing",
