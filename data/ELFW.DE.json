@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$44.56",
-      "note": "Auto-Update: 3.07% vs. vorheriger Schlusskurs",
+      "value": "$44.72",
+      "note": "Auto-Update: 3.44% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -135,15 +135,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-21T08:02:40Z",
+    "last_update_utc": "2026-12-21T18:01:59Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 44.563,
+      "regularMarketPrice": 44.723,
       "previousClose": 43.236,
-      "change": 1.327,
-      "changePercent": 3.07,
-      "regularMarketTime": "2026-12-18T16:35:46Z",
+      "change": 1.487,
+      "changePercent": 3.44,
+      "regularMarketTime": "2026-12-21T16:35:57Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -233,29 +233,109 @@
       {
         "t": "2026-12-17T08:00:00Z",
         "price": 43.717
+      },
+      {
+        "t": "2026-12-21T08:00:00Z",
+        "price": 44.723
       }
     ],
-    "price_history_1d": [],
+    "price_history_1d": [
+      {
+        "t": "2026-12-21T08:05:00Z",
+        "price": 44.793
+      },
+      {
+        "t": "2026-12-21T08:10:00Z",
+        "price": 44.797
+      },
+      {
+        "t": "2026-12-21T08:15:00Z",
+        "price": 44.76
+      },
+      {
+        "t": "2026-12-21T08:20:00Z",
+        "price": 44.737
+      },
+      {
+        "t": "2026-12-21T08:25:00Z",
+        "price": 44.743
+      },
+      {
+        "t": "2026-12-21T08:30:00Z",
+        "price": 44.74
+      },
+      {
+        "t": "2026-12-21T08:35:00Z",
+        "price": 44.765
+      },
+      {
+        "t": "2026-12-21T08:50:00Z",
+        "price": 44.74
+      },
+      {
+        "t": "2026-12-21T09:00:00Z",
+        "price": 44.748
+      },
+      {
+        "t": "2026-12-21T09:05:00Z",
+        "price": 44.733
+      },
+      {
+        "t": "2026-12-21T09:20:00Z",
+        "price": 44.693
+      },
+      {
+        "t": "2026-12-21T10:30:00Z",
+        "price": 44.743
+      },
+      {
+        "t": "2026-12-21T10:50:00Z",
+        "price": 44.7
+      },
+      {
+        "t": "2026-12-21T11:30:00Z",
+        "price": 44.699
+      },
+      {
+        "t": "2026-12-21T12:10:00Z",
+        "price": 44.728
+      },
+      {
+        "t": "2026-12-21T12:30:00Z",
+        "price": 44.732
+      },
+      {
+        "t": "2026-12-21T13:30:00Z",
+        "price": 44.75
+      },
+      {
+        "t": "2026-12-21T15:30:00Z",
+        "price": 44.706
+      },
+      {
+        "t": "2026-12-21T16:00:00Z",
+        "price": 44.799
+      },
+      {
+        "t": "2026-12-21T16:05:00Z",
+        "price": 44.803
+      },
+      {
+        "t": "2026-12-21T16:15:00Z",
+        "price": 44.744
+      },
+      {
+        "t": "2026-12-21T16:25:00Z",
+        "price": 44.71
+      },
+      {
+        "t": "2026-12-21T16:30:00Z",
+        "price": 44.723
+      }
+    ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
-    "news": [
-      {
-        "title": "Deka MSCI World UCITS ETF (ELFW.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DMHFNbTVFUVk0NEl1OTZFSWJUOFE2bm9BemVIWm5CWVFMekxkN2dKYWsydk9CazhLekNxVjM3YUFxTl9xWS1yczdnNnhka0FmMHhmRWdB?oc=5",
-        "published_at": "2019-12-15T22:58:22Z",
-        "source": "Yahoo! Finanzen Deutschland",
-        "query": "MSCI World ETF ELFW.DE stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 18
-      }
-    ],
+    "news": [],
     "sec_filings": [],
     "clinical_trials": [],
     "detected_triggers": [],

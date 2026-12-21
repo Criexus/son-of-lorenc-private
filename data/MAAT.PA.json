@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$0.58",
-      "note": "Auto-Update: -0.85% vs. vorheriger Schlusskurs",
+      "value": "$0.59",
+      "note": "Auto-Update: 0.17% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -131,15 +131,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-21T08:02:10Z",
+    "last_update_utc": "2026-12-21T18:01:28Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 0.584,
+      "regularMarketPrice": 0.59,
       "previousClose": 0.589,
-      "change": -0.005,
-      "changePercent": -0.85,
-      "regularMarketTime": "2026-12-18T16:35:11Z",
+      "change": 0.001,
+      "changePercent": 0.17,
+      "regularMarketTime": "2026-12-21T16:35:13Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -233,9 +233,134 @@
       {
         "t": "2026-12-18T08:00:00Z",
         "price": 0.584
+      },
+      {
+        "t": "2026-12-21T08:00:00Z",
+        "price": 0.59
       }
     ],
-    "price_history_1d": [],
+    "price_history_1d": [
+      {
+        "t": "2026-12-21T08:00:00Z",
+        "price": 0.58
+      },
+      {
+        "t": "2026-12-21T08:45:00Z",
+        "price": 0.587
+      },
+      {
+        "t": "2026-12-21T08:50:00Z",
+        "price": 0.59
+      },
+      {
+        "t": "2026-12-21T09:05:00Z",
+        "price": 0.598
+      },
+      {
+        "t": "2026-12-21T09:10:00Z",
+        "price": 0.598
+      },
+      {
+        "t": "2026-12-21T09:25:00Z",
+        "price": 0.597
+      },
+      {
+        "t": "2026-12-21T09:30:00Z",
+        "price": 0.598
+      },
+      {
+        "t": "2026-12-21T09:40:00Z",
+        "price": 0.6
+      },
+      {
+        "t": "2026-12-21T09:55:00Z",
+        "price": 0.587
+      },
+      {
+        "t": "2026-12-21T10:00:00Z",
+        "price": 0.587
+      },
+      {
+        "t": "2026-12-21T10:40:00Z",
+        "price": 0.585
+      },
+      {
+        "t": "2026-12-21T10:55:00Z",
+        "price": 0.585
+      },
+      {
+        "t": "2026-12-21T11:20:00Z",
+        "price": 0.599
+      },
+      {
+        "t": "2026-12-21T11:55:00Z",
+        "price": 0.596
+      },
+      {
+        "t": "2026-12-21T12:40:00Z",
+        "price": 0.591
+      },
+      {
+        "t": "2026-12-21T14:00:00Z",
+        "price": 0.594
+      },
+      {
+        "t": "2026-12-21T14:10:00Z",
+        "price": 0.594
+      },
+      {
+        "t": "2026-12-21T14:15:00Z",
+        "price": 0.591
+      },
+      {
+        "t": "2026-12-21T14:25:00Z",
+        "price": 0.59
+      },
+      {
+        "t": "2026-12-21T14:55:00Z",
+        "price": 0.59
+      },
+      {
+        "t": "2026-12-21T15:05:00Z",
+        "price": 0.59
+      },
+      {
+        "t": "2026-12-21T15:25:00Z",
+        "price": 0.594
+      },
+      {
+        "t": "2026-12-21T15:30:00Z",
+        "price": 0.594
+      },
+      {
+        "t": "2026-12-21T15:40:00Z",
+        "price": 0.594
+      },
+      {
+        "t": "2026-12-21T15:45:00Z",
+        "price": 0.594
+      },
+      {
+        "t": "2026-12-21T15:50:00Z",
+        "price": 0.596
+      },
+      {
+        "t": "2026-12-21T16:05:00Z",
+        "price": 0.596
+      },
+      {
+        "t": "2026-12-21T16:20:00Z",
+        "price": 0.594
+      },
+      {
+        "t": "2026-12-21T16:25:00Z",
+        "price": 0.596
+      },
+      {
+        "t": "2026-12-21T16:30:00Z",
+        "price": 0.59
+      }
+    ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [
