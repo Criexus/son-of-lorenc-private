@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$0.67",
-      "note": "Auto-Update: -3.46% vs. vorheriger Schlusskurs",
+      "value": "$0.66",
+      "note": "Auto-Update: -4.9% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -165,15 +165,15 @@
     "Son of Lorenc Mastertemplate"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-21T18:01:15Z",
+    "last_update_utc": "2026-12-22T00:53:08Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 0.67,
+      "regularMarketPrice": 0.66,
       "previousClose": 0.694,
-      "change": -0.024,
-      "changePercent": -3.46,
-      "regularMarketTime": "2026-12-21T17:50:46Z",
+      "change": -0.034,
+      "changePercent": -4.9,
+      "regularMarketTime": "2026-12-21T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -266,7 +266,7 @@
       },
       {
         "t": "2026-12-21T14:30:00Z",
-        "price": 0.6699
+        "price": 0.66
       }
     ],
     "price_history_1d": [
@@ -367,13 +367,118 @@
         "price": 0.665
       },
       {
-        "t": "2026-12-21T17:50:46Z",
+        "t": "2026-12-21T17:50:00Z",
         "price": 0.6699
+      },
+      {
+        "t": "2026-12-21T18:00:00Z",
+        "price": 0.6698
+      },
+      {
+        "t": "2026-12-21T18:10:00Z",
+        "price": 0.6698
+      },
+      {
+        "t": "2026-12-21T18:20:00Z",
+        "price": 0.6699
+      },
+      {
+        "t": "2026-12-21T18:30:00Z",
+        "price": 0.6699
+      },
+      {
+        "t": "2026-12-21T18:45:00Z",
+        "price": 0.6672
+      },
+      {
+        "t": "2026-12-21T18:50:00Z",
+        "price": 0.6699
+      },
+      {
+        "t": "2026-12-21T19:10:00Z",
+        "price": 0.6654
+      },
+      {
+        "t": "2026-12-21T19:15:00Z",
+        "price": 0.661
+      },
+      {
+        "t": "2026-12-21T19:25:00Z",
+        "price": 0.6688
+      },
+      {
+        "t": "2026-12-21T19:35:00Z",
+        "price": 0.6654
+      },
+      {
+        "t": "2026-12-21T19:40:00Z",
+        "price": 0.6677
+      },
+      {
+        "t": "2026-12-21T19:45:00Z",
+        "price": 0.6699
+      },
+      {
+        "t": "2026-12-21T19:50:00Z",
+        "price": 0.6698
+      },
+      {
+        "t": "2026-12-21T19:55:00Z",
+        "price": 0.6638
+      },
+      {
+        "t": "2026-12-21T20:00:00Z",
+        "price": 0.6654
+      },
+      {
+        "t": "2026-12-21T20:25:00Z",
+        "price": 0.6649
+      },
+      {
+        "t": "2026-12-21T20:45:00Z",
+        "price": 0.6697
+      },
+      {
+        "t": "2026-12-21T21:00:00Z",
+        "price": 0.66
       }
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
-    "news": [],
+    "news": [
+      {
+        "title": "Enveric erhält 17. US-Patent für Psilocybin-Derivatives - Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMkhXQy1fZXhHSkdNdTFGaUpDdjlVTmFjaXA5bk0zVWNUckNCaEhacEU5SU5jOVRkZ2xZT3hDNzU5VmYtX3dWd1F5OXBIaFdlRVZIYkw3bTVvZ3NRTmU5MTVOQi14WWpURndTZWZIUEpnQW5qeTM4WllWaTlMUDZ1ZDB2YkROX3JpQXMwUG0tWjBRMktPSDJNeTRxbGw2MzhHcEJ5LWlhY1Z0WUhO?oc=5",
+        "published_at": "2026-12-15T13:06:00Z",
+        "source": "Investing.com",
+        "query": "Enveric Biosciences ENVB stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 5
+      },
+      {
+        "title": "Enveric Biosciences, Inc. (ENVB) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zUWlRSUNLTTEzVVFqZEswb2tfa0J5SFBvMHFjdkhJaWhTa0o1UWJmemxEd0JpWEdWMktvTnYzWTlqMnpBTmd4WnZIdzVrR3R5Mmc?oc=5",
+        "published_at": "2021-05-19T12:13:01Z",
+        "source": "Yahoo! Finanzen Deutschland",
+        "query": "Enveric Biosciences ENVB stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 14
+      }
+    ],
     "sec_filings": [
       {
         "form": "8-K",
