@@ -166,7 +166,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T06:43:40Z",
+    "last_update_utc": "2026-12-23T14:29:54Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -593,6 +593,13 @@
     "news": [],
     "sec_filings": [
       {
+        "form": "8-K",
+        "filingDate": "2026-12-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/1759138/000119312526507402/d140504d8k.htm",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
+      {
         "form": "SCHEDULE 13G",
         "filingDate": "2026-12-22",
         "url": "https://www.sec.gov/Archives/edgar/data/1759138/000121465926015721/xslSCHEDULE_13G_X02/primary_doc.xml",
@@ -724,13 +731,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1759138/000091957426004972/xslSCHEDULE_13G_X02/primary_doc.xml",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "SCHEDULE 13G",
-        "filingDate": "2026-08-12",
-        "url": "https://www.sec.gov/Archives/edgar/data/1759138/000137417026000058/xslSCHEDULE_13G_X02/primary_doc.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [],
@@ -792,17 +792,17 @@
         "date": "2026-12-14"
       },
       {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "SCHEDULE 13G/A · 2026-08-12",
+        "type": "SEC · Unternehmensereignis",
+        "level": "medium",
+        "title": "8-K · 2026-12-23",
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
-        "date": "2026-08-12"
+        "date": "2026-12-23"
       },
       {
         "type": "SEC Filing",
         "level": "low",
-        "title": "SCHEDULE 13G · 2026-08-12",
+        "title": "SCHEDULE 13G/A · 2026-08-12",
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-08-12"
