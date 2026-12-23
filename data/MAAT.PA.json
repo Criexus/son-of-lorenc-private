@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$0.59",
-      "note": "Auto-Update: 1.9% vs. vorheriger Schlusskurs",
+      "value": "$0.58",
+      "note": "Auto-Update: -0.17% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -131,15 +131,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T14:30:14Z",
+    "last_update_utc": "2026-12-23T20:05:35Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
-      "regularMarketPrice": 0.591,
+      "regularMarketPrice": 0.579,
       "previousClose": 0.58,
-      "change": 0.011,
-      "changePercent": 1.9,
-      "regularMarketTime": "2026-12-23T14:14:32Z",
+      "change": -0.001,
+      "changePercent": -0.17,
+      "regularMarketTime": "2026-12-23T16:35:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -244,7 +244,7 @@
       },
       {
         "t": "2026-12-23T08:00:00Z",
-        "price": 0.591
+        "price": 0.579
       }
     ],
     "price_history_1d": [
@@ -321,8 +321,52 @@
         "price": 0.588
       },
       {
-        "t": "2026-12-23T14:14:32Z",
+        "t": "2026-12-23T14:10:00Z",
         "price": 0.591
+      },
+      {
+        "t": "2026-12-23T14:25:00Z",
+        "price": 0.589
+      },
+      {
+        "t": "2026-12-23T14:40:00Z",
+        "price": 0.587
+      },
+      {
+        "t": "2026-12-23T14:45:00Z",
+        "price": 0.591
+      },
+      {
+        "t": "2026-12-23T14:50:00Z",
+        "price": 0.591
+      },
+      {
+        "t": "2026-12-23T15:00:00Z",
+        "price": 0.58
+      },
+      {
+        "t": "2026-12-23T15:25:00Z",
+        "price": 0.584
+      },
+      {
+        "t": "2026-12-23T15:30:00Z",
+        "price": 0.58
+      },
+      {
+        "t": "2026-12-23T15:45:00Z",
+        "price": 0.589
+      },
+      {
+        "t": "2026-12-23T15:50:00Z",
+        "price": 0.588
+      },
+      {
+        "t": "2026-12-23T15:55:00Z",
+        "price": 0.579
+      },
+      {
+        "t": "2026-12-23T16:30:00Z",
+        "price": 0.579
       }
     ],
     "price_history_range": "1mo",
@@ -349,22 +393,6 @@
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZnVEY2VWLWlGSWZHUUFOVWpybkdtUk9ZNmVUeGNXVFFfbi10MHo5WGNodjRlLVZidXRIaUo3VGJ4VkpJTGxzUXJTVGxTNG9HWTNBNjhhOGNwcm1oSmdPRDVOdEY4aXo1NW5fS2Fjb01nRUZsOWhsTXlNaDNUdkRfXzloaHE1eDZoVFdVbUpPNmxHSmFmM0xFS0thblJxeVdTUE45UnRfUXFmeHR2UWdXd3VoWjJCTHk0LUc1ZlpScnB1Ti1kcGhhWl9qVmptbXJLRG8zOQ?oc=5",
         "published_at": "2026-10-07T07:00:00Z",
         "source": "T-Online",
-        "query": "\"MaaT Pharma\" stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 10
-      },
-      {
-        "title": "MAAT PHARMA AKTIE | Aktienkurs & News | A3C7A5 - boerse.de",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aR0kxZUI0eFdzZ0Utb1BuWkxIc1F3Vmp6RkFRWm1Nc1BGQzJlREVaLTBtZWNuZ0hsam9EWkE1WVQ3X2tJelFwTzFJd0lFRFhzc1hDcXo2OU9YQTdoYmpaOUpGZThreEVQNzNB?oc=5",
-        "published_at": "2025-05-13T22:07:35Z",
-        "source": "boerse.de",
         "query": "\"MaaT Pharma\" stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
