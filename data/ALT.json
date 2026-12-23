@@ -308,7 +308,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T00:52:09Z",
+    "last_update_utc": "2026-12-23T06:43:34Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -410,10 +410,6 @@
       {
         "t": "2026-12-21T14:30:00Z",
         "price": 1.51
-      },
-      {
-        "t": "2026-12-22T14:30:00Z",
-        "price": 1.48
       }
     ],
     "price_history_1d": [
@@ -790,7 +786,7 @@
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORlNZcllkaUJEZ1paSFhMYWNvc2Z2MlIzdnJlSmQtbnZoZXdRZFZPQk1DbnRmYmRvLXJ2THp0VVBoSlRjZHNxMFhmbklQaVZEZ00tMjltVURCZnFqYXNVcE1saDVybWhCNl9rWmJzWGdUak85R29fREZwSU5KcFRXOGpMRXdQcmREVi1Jc0h2OW56VGNOS3ZERkVJR2lVOXBOY1B4NU5tMFFyZktUZTE0Zmh6djh5R2p5aS1TWFU3NHJmMnFQQ20tb2xTWEJ2UnJlNndGVWZ2cXdrblk?oc=5",
         "published_at": "2026-11-13T08:00:00Z",
         "source": "Investing.com Deutsch",
-        "query": "Altimmune ALT pemvidutide stock news",
+        "query": "ALT pemvidutide phase 2 phase 3",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
         "trigger_level": "low",
@@ -800,6 +796,22 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 13
+      },
+      {
+        "title": "Altimmune übertrifft im Q2-EPS die Erwartungen: minus 0,12 USD statt minus 0,15 - Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDVFSjd6QmU4YlhBYzN6QS1OalRPUXVueVRVQ0stQXFNczVPWGNVNGctdS15bTROX2Nvb21OZ0ljXzROaEJCQ01fTTZyUUxCU0R0YWFtQmhuaWU3QTZ1eVN2Ny1iTU1WaWVudjM5b3Mwb2ZTN21LVEJucjB2VzdxVTRYYzQ2T0FwbXhvVTVBRDBjcThZWk5scXVGejRxSVRSOGhhcDJTSFJqSnF4?oc=5",
+        "published_at": "2026-08-12T07:00:00Z",
+        "source": "Goldesel.de",
+        "query": "Altimmune ALT stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Quartalszahlen / Cash",
+        "trigger_level": "medium",
+        "trigger_reason": "Trigger erkannt: Quartalszahlen / Cash.",
+        "impact": "fundamentaler Risiko-Trigger",
+        "assessment": "Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit.",
+        "watch": "Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "summary": "Trigger erkannt: Quartalszahlen / Cash. Einordnung: Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit. Beobachten: Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "relevance_score": 7
       },
       {
         "title": "Altimmune startet PERFORMA-Phase-3-Studie mit Pemvidutid: Neue Chance für MASH-Patienten - Goldesel.de",
@@ -818,10 +830,58 @@
         "relevance_score": 7
       },
       {
-        "title": "Altimmune-Aktie: Novos Prognose belastet! - Finanztrends",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNURVVmxSTWlNRnBmLWNLbnF3b0xZOXlqRy0yWHFlLWJESVludjZvcjY1blVUZ1JMZWxGNndMU3RueEI0Qk5NdEJWTG1CT0RwTGNyQ3k5djdkV0RjUzhQV2lxelItckNiOXJHMG8ycjBvUndHMDRvcWRocXVfdw?oc=5",
-        "published_at": "2026-02-05T08:00:00Z",
-        "source": "Finanztrends",
+        "title": "Altimmune Aktie: Pemvidutide profitiert von Medicare - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGNQOUpNWVBHWFV2YUs5N1lZcXhSVk53WThtMHZQOG1OejIzcU5id3BRRVJPTGhaamZMTEZCYXlwX2xRQjI4dHdNSUlLcDlPbVlEQl8wRDZOVHJuYm13RVNpRnh1ektZc2x1SG16eFBoRXFadUJYQlpzeHVjNUxJZFQ0eFRWbmpFRmlVam9VN1BaWUZvaG9STHhibUFsY2cxRkRCazB3?oc=5",
+        "published_at": "2026-06-30T07:00:00Z",
+        "source": "Börse Express",
+        "query": "ALT pemvidutide phase 2 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 13
+      },
+      {
+        "title": "Altimmune nach Goldman-Upgrade: Von Sell auf Neutral – Cash-Sicherheitsnetz und Phase-3-Wette bis 2029 - Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUTU4RGVGZW14MU1meUNiaVUwNHA3WGViVWR3dHRwdXFMU0lUN1l3YkdJSFhEc0ZmVEppRzM5TkxHSFQ2ekFxMkRfY0tQQjY2ZGtQblZzcGpfSW5HSTZJSGdxYVhJcHZZSTktNkx4M1gzSVdzVFZmaFZIa25ENUNtcDFpX0ZodWtrNktQUVpIT25RajJZMzlOMDhVQXg1bVpIdFBqaGRPaWtiUzl6SDJLQ0pmOFQ4bHJfdE5rYm1QNkQ5YVV4Uzc4b1RvYw?oc=5",
+        "published_at": "2026-04-24T07:00:00Z",
+        "source": "Goldesel.de",
+        "query": "ALT pemvidutide phase 2 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Quartalszahlen / Cash",
+        "trigger_level": "medium",
+        "trigger_reason": "Trigger erkannt: Quartalszahlen / Cash.",
+        "impact": "fundamentaler Risiko-Trigger",
+        "assessment": "Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit.",
+        "watch": "Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "summary": "Trigger erkannt: Quartalszahlen / Cash. Einordnung: Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit. Beobachten: Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "relevance_score": 7
+      },
+      {
+        "title": "Altimmune: 225 Millionen für Phase 3 - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWp5c2dIOGdjZjVDV0ZDQWhvSFhhYzJJdlZEVFU4ZVg0NDVNZ2FXdDhoWlZieEFyYTdaZ1VENlkySFVtQlVpel9aeTdIZWxsaU81VVFEYk5BckFtMDVwTTRPenZxU0hJb1A4SXZpMk54VWtnYzNuSm1KTXY3Z19XMTN4VmN6WE9wUHhTQ0xEN2I5dw?oc=5",
+        "published_at": "2026-04-23T07:00:00Z",
+        "source": "Börse Express",
+        "query": "ALT pemvidutide phase 2 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Studienphase / Readout",
+        "trigger_level": "high",
+        "trigger_reason": "Trigger erkannt: Studienphase / Readout.",
+        "impact": "potenziell hoher klinischer Trigger",
+        "assessment": "Studien- und Readout-Meldungen sind bei Pipeline-Werten oft der zentrale Kurstreiber. Entscheidend ist, ob harte Daten, Endpunkte, Sicherheitsdaten oder nur Ankündigungen kommuniziert wurden.",
+        "watch": "Primären Endpunkt, Sicherheitsprofil, Patientenzahl, Phase und nächsten Meilenstein prüfen.",
+        "summary": "Trigger erkannt: Studienphase / Readout. Einordnung: Studien- und Readout-Meldungen sind bei Pipeline-Werten oft der zentrale Kurstreiber. Entscheidend ist, ob harte Daten, Endpunkte, Sicherheitsdaten oder nur Ankündigungen kommuniziert wurden. Beobachten: Primären Endpunkt, Sicherheitsprofil, Patientenzahl, Phase und nächsten Meilenstein prüfen.",
+        "relevance_score": 7
+      },
+      {
+        "title": "ALTIMMUNE AKTIE | Aktienkurs | US02155H2004 | News | A2N5Z6 - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VTkgtUXNDZ2x5MVFOdFgyQWRDWUlldXBtekwzU19CWUxyWGdqbTF1QjktY3FDOGRldHNQRDkxc0RsazdkdEZPMXY4MTBNaXZiT2YyVjhOa3BoWnM?oc=5",
+        "published_at": "2025-12-31T08:00:00Z",
+        "source": "Finanzen.net",
         "query": "Altimmune ALT stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
@@ -832,6 +892,22 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 7
+      },
+      {
+        "title": "Altimmune Aktie: Kampf gegen die Klagewelle - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLTN5NGNjQnFNRXJxOWZhdVpORGRRRngwWFFKWU4yUUdRbTMyUWJCRWRmTlNMdkZUMFZPY0FEQzZlV0pBSlhSbmFleEd4S2phS2NRNmE0ajg5TjlNTFVJVEJBMnl0ZVhPQ1pEQWlpelk4SDNXTkxKbFg1Nk1OQ2hSVVM5eGZOV1FBcVNJcHA3ZmdtN1E2UDhSRGtB?oc=5",
+        "published_at": "2025-09-20T07:00:00Z",
+        "source": "Börse Express",
+        "query": "ALT pemvidutide phase 2 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 6
       },
       {
         "title": "Altimmune AKTIE | Aktienkurs & News | A2N5Z6 - boerse.de",
@@ -1194,6 +1270,18 @@
     ],
     "detected_triggers": [
       {
+        "type": "Studienphase / Readout",
+        "level": "high",
+        "title": "Altimmune: 225 Millionen für Phase 3 - Börse Express",
+        "reason": "Trigger erkannt: Studienphase / Readout.",
+        "impact": "potenziell hoher klinischer Trigger",
+        "assessment": "Studien- und Readout-Meldungen sind bei Pipeline-Werten oft der zentrale Kurstreiber. Entscheidend ist, ob harte Daten, Endpunkte, Sicherheitsdaten oder nur Ankündigungen kommuniziert wurden.",
+        "watch": "Primären Endpunkt, Sicherheitsprofil, Patientenzahl, Phase und nächsten Meilenstein prüfen.",
+        "source": "Börse Express",
+        "date": "2026-04-23T07:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWp5c2dIOGdjZjVDV0ZDQWhvSFhhYzJJdlZEVFU4ZVg0NDVNZ2FXdDhoWlZieEFyYTdaZ1VENlkySFVtQlVpel9aeTdIZWxsaU81VVFEYk5BckFtMDVwTTRPenZxU0hJb1A4SXZpMk54VWtnYzNuSm1KTXY3Z19XMTN4VmN6WE9wUHhTQ0xEN2I5dw?oc=5"
+      },
+      {
         "type": "FDA / Regulatorik",
         "level": "high",
         "title": "FDA gewährt Pemvidutide von Altimmune Breakthrough-Therapy-Status bei Alkoholmissbrauchsstörungen - Investing.com Deutsch",
@@ -1342,12 +1430,36 @@
         "date": "2025-06-16"
       },
       {
+        "type": "Quartalszahlen / Cash",
+        "level": "medium",
+        "title": "Altimmune nach Goldman-Upgrade: Von Sell auf Neutral – Cash-Sicherheitsnetz und Phase-3-Wette bis 2029 - Goldesel.de",
+        "reason": "Trigger erkannt: Quartalszahlen / Cash.",
+        "impact": "fundamentaler Risiko-Trigger",
+        "assessment": "Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit.",
+        "watch": "Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "source": "Goldesel.de",
+        "date": "2026-04-24T07:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUTU4RGVGZW14MU1meUNiaVUwNHA3WGViVWR3dHRwdXFMU0lUN1l3YkdJSFhEc0ZmVEppRzM5TkxHSFQ2ekFxMkRfY0tQQjY2ZGtQblZzcGpfSW5HSTZJSGdxYVhJcHZZSTktNkx4M1gzSVdzVFZmaFZIa25ENUNtcDFpX0ZodWtrNktQUVpIT25RajJZMzlOMDhVQXg1bVpIdFBqaGRPaWtiUzl6SDJLQ0pmOFQ4bHJfdE5rYm1QNkQ5YVV4Uzc4b1RvYw?oc=5"
+      },
+      {
         "type": "ClinicalTrials.gov",
         "level": "medium",
         "title": "Phase 3 Study of the Efficacy, Safety, and Clinical Outcomes of Pemvidutide in MASH",
         "reason": "Studienregister-Treffer: RECRUITING PHASE3",
         "source": "NCT07795164",
         "date": "2026-07-30"
+      },
+      {
+        "type": "Quartalszahlen / Cash",
+        "level": "medium",
+        "title": "Altimmune übertrifft im Q2-EPS die Erwartungen: minus 0,12 USD statt minus 0,15 - Goldesel.de",
+        "reason": "Trigger erkannt: Quartalszahlen / Cash.",
+        "impact": "fundamentaler Risiko-Trigger",
+        "assessment": "Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit.",
+        "watch": "Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "source": "Goldesel.de",
+        "date": "2026-08-12T07:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDVFSjd6QmU4YlhBYzN6QS1OalRPUXVueVRVQ0stQXFNczVPWGNVNGctdS15bTROX2Nvb21OZ0ljXzROaEJCQ01fTTZyUUxCU0R0YWFtQmhuaWU3QTZ1eVN2Ny1iTU1WaWVudjM5b3Mwb2ZTN21LVEJucjB2VzdxVTRYYzQ2T0FwbXhvVTVBRDBjcThZWk5scXVGejRxSVRSOGhhcDJTSFJqSnF4?oc=5"
       },
       {
         "type": "SEC · Unternehmensereignis",
@@ -1420,30 +1532,6 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-11-04"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "SCHEDULE 13G · 2026-11-10",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-11-10"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-11-13",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-11-13"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-11-13",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-11-13"
       }
     ],
     "queries_used": [

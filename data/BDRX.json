@@ -191,7 +191,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T00:51:45Z",
+    "last_update_utc": "2026-12-23T06:43:11Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -293,10 +293,6 @@
       {
         "t": "2026-12-21T14:30:00Z",
         "price": 2.33
-      },
-      {
-        "t": "2026-12-22T14:30:00Z",
-        "price": 2.89
       }
     ],
     "price_history_1d": [
@@ -666,6 +662,22 @@
         "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 20
+      },
+      {
+        "title": "Biodexa Pharmaceuticals PLC Unsponsored ADR (BDRX) Moves to Buy: Rationale Behind the Upgrade - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGQ0bWpKeGt0X3ZMeVJNcGdhc1IwZC1JUE15Q3YwMXJoMnZEWVhfT2RvQkZ0dmVIWGtacDZpaF9iQTZldmRRTlE4OEltYlU1UmNXOGtyYzJCMC1DeEpZb3BUVEdudGJ0dHlJYzlTRzJ0RllxVVdmU19vNWdrcEdaTXlPeFRZT1pRRzA2OWFPV1VkSElYRWJ1WENETVJZaHo1c01MMEtlQXNJeU5RenNBNlh4ZzhGQWxCTDZ3ckJNVDJjb0JfZTRzV0pPRXVwcEJyVVNVMTJPMGtFLWd6cHc?oc=5",
+        "published_at": "2025-01-03T08:00:00Z",
+        "source": "TradingView",
+        "query": "Biodexa Pharmaceuticals BDRX stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Analysten / Kursziel",
+        "trigger_level": "low",
+        "trigger_reason": "Trigger erkannt: Analysten / Kursziel.",
+        "impact": "Stimmungs- und Momentum-Trigger",
+        "assessment": "Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert.",
+        "watch": "Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "summary": "Trigger erkannt: Analysten / Kursziel. Einordnung: Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert. Beobachten: Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
         "relevance_score": 20
       }
     ],
@@ -1041,6 +1053,18 @@
         "reason": "Studienregister-Treffer: AVAILABLE ",
         "source": "NCT07689942",
         "date": ""
+      },
+      {
+        "type": "Analysten / Kursziel",
+        "level": "low",
+        "title": "Biodexa Pharmaceuticals PLC Unsponsored ADR (BDRX) Moves to Buy: Rationale Behind the Upgrade - TradingView",
+        "reason": "Trigger erkannt: Analysten / Kursziel.",
+        "impact": "Stimmungs- und Momentum-Trigger",
+        "assessment": "Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert.",
+        "watch": "Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "source": "TradingView",
+        "date": "2025-01-03T08:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGQ0bWpKeGt0X3ZMeVJNcGdhc1IwZC1JUE15Q3YwMXJoMnZEWVhfT2RvQkZ0dmVIWGtacDZpaF9iQTZldmRRTlE4OEltYlU1UmNXOGtyYzJCMC1DeEpZb3BUVEdudGJ0dHlJYzlTRzJ0RllxVVdmU19vNWdrcEdaTXlPeFRZT1pRRzA2OWFPV1VkSElYRWJ1WENETVJZaHo1c01MMEtlQXNJeU5RenNBNlh4ZzhGQWxCTDZ3ckJNVDJjb0JfZTRzV0pPRXVwcEJyVVNVMTJPMGtFLWd6cHc?oc=5"
       },
       {
         "type": "SEC Filing",
