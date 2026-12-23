@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$0.38",
-      "note": "Auto-Update: 23.75% vs. vorheriger Schlusskurs",
+      "value": "$0.37",
+      "note": "Auto-Update: 21.35% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -166,15 +166,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-22T20:55:22Z",
+    "last_update_utc": "2026-12-23T00:52:15Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 0.3762,
+      "regularMarketPrice": 0.3689,
       "previousClose": 0.304,
-      "change": 0.0722,
-      "changePercent": 23.75,
-      "regularMarketTime": "2026-12-22T20:55:10Z",
+      "change": 0.0649,
+      "changePercent": 21.35,
+      "regularMarketTime": "2026-12-22T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -271,7 +271,7 @@
       },
       {
         "t": "2026-12-22T14:30:00Z",
-        "price": 0.3762
+        "price": 0.3689
       }
     ],
     "price_history_1d": [
@@ -325,7 +325,7 @@
       },
       {
         "t": "2026-12-22T15:30:00Z",
-        "price": 0.3832
+        "price": 0.3833
       },
       {
         "t": "2026-12-22T15:35:00Z",
@@ -584,14 +584,25 @@
         "price": 0.3817
       },
       {
-        "t": "2026-12-22T20:55:10Z",
-        "price": 0.3762
+        "t": "2026-12-22T20:55:00Z",
+        "price": 0.3671
+      },
+      {
+        "t": "2026-12-22T21:00:00Z",
+        "price": 0.3689
       }
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [],
     "sec_filings": [
+      {
+        "form": "SCHEDULE 13G",
+        "filingDate": "2026-12-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1759138/000121465926015721/xslSCHEDULE_13G_X02/primary_doc.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
       {
         "form": "8-K",
         "filingDate": "2026-12-14",
@@ -724,13 +735,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1759138/000137417026000058/xslSCHEDULE_13G_X02/primary_doc.xml",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "SCHEDULE 13G",
-        "filingDate": "2026-07-31",
-        "url": "https://www.sec.gov/Archives/edgar/data/1759138/000210011926001326/xslSCHEDULE_13G_X02/primary_doc.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [],
@@ -790,14 +794,6 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-12-14"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "SCHEDULE 13G · 2026-07-31",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-07-31"
       },
       {
         "type": "SEC Filing",
@@ -894,6 +890,14 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-11-16"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "SCHEDULE 13G · 2026-12-22",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-22"
       }
     ],
     "queries_used": [

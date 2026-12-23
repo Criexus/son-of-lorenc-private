@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$175.25",
-      "note": "Auto-Update: 4.82% vs. vorheriger Schlusskurs",
+      "value": "$175.15",
+      "note": "Auto-Update: 4.75% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -225,15 +225,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-22T20:55:36Z",
+    "last_update_utc": "2026-12-23T00:52:27Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 175.255,
+      "regularMarketPrice": 175.15,
       "previousClose": 167.2,
-      "change": 8.055,
-      "changePercent": 4.82,
-      "regularMarketTime": "2026-12-22T20:55:25Z",
+      "change": 7.95,
+      "changePercent": 4.75,
+      "regularMarketTime": "2026-12-22T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -330,7 +330,7 @@
       },
       {
         "t": "2026-12-22T14:30:00Z",
-        "price": 175.23
+        "price": 175.15
       }
     ],
     "price_history_1d": [
@@ -643,8 +643,12 @@
         "price": 175.03
       },
       {
-        "t": "2026-12-22T20:55:29Z",
-        "price": 175.23
+        "t": "2026-12-22T20:55:00Z",
+        "price": 175.18
+      },
+      {
+        "t": "2026-12-22T21:00:00Z",
+        "price": 175.15
       }
     ],
     "price_history_range": "1mo",
@@ -764,6 +768,13 @@
       }
     ],
     "sec_filings": [
+      {
+        "form": "4",
+        "filingDate": "2026-12-22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1576280/000125839426000024/xslF345X06/wk-form4_1797984206.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
       {
         "form": "4",
         "filingDate": "2026-12-18",
@@ -896,25 +907,10 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1576280/000165295626000022/xslF345X06/wk-form4_1795128262.xml",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "4",
-        "filingDate": "2026-11-18",
-        "url": "https://www.sec.gov/Archives/edgar/data/1576280/000186552526000032/xslF345X06/wk-form4_1795041418.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [],
     "detected_triggers": [
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-11-18",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-11-18"
-      },
       {
         "type": "SEC Filing",
         "level": "low",
@@ -1066,6 +1062,14 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-12-18"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "4 · 2026-12-22",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-22"
       }
     ],
     "queries_used": [
