@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.54",
-      "note": "Auto-Update: -4.05% vs. vorheriger Schlusskurs",
+      "value": "$1.51",
+      "note": "Auto-Update: -10.23% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,15 +192,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-24T06:54:13Z",
+    "last_update_utc": "2026-12-24T14:31:03Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.54,
-      "previousClose": 1.605,
-      "change": -0.065,
-      "changePercent": -4.05,
-      "regularMarketTime": "2026-12-23T21:00:00Z",
+      "regularMarketPrice": 1.51,
+      "previousClose": 1.682,
+      "change": -0.172,
+      "changePercent": -10.23,
+      "regularMarketTime": "2026-12-24T14:30:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -300,32 +300,7 @@
         "price": 1.54
       }
     ],
-    "price_history_1d": [
-      {
-        "t": "2026-12-23T14:50:00Z",
-        "price": 1.55
-      },
-      {
-        "t": "2026-12-23T15:30:00Z",
-        "price": 1.55
-      },
-      {
-        "t": "2026-12-23T15:45:00Z",
-        "price": 1.5501
-      },
-      {
-        "t": "2026-12-23T16:20:00Z",
-        "price": 1.5401
-      },
-      {
-        "t": "2026-12-23T16:35:00Z",
-        "price": 1.5462
-      },
-      {
-        "t": "2026-12-23T21:00:00Z",
-        "price": 1.54
-      }
-    ],
+    "price_history_1d": [],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [],
