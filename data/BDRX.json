@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$2.42",
-      "note": "Auto-Update: 85.44% vs. vorheriger Schlusskurs",
+      "value": "$2.35",
+      "note": "Auto-Update: 80.08% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -191,15 +191,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T20:04:46Z",
+    "last_update_utc": "2026-12-24T00:32:38Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 2.42,
+      "regularMarketPrice": 2.35,
       "previousClose": 1.305,
-      "change": 1.115,
-      "changePercent": 85.44,
-      "regularMarketTime": "2026-12-23T20:00:58Z",
+      "change": 1.045,
+      "changePercent": 80.08,
+      "regularMarketTime": "2026-12-23T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -214,10 +214,6 @@
       "fiftyTwoWeekRange": "0.86 – 126.8"
     },
     "price_history": [
-      {
-        "t": "2026-11-23T14:30:00Z",
-        "price": 1.96
-      },
       {
         "t": "2026-11-24T14:30:00Z",
         "price": 2.6
@@ -296,7 +292,7 @@
       },
       {
         "t": "2026-12-23T14:30:00Z",
-        "price": 2.42
+        "price": 2.35
       }
     ],
     "price_history_1d": [
@@ -517,8 +513,36 @@
         "price": 2.395
       },
       {
-        "t": "2026-12-23T20:00:58Z",
-        "price": 2.42
+        "t": "2026-12-23T20:00:00Z",
+        "price": 2.41
+      },
+      {
+        "t": "2026-12-23T20:05:00Z",
+        "price": 2.415
+      },
+      {
+        "t": "2026-12-23T20:10:00Z",
+        "price": 2.401
+      },
+      {
+        "t": "2026-12-23T20:25:00Z",
+        "price": 2.38
+      },
+      {
+        "t": "2026-12-23T20:35:00Z",
+        "price": 2.34
+      },
+      {
+        "t": "2026-12-23T20:40:00Z",
+        "price": 2.33
+      },
+      {
+        "t": "2026-12-23T20:55:00Z",
+        "price": 2.36
+      },
+      {
+        "t": "2026-12-23T21:00:00Z",
+        "price": 2.35
       }
     ],
     "price_history_range": "1mo",
@@ -590,6 +614,13 @@
       }
     ],
     "sec_filings": [
+      {
+        "form": "F-1/A",
+        "filingDate": "2026-12-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926015772/b1221261f1a2.htm",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
       {
         "form": "F-1/A",
         "filingDate": "2026-12-18",
@@ -722,13 +753,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1643918/999999999526003123/xslEFFECTX01/primary_doc.xml",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "F-1",
-        "filingDate": "2026-09-24",
-        "url": "https://www.sec.gov/Archives/edgar/data/1643918/000121465926011934/y917262f1.htm",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [
@@ -774,14 +798,6 @@
       }
     ],
     "detected_triggers": [
-      {
-        "type": "SEC · Finanzierung/Verwässerung",
-        "level": "high",
-        "title": "F-1 · 2026-09-24",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-09-24"
-      },
       {
         "type": "SEC · Finanzierung/Verwässerung",
         "level": "high",
@@ -889,6 +905,14 @@
         "source": "TradingView",
         "date": "2026-12-21T11:00:00Z",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNkVWdnY3aFV5YTlOTVduX3hCMnBZVVV5UzUxRlpUaGdGcHdkM3d4OXdIaXRMRzdFUERqYmduLThZU3dCaU5tOG83aVZPeWRmU2lqeDdINVJjMWNsRkgxYVBoX2haemlkY2p3X0lHYmlCbUdNSktNT1FKazVZeVpwb3l6MWlxcURIN3lOZnlOYVV2TlpyVmk4YzRMRVAzYjVFU1lHa19tMFNKQWo0cVk3TmNEaUJlc0NBU1UxVE12aXBuWFpXNU4xTl9rREpmS2IxZTd0eTJCY19xc1pkODZHdndqOA?oc=5"
+      },
+      {
+        "type": "SEC · Finanzierung/Verwässerung",
+        "level": "high",
+        "title": "F-1/A · 2026-12-23",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-23"
       },
       {
         "type": "ClinicalTrials.gov",

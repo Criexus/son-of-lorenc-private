@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$35.04",
-      "note": "Auto-Update: -0.85% vs. vorheriger Schlusskurs",
+      "value": "$35.25",
+      "note": "Auto-Update: -0.25% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -229,15 +229,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T20:05:41Z",
+    "last_update_utc": "2026-12-24T00:33:32Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 35.04,
+      "regularMarketPrice": 35.25,
       "previousClose": 35.34,
-      "change": -0.3,
-      "changePercent": -0.85,
-      "regularMarketTime": "2026-12-23T20:05:22Z",
+      "change": -0.09,
+      "changePercent": -0.25,
+      "regularMarketTime": "2026-12-23T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -252,10 +252,6 @@
       "fiftyTwoWeekRange": "12.7 – 49.7"
     },
     "price_history": [
-      {
-        "t": "2026-11-23T14:30:00Z",
-        "price": 29.33
-      },
       {
         "t": "2026-11-24T14:30:00Z",
         "price": 32.23
@@ -333,8 +329,12 @@
         "price": 34.68
       },
       {
+        "t": "2026-12-22T14:30:00Z",
+        "price": 33.85
+      },
+      {
         "t": "2026-12-23T14:30:00Z",
-        "price": 35.04
+        "price": 35.25
       }
     ],
     "price_history_1d": [
@@ -607,8 +607,52 @@
         "price": 35.01
       },
       {
-        "t": "2026-12-23T20:05:22Z",
-        "price": 35.04
+        "t": "2026-12-23T20:05:00Z",
+        "price": 35.09
+      },
+      {
+        "t": "2026-12-23T20:10:00Z",
+        "price": 35.14
+      },
+      {
+        "t": "2026-12-23T20:15:00Z",
+        "price": 35.21
+      },
+      {
+        "t": "2026-12-23T20:20:00Z",
+        "price": 35.125
+      },
+      {
+        "t": "2026-12-23T20:25:00Z",
+        "price": 35.12
+      },
+      {
+        "t": "2026-12-23T20:30:00Z",
+        "price": 35.11
+      },
+      {
+        "t": "2026-12-23T20:35:00Z",
+        "price": 35.1
+      },
+      {
+        "t": "2026-12-23T20:40:00Z",
+        "price": 35.105
+      },
+      {
+        "t": "2026-12-23T20:45:00Z",
+        "price": 35.28
+      },
+      {
+        "t": "2026-12-23T20:50:00Z",
+        "price": 35.24
+      },
+      {
+        "t": "2026-12-23T20:55:00Z",
+        "price": 35.24
+      },
+      {
+        "t": "2026-12-23T21:00:00Z",
+        "price": 35.25
       }
     ],
     "price_history_range": "1mo",
@@ -679,22 +723,6 @@
         "relevance_score": 13
       },
       {
-        "title": "Definium Therapeutics: Aktie springt nach positiven Phase-3-Studienergebnissen um 20 % - Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQR1JKQUtVNjBzT1ZmV0hDSnNVdGdQYmFGZE11SFMzVFNfbW1NUWhkdjc3YVo4MTdwTFg3dzZMcHRjcHN2SF9XcTc5TmQ5UUEzTzlmSzBrM1luZkl3UXdReVdaaFNpWHk2ZnFEUU5YeXJRdy1Ec09kSXpkMVNzbmpaUlVnU0ljZW9Vb0kzX1dGMzRTNUtzSXh6N0tNRHdtM0lzMXVvMVViNUtac05QSGRndTdsSVhpMUx2eV9LVTRjNEdndDl5UHZRYXR4Z2RaTV9NaDdXaWtTb0RVTTA?oc=5",
-        "published_at": "2026-08-12T07:00:00Z",
-        "source": "Investing.com",
-        "query": "\"Definium Therapeutics\" DFTX stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 13
-      },
-      {
         "title": "Studienerfolg sorgt für Kurssprung bei der Definium-Therapeutics-Aktie an der NASDAQ - Finanzen.net",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQS16Umw4cFJKeERBMnFDVjNrc05SbWZiZld3X29WaEZKSTFUblF3QXFBSXZQZlQ2dnEyY29zZ1h5eVBPdVNWNWo0emFxTU9ZVFktX0d1X3pRLWpNVTNDNlFhdGhYdlN6SGhVeDBTRVhNNTRHVk1sdnRoSDV1TFEtc0lXeVNaOTVUV3lOTzd3bFVCWU9fWWRESHZqZllpa2tuYXhkLS1EbUJtdEpocjhTcUc0QnFiaEU3VTc2QTVjY1VDUk00S1l6ZW5GYkdGSzMxNmRyVENVNHFvQ05Nb0VXT0F2aw?oc=5",
         "published_at": "2026-08-12T07:00:00Z",
@@ -711,7 +739,7 @@
         "relevance_score": 7
       },
       {
-        "title": "Definium Therapeutics AKTIE | Aktienkurs & News | A420P3 – boerse.de - boerse.de",
+        "title": "Definium Therapeutics AKTIE | Aktienkurs & News | A420P3 - boerse.de",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9GUl84dVRHUDdZalFwbXFvOWd5RmRrbnc5emZrVVF2LWttT0tnRVZTZzg0cFNPSlh4d3k1VHRnTVRKWlpQX2FrOFNRMXZDb0hSMFRhbzlIT1pYM2FCVW11cWE2MXpYc1h5MnJtYndNQmhlRDF2TjBvaw?oc=5",
         "published_at": "2026-02-19T18:28:39Z",
         "source": "boerse.de",

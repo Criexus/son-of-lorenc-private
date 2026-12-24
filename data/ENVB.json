@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$0.67",
-      "note": "Auto-Update: -15.72% vs. vorheriger Schlusskurs",
+      "value": "$0.66",
+      "note": "Auto-Update: -17.23% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -165,15 +165,15 @@
     "Son of Lorenc Mastertemplate"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T20:05:22Z",
+    "last_update_utc": "2026-12-24T00:33:13Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 0.67,
+      "regularMarketPrice": 0.658,
       "previousClose": 0.795,
-      "change": -0.125,
-      "changePercent": -15.72,
-      "regularMarketTime": "2026-12-23T19:59:41Z",
+      "change": -0.137,
+      "changePercent": -17.23,
+      "regularMarketTime": "2026-12-23T21:00:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -188,10 +188,6 @@
       "fiftyTwoWeekRange": "0.616 – 7.88"
     },
     "price_history": [
-      {
-        "t": "2026-11-23T14:30:00Z",
-        "price": 1.38
-      },
       {
         "t": "2026-11-24T14:30:00Z",
         "price": 1.43
@@ -269,8 +265,12 @@
         "price": 0.66
       },
       {
+        "t": "2026-12-22T14:30:00Z",
+        "price": 0.611
+      },
+      {
         "t": "2026-12-23T14:30:00Z",
-        "price": 0.6698
+        "price": 0.6576
       }
     ],
     "price_history_1d": [
@@ -371,8 +371,32 @@
         "price": 0.675
       },
       {
-        "t": "2026-12-23T19:59:41Z",
+        "t": "2026-12-23T19:55:00Z",
         "price": 0.6698
+      },
+      {
+        "t": "2026-12-23T20:15:00Z",
+        "price": 0.6699
+      },
+      {
+        "t": "2026-12-23T20:25:00Z",
+        "price": 0.6699
+      },
+      {
+        "t": "2026-12-23T20:45:00Z",
+        "price": 0.6667
+      },
+      {
+        "t": "2026-12-23T20:50:00Z",
+        "price": 0.6538
+      },
+      {
+        "t": "2026-12-23T20:55:00Z",
+        "price": 0.6576
+      },
+      {
+        "t": "2026-12-23T21:00:00Z",
+        "price": 0.6576
       }
     ],
     "price_history_range": "1mo",

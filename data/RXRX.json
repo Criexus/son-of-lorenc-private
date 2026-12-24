@@ -12,7 +12,7 @@
     {
       "label": "Aktueller Kurs",
       "value": "$2.90",
-      "note": "Auto-Update: 7.62% vs. vorheriger Schlusskurs",
+      "note": "Auto-Update: 7.81% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -290,15 +290,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-23T20:05:54Z",
+    "last_update_utc": "2026-12-24T00:33:44Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 2.895,
+      "regularMarketPrice": 2.9,
       "previousClose": 2.69,
-      "change": 0.205,
-      "changePercent": 7.62,
-      "regularMarketTime": "2026-12-23T20:05:43Z",
+      "change": 0.21,
+      "changePercent": 7.81,
+      "regularMarketTime": "2026-12-23T21:00:00Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -313,10 +313,6 @@
       "fiftyTwoWeekRange": "2.4 – 5.24"
     },
     "price_history": [
-      {
-        "t": "2026-11-23T14:30:00Z",
-        "price": 2.665
-      },
       {
         "t": "2026-11-24T14:30:00Z",
         "price": 2.68
@@ -394,8 +390,12 @@
         "price": 3.17
       },
       {
+        "t": "2026-12-22T14:30:00Z",
+        "price": 2.96
+      },
+      {
         "t": "2026-12-23T14:30:00Z",
-        "price": 2.895
+        "price": 2.9
       }
     ],
     "price_history_1d": [
@@ -668,18 +668,62 @@
         "price": 2.9
       },
       {
-        "t": "2026-12-23T20:05:43Z",
+        "t": "2026-12-23T20:05:00Z",
+        "price": 2.905
+      },
+      {
+        "t": "2026-12-23T20:10:00Z",
+        "price": 2.8912
+      },
+      {
+        "t": "2026-12-23T20:15:00Z",
+        "price": 2.885
+      },
+      {
+        "t": "2026-12-23T20:20:00Z",
         "price": 2.895
+      },
+      {
+        "t": "2026-12-23T20:25:00Z",
+        "price": 2.89
+      },
+      {
+        "t": "2026-12-23T20:30:00Z",
+        "price": 2.895
+      },
+      {
+        "t": "2026-12-23T20:35:00Z",
+        "price": 2.9
+      },
+      {
+        "t": "2026-12-23T20:40:00Z",
+        "price": 2.895
+      },
+      {
+        "t": "2026-12-23T20:45:00Z",
+        "price": 2.905
+      },
+      {
+        "t": "2026-12-23T20:50:00Z",
+        "price": 2.894
+      },
+      {
+        "t": "2026-12-23T20:55:00Z",
+        "price": 2.895
+      },
+      {
+        "t": "2026-12-23T21:00:00Z",
+        "price": 2.9
       }
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [
       {
-        "title": "Recursion Pharmaceuticals: CEO Najat Khan veräußert Aktien im Wert von 54.684 $ - Investing.com Deutsch",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcS1WeGxTTGdZZWJ6Q0pfRnZycnBSMjE2S0cwX0JZVE9YTm5wMHU2QjFpdEdSZWtwT0NlbjlfU25iX2NWeFJXOGZZRHkwdGhfZjkxN0p4TWpxWTVGRXN0MDZocFZUV0t0c2JMVGlsN1lZd05TeU9HUi1VdElUT3BfSnMwdVQ3dHBjRFFZVmJ2SWU4blBlM2twWnZGb3NPaWhjaXJ3Sy1YTmJPdUNRMHgzc0VtcTdZd2VMY0xyNjhQNUVCZlJFelhzOUVNQ2hVM2tqN3g4eVQ4OA?oc=5",
-        "published_at": "2026-12-09T00:36:00Z",
-        "source": "Investing.com Deutsch",
+        "title": "RXRX Stock: Should You Own This Biotech Stock for Its 65% Projected Annual Revenue Growth? - TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeURsZEFKQ2VXU0VYS2NjMTQtLVR2NXRUSzJNcTl2LW1VdTYxbFh4SnBkR3I0SEk5ZlVoSUlOenQ0SnZuczBwQ2FmQ3c2MFVWcFVROWhCeXlLVVptWU5HY3B5TFh3NUtKWnhOaENKbGVQU0xJdnJXdS1BNml2ZHVQS0dyZk4xUURTYjVBNW5NX25kOXpMNlBN?oc=5",
+        "published_at": "2026-11-18T08:00:00Z",
+        "source": "TIKR.com",
         "query": "Recursion Pharmaceuticals RXRX stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
@@ -689,7 +733,7 @@
         "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 19
+        "relevance_score": 7
       },
       {
         "title": "Recursion Pharmaceuticals Aktie: Aktienkurs, News & Analyse - AktienCheck.de",
