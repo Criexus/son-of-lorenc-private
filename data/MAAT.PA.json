@@ -131,7 +131,7 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-25T23:41:16Z",
+    "last_update_utc": "2026-12-26T03:43:13Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
@@ -359,11 +359,40 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 10
+      },
+      {
+        "title": "Analysten-Einblicke, Kursziele und Empfehlungen zu MaaT Pharma SA (MAAT.PA) – Yahoo Finance - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iVlBLTzhMZUpCb0NoYjVVQnZoQmpycGFManNPN2xnU0otMlNUckRNcHJjNXdxVThTYkxCcUFqX19uVlNzTE9YcVZvTkp6QmtCdFFSZ2ZFRm1idE1yR0I3Zm5SZU1Yc2lQcllCcQ?oc=5",
+        "published_at": "2025-11-05T19:26:55Z",
+        "source": "Yahoo! Finanzen Deutschland",
+        "query": "\"MaaT Pharma\" stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Analysten / Kursziel",
+        "trigger_level": "low",
+        "trigger_reason": "Trigger erkannt: Analysten / Kursziel.",
+        "impact": "Stimmungs- und Momentum-Trigger",
+        "assessment": "Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert.",
+        "watch": "Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "summary": "Trigger erkannt: Analysten / Kursziel. Einordnung: Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert. Beobachten: Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "relevance_score": 10
       }
     ],
     "sec_filings": [],
     "clinical_trials": [],
-    "detected_triggers": [],
+    "detected_triggers": [
+      {
+        "type": "Analysten / Kursziel",
+        "level": "low",
+        "title": "Analysten-Einblicke, Kursziele und Empfehlungen zu MaaT Pharma SA (MAAT.PA) – Yahoo Finance - Yahoo! Finanzen Deutschland",
+        "reason": "Trigger erkannt: Analysten / Kursziel.",
+        "impact": "Stimmungs- und Momentum-Trigger",
+        "assessment": "Analystenratings können kurzfristig Momentum erzeugen, ersetzen aber keine fundamentalen Daten. Wichtig ist, ob die Begründung auf neuen Fakten oder nur Bewertungsannahmen basiert.",
+        "watch": "Kurszieländerung, Ratingänderung, Begründung und Abweichung zum aktuellen Kurs prüfen.",
+        "source": "Yahoo! Finanzen Deutschland",
+        "date": "2025-11-05T19:26:55Z",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iVlBLTzhMZUpCb0NoYjVVQnZoQmpycGFManNPN2xnU0otMlNUckRNcHJjNXdxVThTYkxCcUFqX19uVlNzTE9YcVZvTkp6QmtCdFFSZ2ZFRm1idE1yR0I3Zm5SZU1Yc2lQcllCcQ?oc=5"
+      }
+    ],
     "queries_used": [
       "\"MaaT Pharma\" stock news",
       "\"MaaT013\" Xervyteg MaaT Pharma",
