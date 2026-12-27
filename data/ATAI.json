@@ -303,7 +303,7 @@
     "Investing.com / StockAnalysis Kursdaten: April–Mai 2026 historische Kurse und 52W-Spanne."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-27T18:37:59Z",
+    "last_update_utc": "2026-12-27T22:42:10Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -339,22 +339,6 @@
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [
-      {
-        "title": "AtaiBeckley testet BPL-003 in Europa: Warum Infrastruktur zum Engpass wird - Goldesel.de",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEFtUzFocVVkTi1YWGtXMmtvV0NIVEItWkpkbVlRN0F1UUJPWmx1Sld1VGVoZjJzY1VMYVZKejFBVGZvRDdlaWdVZnRxM3JmdVRXVS1qVnFkOW05X3duZllVX0xSYU5BQk96MmxTQUZtdE5ISzhYaWh2UmlMelE0aEVfM1ZnTUNPUkZORG1vVmdqaE51bEhpaXZzZnpYdUgxNUNkTnNIemM?oc=5",
-        "published_at": "2026-09-22T07:00:00Z",
-        "source": "Goldesel.de",
-        "query": "AtaiBeckley BPL-003 phase 3",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 19
-      },
       {
         "title": "Atai Beckley Aktie: Formular 15 eingereicht, Börsenaufsicht bestätigt Ausstieg - Finanztrends",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSG9mdHZUc2pwa3NVSUNTdmNybF9DS3ItZ2tVajN0UFR3M0FBeUd5MVVuY3lKa1pQOTRHRXI5VGN2ZmJnZlR4UlVNTEc2V2ctN1Y3czBPVHBoVEEwRnlBOURMT255dGNLNFRuWXlOcXoxRG5zdVZvRk9HMzBDQm0xdWRPSlRJUmZmc2g0M1hUeFZXcGlNb3dnV0dndXd3SU92WjVkLW4tOHRkZENUMmk0M093?oc=5",
@@ -468,6 +452,22 @@
         "relevance_score": 15
       },
       {
+        "title": "Atai Beckley Aktie: FDA-Leitlinien für Psychedelika - Börse Global",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQUUtbDNhOG9mOEFMNldXT0Jaa3k2RHd6aTlDNURpeDEwaGZ4RzZFOXZVUGZac3RhUW5RelhOd3o2VFE0aVloZ2FxUnhjMEVianVvSUdPcURKeU9KQU1yY2VrX3VvZEZWQ3pua2c5M25tenJUSE93NnlxTVlJODR2ZHEwSVBfZXR0cjB2bE1tdFE?oc=5",
+        "published_at": "2026-07-23T07:00:00Z",
+        "source": "Börse Global",
+        "query": "AtaiBeckley BPL-003 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "FDA / Regulatorik",
+        "trigger_level": "high",
+        "trigger_reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "relevance_score": 17
+      },
+      {
         "title": "Mit AtaiBeckley-Übernahme: Eli Lilly setzt auf Psychedelika gegen Depressionen - TARA24",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPelU5dzFZTlpEb3F4azRNU2NtRzlBU0Z3UWU2dHNmZnhMenVCT0g4RkNRLS1aQzJhRVl4blZZTlZvb1YxUzc1X2E1S2xJdVNVSFo4MmFSck9VUE9pWTdfcXN3TUVGZ2Q5QkxmX3JfT1ZWN28zNWVabm9GN1lhelh6Qy1WTFVRdGp2MnN3dml3LVY2OWN0UEFxZklPaldVSE1XZ3BuZUVucXNiVFpmT3ItYXdn?oc=5",
         "published_at": "2026-07-23T07:00:00Z",
@@ -482,22 +482,6 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 15
-      },
-      {
-        "title": "Atai Beckley Aktie: 43,84% Rally über sieben Tage - Stock-World",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZnRDUURfQTdtZHdEVWNzOVNxV1lfcy1yY1M3UklVUl9sRUxCdnk2Zm9lZzhyeFhlaWJHQURJUEZ2YjZWbFJ0bHpzU0pKcnVhZjFJV01MTEpzN1R4a3BFakRJUUR3Vnlia3ZrQUhtUXpRMkpvTlA1U0wySUt1Z281Mg?oc=5",
-        "published_at": "2026-07-20T07:00:00Z",
-        "source": "Stock-World",
-        "query": "ATAI / AtaiBeckley ATAI stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 17
       },
       {
         "title": "Lilly kauft AtaiBeckley für bis zu 3,8 Milliarden US-Dollar und setzt auf neue Therapien gegen therapieresistente Depressionen - Startbase",
@@ -536,7 +520,7 @@
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMERoN2QtZll6bktrei1CWjZ0VTRBNkFvdVdIamNVNDRBM25rSFN6cUV5NUsxdUZKOV9VVm9nQTFqWXFNMV9wb0ZKd0UtLTFNSFh6Mmdfb1d1MVg5MGtFemlzX1NJV21DcDJhdUsxNXdJY0ZkaGVNOVNGY2Z6bHRUMjhKdkdLS0ItTmdqSjVaWVljWkF4REtvU0FHcWUxMFVPY0ppNXgxekFXVFl6cWVMZXNrTWZaMkhXcWRF?oc=5",
         "published_at": "2026-07-16T07:00:00Z",
         "source": "CP24",
-        "query": "ATAI / AtaiBeckley ATAI stock news",
+        "query": "ATAI Life Sciences AtaiBeckley BPL-003 stock",
         "source_type": "google_news_rss",
         "trigger_type": "Partnerschaft / Deal",
         "trigger_level": "medium",
@@ -789,6 +773,18 @@
         "source": "Yahoo Finance",
         "date": "2026-07-15T07:00:00Z",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYl93ZnRHcUhabEJCX0hGTEo4Tzk0SE1aYUhTck5ValZoZHBXU21ZX1REdTdOM1FyZzJKV3I1Mi1jNjR3ZlQ4TTdTNl90V200VUk0LW5oZ0k0Rl9MQWIzRlJ2WDFrZmVRSjMyS2gtNU5NT3ZzaTc5TGxlY1RnalI0U1lDaTk1dmVLYVB3aWRaYmtKQko0YWlnNDVab1ZsRmE0?oc=5"
+      },
+      {
+        "type": "FDA / Regulatorik",
+        "level": "high",
+        "title": "Atai Beckley Aktie: FDA-Leitlinien für Psychedelika - Börse Global",
+        "reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "source": "Börse Global",
+        "date": "2026-07-23T07:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQUUtbDNhOG9mOEFMNldXT0Jaa3k2RHd6aTlDNURpeDEwaGZ4RzZFOXZVUGZac3RhUW5RelhOd3o2VFE0aVloZ2FxUnhjMEVianVvSUdPcURKeU9KQU1yY2VrX3VvZEZWQ3pua2c5M25tenJUSE93NnlxTVlJODR2ZHEwSVBfZXR0cjB2bE1tdFE?oc=5"
       },
       {
         "type": "FDA / Regulatorik",
