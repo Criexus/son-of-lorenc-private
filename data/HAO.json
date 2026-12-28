@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.53",
-      "note": "Auto-Update: -9.04% vs. vorheriger Schlusskurs",
+      "value": "$1.47",
+      "note": "Auto-Update: -11.76% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -192,15 +192,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-28T10:09:33Z",
+    "last_update_utc": "2026-12-28T20:58:31Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.53,
-      "previousClose": 1.682,
-      "change": -0.152,
-      "changePercent": -9.04,
-      "regularMarketTime": "2026-12-24T17:31:44Z",
+      "regularMarketPrice": 1.47,
+      "previousClose": 1.666,
+      "change": -0.196,
+      "changePercent": -11.76,
+      "regularMarketTime": "2026-12-28T20:10:40Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -211,18 +211,10 @@
       "postMarketChangePercent": null,
       "postMarketTime": null,
       "fiftyTwoWeekHigh": 4352.0,
-      "fiftyTwoWeekLow": 1.5,
-      "fiftyTwoWeekRange": "1.5 – 4352.0"
+      "fiftyTwoWeekLow": 1.47,
+      "fiftyTwoWeekRange": "1.47 – 4352.0"
     },
     "price_history": [
-      {
-        "t": "2026-11-25T14:30:00Z",
-        "price": 1.71
-      },
-      {
-        "t": "2026-11-27T14:30:00Z",
-        "price": 1.795
-      },
       {
         "t": "2026-11-30T14:30:00Z",
         "price": 1.77
@@ -298,20 +290,36 @@
       {
         "t": "2026-12-24T14:30:00Z",
         "price": 1.53
+      },
+      {
+        "t": "2026-12-28T14:30:00Z",
+        "price": 1.4702
       }
     ],
     "price_history_1d": [
       {
-        "t": "2026-12-24T14:30:00Z",
-        "price": 1.51
+        "t": "2026-12-28T14:30:00Z",
+        "price": 1.603
       },
       {
-        "t": "2026-12-24T15:00:00Z",
-        "price": 1.5001
+        "t": "2026-12-28T14:35:00Z",
+        "price": 1.56
       },
       {
-        "t": "2026-12-24T17:30:00Z",
-        "price": 1.53
+        "t": "2026-12-28T17:20:00Z",
+        "price": 1.5
+      },
+      {
+        "t": "2026-12-28T19:20:00Z",
+        "price": 1.5
+      },
+      {
+        "t": "2026-12-28T20:10:00Z",
+        "price": 1.4702
+      },
+      {
+        "t": "2026-12-28T20:10:40Z",
+        "price": 1.4702
       }
     ],
     "price_history_range": "1mo",
@@ -461,84 +469,34 @@
     ],
     "clinical_trials": [
       {
-        "nct_id": "NCT06717204",
-        "title": "Vericiguat for Heart Failure With Reduced Ejection Fraction After Myocardial Infarction",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "",
-        "conditions": "HFrEF - Heart Failure With Reduced Ejection Fraction, Myocardial Infarction (MI)",
-        "last_update": "",
-        "start_date": "2025-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT06717204"
-      },
-      {
-        "nct_id": "NCT06834555",
-        "title": "Mobile Phone Thermal Imaging Assessment of Incompetent Perforator Veins",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "NA",
-        "conditions": "Chronic Venous Disease",
-        "last_update": "",
-        "start_date": "2025-03-01",
-        "url": "https://clinicaltrials.gov/study/NCT06834555"
-      },
-      {
-        "nct_id": "NCT05926726",
-        "title": "GPC3-directed CAR-T in the Treatment Amongst Subjects With Advanced Hepatocellular Carcinoma",
+        "nct_id": "NCT06855810",
+        "title": "Newly-diagnosed Pediatric T-cell ALL Protocol",
         "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Hepatocellular Carcinoma",
+        "phase": "PHASE2, PHASE3",
+        "conditions": "Acute Lymphoblastic Leukemia, Childhood Leukemia, Acute Lymphoblastic, T Cell Acute Lymphoblastic Leukemia/Lymphoblastic Lymphoma",
         "last_update": "",
-        "start_date": "2023-01-01",
-        "url": "https://clinicaltrials.gov/study/NCT05926726"
+        "start_date": "2025-03-11",
+        "url": "https://clinicaltrials.gov/study/NCT06855810"
       },
       {
-        "nct_id": "NCT05697718",
-        "title": "Clinical Trial of Human Umbilical Cord Mesenchymal Stem Cells (IxCell hUC-MSC-S) in the Treatment of Ischemic Stroke",
-        "status": "COMPLETED",
-        "phase": "PHASE1",
-        "conditions": "Ischemic Stroke",
-        "last_update": "",
-        "start_date": "2023-04-10",
-        "url": "https://clinicaltrials.gov/study/NCT05697718"
-      },
-      {
-        "nct_id": "NCT01875484",
-        "title": "Circulating miR-126 as a Novel Biomarker for Post Myocardial Infarction Remodeling",
-        "status": "COMPLETED",
-        "phase": "",
-        "conditions": "Myocardial Infarction, Left Ventricular Remodeling, miR-126",
-        "last_update": "",
-        "start_date": "2012-02",
-        "url": "https://clinicaltrials.gov/study/NCT01875484"
-      },
-      {
-        "nct_id": "NCT06519578",
-        "title": "Prospective Real-World Study of HAIC With Raltitrexed or 5-Fluorouracil for the Treatment of Hepatocellular Carcinoma",
-        "status": "RECRUITING",
-        "phase": "NA",
-        "conditions": "Hepatocellular Carcinoma",
-        "last_update": "",
-        "start_date": "2024-08-01",
-        "url": "https://clinicaltrials.gov/study/NCT06519578"
-      },
-      {
-        "nct_id": "NCT04370925",
-        "title": "Efficacy of HIPEC in Patients With Colorectal Cancer at High Risk of Peritoneal Carcinomatosis",
+        "nct_id": "NCT00319462",
+        "title": "Localization of Point A in Cervical Cancer",
         "status": "UNKNOWN",
-        "phase": "PHASE3",
-        "conditions": "Colorectal Cancer",
+        "phase": "NA",
+        "conditions": "Cervical Cancer",
         "last_update": "",
-        "start_date": "2020-06-04",
-        "url": "https://clinicaltrials.gov/study/NCT04370925"
+        "start_date": "2006-11",
+        "url": "https://clinicaltrials.gov/study/NCT00319462"
       },
       {
-        "nct_id": "NCT06300216",
-        "title": "A Real-world Study of Octreotide Microspheres in Chinese Patients With Neuroendocrine Tumors",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "",
-        "conditions": "Neuroendocrine Tumors",
+        "nct_id": "NCT06702813",
+        "title": "Physiological Effects and Safety of Continuous High-frequency Oscillatory Ventilation in ICU Patients",
+        "status": "UNKNOWN",
+        "phase": "NA",
+        "conditions": "Atelectasis, Postoperative, Hypoxia, Critical Illness",
         "last_update": "",
-        "start_date": "2024-03-26",
-        "url": "https://clinicaltrials.gov/study/NCT06300216"
+        "start_date": "2024-11-19",
+        "url": "https://clinicaltrials.gov/study/NCT06702813"
       },
       {
         "nct_id": "NCT02830711",
@@ -551,64 +509,114 @@
         "url": "https://clinicaltrials.gov/study/NCT02830711"
       },
       {
-        "nct_id": "NCT04175587",
-        "title": "Randomized,International Multi-center Clinical Trial of RIF Plus RA for Non-high-risk APL",
-        "status": "UNKNOWN",
-        "phase": "PHASE3",
-        "conditions": "Acute Promyelocytic Leukaemia",
-        "last_update": "",
-        "start_date": "2019-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT04175587"
-      },
-      {
-        "nct_id": "NCT06918834",
-        "title": "Efficacy of Immediate Allogeneic Hematopoietic Stem Cell Transplantation Versus Bridging Therapy Followed by Transplantation in Higher-Risk Myelodysplastic Syndrome Patients",
-        "status": "RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "Myelodysplastic Syndromes",
-        "last_update": "",
-        "start_date": "2025-07-24",
-        "url": "https://clinicaltrials.gov/study/NCT06918834"
-      },
-      {
-        "nct_id": "NCT05035433",
-        "title": "Effect of the Sequence of Dilatation and Lithotripsy on the Treatment of Choledocholithiasis With ERCP",
+        "nct_id": "NCT06417840",
+        "title": "To Evaluate the Impact of Consumption of a Bioactive Compound on Fasting Blood Glucose Levels in Asian Indians With Pre-diabetes",
         "status": "UNKNOWN",
         "phase": "NA",
-        "conditions": "Choledocholithiasis, Cholangiopancreatography, Endoscopic Retrograde",
+        "conditions": "PreDiabetes",
         "last_update": "",
-        "start_date": "2020-09-06",
-        "url": "https://clinicaltrials.gov/study/NCT05035433"
+        "start_date": "2024-06-22",
+        "url": "https://clinicaltrials.gov/study/NCT06417840"
       },
       {
-        "nct_id": "NCT07331454",
-        "title": "Robotic vs Laparoscopic Gastrectomy for cT4a Gastric Cancer",
+        "nct_id": "NCT07147413",
+        "title": "Digital Health Platform Blood Pressure Management Study",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Hypertension Prevention and Management",
+        "last_update": "",
+        "start_date": "2025-09-01",
+        "url": "https://clinicaltrials.gov/study/NCT07147413"
+      },
+      {
+        "nct_id": "NCT07280559",
+        "title": "Evaluation of AI-assisted LDCT Screening in Lung Cancer",
         "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE3",
-        "conditions": "Gastric Cancer (GC)",
+        "phase": "NA",
+        "conditions": "Lung Cancer",
         "last_update": "",
-        "start_date": "2026-02-01",
-        "url": "https://clinicaltrials.gov/study/NCT07331454"
+        "start_date": "2025-12-11",
+        "url": "https://clinicaltrials.gov/study/NCT07280559"
       },
       {
-        "nct_id": "NCT07148427",
-        "title": "Immunotherapy Combined With Anti-angiogenic Therapy and Chemotherapy for Gastric/Gastroesophageal Junction Adenocarcinoma",
-        "status": "NOT_YET_RECRUITING",
-        "phase": "PHASE2",
-        "conditions": "Gastric/Gastroesophageal Junction Adenocarcinoma",
-        "last_update": "",
-        "start_date": "2025-09-20",
-        "url": "https://clinicaltrials.gov/study/NCT07148427"
-      },
-      {
-        "nct_id": "NCT07169656",
-        "title": "Observation Study on Reducing the Risk of Liver Cancer Associated With Hepatitis B (Zhiyuan) Project.",
+        "nct_id": "NCT05685706",
+        "title": "Knee-Hip-Spine Harmony: The Relationship Between Sagittal Spinal Alignment in Total Hip/Knee Arthroplasty",
         "status": "RECRUITING",
         "phase": "",
-        "conditions": "Chronic Hepatitis b",
+        "conditions": "Cases Who Received TKA/THA",
         "last_update": "",
-        "start_date": "2024-06-03",
-        "url": "https://clinicaltrials.gov/study/NCT07169656"
+        "start_date": "2021-07-07",
+        "url": "https://clinicaltrials.gov/study/NCT05685706"
+      },
+      {
+        "nct_id": "NCT07285850",
+        "title": "The Efficacy of Sequential Treatment With Bevacizumab Combined With Atezolizumab in Advanced Liver Cancer With MASLD",
+        "status": "RECRUITING",
+        "phase": "PHASE2, PHASE3",
+        "conditions": "HCC - Hepatocellular Carcinoma",
+        "last_update": "",
+        "start_date": "2025-10-20",
+        "url": "https://clinicaltrials.gov/study/NCT07285850"
+      },
+      {
+        "nct_id": "NCT05961748",
+        "title": "Registry of Multicenter Brain-Heart Comorbidity in China",
+        "status": "RECRUITING",
+        "phase": "",
+        "conditions": "Ischemic Heart Disease, Cardiac Arrest, Atrial Fibrillation, Heart Failure",
+        "last_update": "",
+        "start_date": "2012-01-01",
+        "url": "https://clinicaltrials.gov/study/NCT05961748"
+      },
+      {
+        "nct_id": "NCT02575378",
+        "title": "Maintenance Treatment With Capecitabine Metronomic Chemotherapy and Chinese Traditional Medicine in Metastatic Colorectal Cancer",
+        "status": "UNKNOWN",
+        "phase": "PHASE4",
+        "conditions": "Metastatic Colorectal Cancer",
+        "last_update": "",
+        "start_date": "2015-09",
+        "url": "https://clinicaltrials.gov/study/NCT02575378"
+      },
+      {
+        "nct_id": "NCT06995118",
+        "title": "The Application of \"HUAXI Hole 1\" in Reverse-sequence Endoscopic Nipple-sparing Mastectomy With Direct-to-implant Breast Reconstruction",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Breast Cancer Early Stage Breast Cancer (Stage 1-3)",
+        "last_update": "",
+        "start_date": "2025-06-17",
+        "url": "https://clinicaltrials.gov/study/NCT06995118"
+      },
+      {
+        "nct_id": "NCT05916547",
+        "title": "Safety and Efficacy of P-ESWL and ERCP",
+        "status": "COMPLETED",
+        "phase": "",
+        "conditions": "Pancreatic Duct Stone",
+        "last_update": "",
+        "start_date": "2023-06-01",
+        "url": "https://clinicaltrials.gov/study/NCT05916547"
+      },
+      {
+        "nct_id": "NCT07896954",
+        "title": "A Comparison of Heart Rate Variability Biofeedback, Mindfulness, and Psychoeducation-based Interventions on Clinical Recovery Outcomes in Patients Undergoing Total Knee Arthroplasty",
+        "status": "RECRUITING",
+        "phase": "NA",
+        "conditions": "Pain (Knee), Pain and Anxiety, TKA",
+        "last_update": "",
+        "start_date": "2026-01-21",
+        "url": "https://clinicaltrials.gov/study/NCT07896954"
+      },
+      {
+        "nct_id": "NCT07854977",
+        "title": "Fecal Microbiota Transplantation Combined With NALIRIFOX Plus Serplulimab as First-line Treatment for Advanced or Metastatic Pancreatic Ductal Adenocarcinoma.",
+        "status": "NOT_YET_RECRUITING",
+        "phase": "PHASE2",
+        "conditions": "Locally Advanced Pancreatic Ductal Adenocarcinoma, Metastatic Pancreatic Ductal Adenocarcinoma (PDAC)",
+        "last_update": "",
+        "start_date": "2026-11",
+        "url": "https://clinicaltrials.gov/study/NCT07854977"
       }
     ],
     "detected_triggers": [
@@ -639,82 +647,82 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Randomized,International Multi-center Clinical Trial of RIF Plus RA for Non-high-risk APL",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE3",
-        "source": "NCT04175587",
-        "date": "2019-12-01"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Efficacy of HIPEC in Patients With Colorectal Cancer at High Risk of Peritoneal Carcinomatosis",
-        "reason": "Studienregister-Treffer: UNKNOWN PHASE3",
-        "source": "NCT04370925",
-        "date": "2020-06-04"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Effect of the Sequence of Dilatation and Lithotripsy on the Treatment of Choledocholithiasis With ERCP",
+        "title": "Localization of Point A in Cervical Cancer",
         "reason": "Studienregister-Treffer: UNKNOWN NA",
-        "source": "NCT05035433",
-        "date": "2020-09-06"
+        "source": "NCT00319462",
+        "date": "2006-11"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "GPC3-directed CAR-T in the Treatment Amongst Subjects With Advanced Hepatocellular Carcinoma",
+        "title": "Maintenance Treatment With Capecitabine Metronomic Chemotherapy and Chinese Traditional Medicine in Metastatic Colorectal Cancer",
+        "reason": "Studienregister-Treffer: UNKNOWN PHASE4",
+        "source": "NCT02575378",
+        "date": "2015-09"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "To Evaluate the Impact of Consumption of a Bioactive Compound on Fasting Blood Glucose Levels in Asian Indians With Pre-diabetes",
+        "reason": "Studienregister-Treffer: UNKNOWN NA",
+        "source": "NCT06417840",
+        "date": "2024-06-22"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Physiological Effects and Safety of Continuous High-frequency Oscillatory Ventilation in ICU Patients",
+        "reason": "Studienregister-Treffer: UNKNOWN NA",
+        "source": "NCT06702813",
+        "date": "2024-11-19"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Newly-diagnosed Pediatric T-cell ALL Protocol",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE2, PHASE3",
+        "source": "NCT06855810",
+        "date": "2025-03-11"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "The Application of \"HUAXI Hole 1\" in Reverse-sequence Endoscopic Nipple-sparing Mastectomy With Direct-to-implant Breast Reconstruction",
         "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT05926726",
-        "date": "2023-01-01"
+        "source": "NCT06995118",
+        "date": "2025-06-17"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Clinical Trial of Human Umbilical Cord Mesenchymal Stem Cells (IxCell hUC-MSC-S) in the Treatment of Ischemic Stroke",
-        "reason": "Studienregister-Treffer: COMPLETED PHASE1",
-        "source": "NCT05697718",
-        "date": "2023-04-10"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Prospective Real-World Study of HAIC With Raltitrexed or 5-Fluorouracil for the Treatment of Hepatocellular Carcinoma",
+        "title": "Digital Health Platform Blood Pressure Management Study",
         "reason": "Studienregister-Treffer: RECRUITING NA",
-        "source": "NCT06519578",
-        "date": "2024-08-01"
+        "source": "NCT07147413",
+        "date": "2025-09-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Mobile Phone Thermal Imaging Assessment of Incompetent Perforator Veins",
+        "title": "The Efficacy of Sequential Treatment With Bevacizumab Combined With Atezolizumab in Advanced Liver Cancer With MASLD",
+        "reason": "Studienregister-Treffer: RECRUITING PHASE2, PHASE3",
+        "source": "NCT07285850",
+        "date": "2025-10-20"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Evaluation of AI-assisted LDCT Screening in Lung Cancer",
         "reason": "Studienregister-Treffer: NOT_YET_RECRUITING NA",
-        "source": "NCT06834555",
-        "date": "2025-03-01"
+        "source": "NCT07280559",
+        "date": "2025-12-11"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "medium",
-        "title": "Efficacy of Immediate Allogeneic Hematopoietic Stem Cell Transplantation Versus Bridging Therapy Followed by Transplantation in Higher-Risk Myelodysplastic Syndrome Patients",
-        "reason": "Studienregister-Treffer: RECRUITING PHASE2",
-        "source": "NCT06918834",
-        "date": "2025-07-24"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Immunotherapy Combined With Anti-angiogenic Therapy and Chemotherapy for Gastric/Gastroesophageal Junction Adenocarcinoma",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
-        "source": "NCT07148427",
-        "date": "2025-09-20"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "medium",
-        "title": "Robotic vs Laparoscopic Gastrectomy for cT4a Gastric Cancer",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE3",
-        "source": "NCT07331454",
-        "date": "2026-02-01"
+        "title": "A Comparison of Heart Rate Variability Biofeedback, Mindfulness, and Psychoeducation-based Interventions on Clinical Recovery Outcomes in Patients Undergoing Total Knee Arthroplasty",
+        "reason": "Studienregister-Treffer: RECRUITING NA",
+        "source": "NCT07896954",
+        "date": "2026-01-21"
       },
       {
         "type": "SEC · Finanzbericht",
@@ -797,6 +805,14 @@
         "date": "2026-09-30"
       },
       {
+        "type": "ClinicalTrials.gov",
+        "level": "medium",
+        "title": "Fecal Microbiota Transplantation Combined With NALIRIFOX Plus Serplulimab as First-line Treatment for Advanced or Metastatic Pancreatic Ductal Adenocarcinoma.",
+        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING PHASE2",
+        "source": "NCT07854977",
+        "date": "2026-11"
+      },
+      {
         "type": "SEC · Finanzbericht",
         "level": "medium",
         "title": "6-K · 2026-12-07",
@@ -823,34 +839,26 @@
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Circulating miR-126 as a Novel Biomarker for Post Myocardial Infarction Remodeling",
-        "reason": "Studienregister-Treffer: COMPLETED ",
-        "source": "NCT01875484",
-        "date": "2012-02"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "A Real-world Study of Octreotide Microspheres in Chinese Patients With Neuroendocrine Tumors",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING ",
-        "source": "NCT06300216",
-        "date": "2024-03-26"
-      },
-      {
-        "type": "ClinicalTrials.gov",
-        "level": "low",
-        "title": "Observation Study on Reducing the Risk of Liver Cancer Associated With Hepatitis B (Zhiyuan) Project.",
+        "title": "Registry of Multicenter Brain-Heart Comorbidity in China",
         "reason": "Studienregister-Treffer: RECRUITING ",
-        "source": "NCT07169656",
-        "date": "2024-06-03"
+        "source": "NCT05961748",
+        "date": "2012-01-01"
       },
       {
         "type": "ClinicalTrials.gov",
         "level": "low",
-        "title": "Vericiguat for Heart Failure With Reduced Ejection Fraction After Myocardial Infarction",
-        "reason": "Studienregister-Treffer: NOT_YET_RECRUITING ",
-        "source": "NCT06717204",
-        "date": "2025-01-01"
+        "title": "Knee-Hip-Spine Harmony: The Relationship Between Sagittal Spinal Alignment in Total Hip/Knee Arthroplasty",
+        "reason": "Studienregister-Treffer: RECRUITING ",
+        "source": "NCT05685706",
+        "date": "2021-07-07"
+      },
+      {
+        "type": "ClinicalTrials.gov",
+        "level": "low",
+        "title": "Safety and Efficacy of P-ESWL and ERCP",
+        "reason": "Studienregister-Treffer: COMPLETED ",
+        "source": "NCT05916547",
+        "date": "2023-06-01"
       }
     ],
     "queries_used": [
