@@ -303,7 +303,7 @@
     "Investing.com / StockAnalysis Kursdaten: April–Mai 2026 historische Kurse und 52W-Spanne."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-29T03:22:56Z",
+    "last_update_utc": "2026-12-29T11:23:54Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -425,6 +425,22 @@
         "published_at": "2026-09-12T08:05:49Z",
         "source": "MarketScreener Deutschland",
         "query": "ATAI Life Sciences AtaiBeckley BPL-003 stock",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 15
+      },
+      {
+        "title": "Eli Lilly schließt Übernahme von AtaiBeckley ab und leitet Delisting von der NASDAQ ein - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOHhFa2xUcnRIVDNiZ1VJejZBeDVWV0VwdDBFNV80UnpLamlEcDZwdEpaNVdqU2VBclNib1F2eFJ3LUR5RzcwQzBfX0lvMGdScVBwNU00NmZHX1RpX2VYaXhOSG90WkhaZVNmRC01aE1vaGVKVDktN25XZXNwYTBDM3dwSXN0TkR0Q1R6VkJLWmtTelA5Y1JLWTRwZmU2Q3hMLUdIQkdLOHRfZmtaRGJURWdUcDVuLVMzSVBPcmFpX3lNdk5jT3p1aFQ1WmQtZHpnM2FXSUs4R29JQQ?oc=5",
+        "published_at": "2026-09-11T07:00:00Z",
+        "source": "Investing.com Deutsch",
+        "query": "ATAI / AtaiBeckley ATAI stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
         "trigger_level": "low",
