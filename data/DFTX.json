@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$34.30",
-      "note": "Auto-Update: -0.59% vs. vorheriger Schlusskurs",
+      "value": "$34.24",
+      "note": "Auto-Update: -0.75% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -229,15 +229,15 @@
     "Son of Lorenc"
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-28T20:58:25Z",
+    "last_update_utc": "2026-12-29T03:24:01Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 34.295,
+      "regularMarketPrice": 34.24,
       "previousClose": 34.5,
-      "change": -0.205,
-      "changePercent": -0.59,
-      "regularMarketTime": "2026-12-28T20:58:16Z",
+      "change": -0.26,
+      "changePercent": -0.75,
+      "regularMarketTime": "2026-12-28T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -330,7 +330,7 @@
       },
       {
         "t": "2026-12-28T14:30:00Z",
-        "price": 34.295
+        "price": 34.24
       }
     ],
     "price_history_1d": [
@@ -340,7 +340,7 @@
       },
       {
         "t": "2026-12-28T14:35:00Z",
-        "price": 35.19
+        "price": 35.13
       },
       {
         "t": "2026-12-28T14:40:00Z",
@@ -644,16 +644,48 @@
       },
       {
         "t": "2026-12-28T20:55:00Z",
-        "price": 34.295
+        "price": 34.25
       },
       {
-        "t": "2026-12-28T20:58:19Z",
-        "price": 34.295
+        "t": "2026-12-28T21:00:00Z",
+        "price": 34.24
       }
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
     "news": [
+      {
+        "title": "Renditeschock trifft Biotech: Wie Compass Pathways und Definium Therapeutics um Kapital ringen - und wo Emyria steht - FinanzNachrichten.de",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQbHBIY0c1UWlJbzJIZlRuMEp3MTBGTVROY3dTQ2czcGxENUdHSEVqN01fbFVrSC0wWm5QVkRwQlZGd1ZmUFA2bTdEM1ZscVo0WFYzTmxKUXZnTzN2Z1hweDNoaXowX09BN1hXTzJBVlZZaTlfSzZETGF5bUdUNmtoVUpFSEU1U3ctbURBOXQ2YzdkVzFaSERDYnVjeEc1c3JkcWNzbjRaN0ZLQW9GbDRxbWtyeVRROHo2dDh0SVBoZURyNGswc25kQnEya0w1MGZZRlpCUjBBTmNXN2RrMEZ5UXAyOEJBYlE1WDRVcThfRVNweHFjVmZpTGxrSzFPdFRqVDVva1JzbGE1NXR5cWN4Uw?oc=5",
+        "published_at": "2026-10-17T07:00:00Z",
+        "source": "FinanzNachrichten.de",
+        "query": "\"Definium Therapeutics\" DT120 topline",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 13
+      },
+      {
+        "title": "Definium Therapeutics: Aktie legt nach positiven Studienergebnissen kräftig zu - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVR3WnFIaDA5aXQ3X2dERFNRVGNHOG50dlctQ1ZKVmtBQmtJWFRaT2R4ZEpVeDI5NDJ3bVR4WTkzRnBrNi11R1RhTlowcjg3SG9VeFhhMFB4MGtIdS1aVmNMZWd3UVZKZkdjX0d5bkVPWmlkSnA2enhNc3lxazdtZlM0cUx6MWNCMUdreVhwemtHN2I4TDB4QzdoUHhRbHFYbXVjRWUxUmZHRmtiRG92aXNaUlZxcTVhUUlXRHpFWWRQamJRdk9oX1M1LWM5Tk9YSkZfYg?oc=5",
+        "published_at": "2026-09-14T07:00:00Z",
+        "source": "Investing.com Deutsch",
+        "query": "\"Definium Therapeutics\" DFTX stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 13
+      },
       {
         "title": "Studienerfolg sorgt für Kurssprung bei der Definium-Therapeutics-Aktie an der NASDAQ - Finanzen.net",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQS16Umw4cFJKeERBMnFDVjNrc05SbWZiZld3X29WaEZKSTFUblF3QXFBSXZQZlQ2dnEyY29zZ1h5eVBPdVNWNWo0emFxTU9ZVFktX0d1X3pRLWpNVTNDNlFhdGhYdlN6SGhVeDBTRVhNNTRHVk1sdnRoSDV1TFEtc0lXeVNaOTVUV3lOTzd3bFVCWU9fWWRESHZqZllpa2tuYXhkLS1EbUJtdEpocjhTcUc0QnFiaEU3VTc2QTVjY1VDUk00S1l6ZW5GYkdGSzMxNmRyVENVNHFvQ05Nb0VXT0F2aw?oc=5",
@@ -769,6 +801,41 @@
     ],
     "sec_filings": [
       {
+        "form": "144",
+        "filingDate": "2026-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000195004726012684/xsl144X01/primary_doc.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
+      {
+        "form": "144",
+        "filingDate": "2026-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000195004726012683/xsl144X01/primary_doc.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
+      {
+        "form": "144",
+        "filingDate": "2026-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000195004726012674/xsl144X01/primary_doc.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
+      {
+        "form": "144",
+        "filingDate": "2026-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000195004726012671/xsl144X01/primary_doc.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
+      {
+        "form": "144",
+        "filingDate": "2026-12-28",
+        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000195004726012669/xsl144X01/primary_doc.xml",
+        "source": "SEC EDGAR",
+        "description": "Offizielle SEC-Meldung"
+      },
+      {
         "form": "4",
         "filingDate": "2026-12-17",
         "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526501566/xslF345X06/ownership.xml",
@@ -872,41 +939,6 @@
         "url": "https://www.sec.gov/Archives/edgar/data/1813814/000119312526453595/dftx-20261109.htm",
         "source": "SEC EDGAR",
         "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "SCHEDULE 13G",
-        "filingDate": "2026-11-05",
-        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000031506626002739/xslSCHEDULE_13G_X02/primary_doc.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "4",
-        "filingDate": "2026-09-29",
-        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926112065/xslF345X06/tm2626627-5_4seq1.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "4",
-        "filingDate": "2026-09-29",
-        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926112062/xslF345X06/tm2626627-4_4seq1.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "4",
-        "filingDate": "2026-09-29",
-        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926112061/xslF345X06/tm2626627-3_4seq1.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
-      },
-      {
-        "form": "4",
-        "filingDate": "2026-09-29",
-        "url": "https://www.sec.gov/Archives/edgar/data/1813814/000110465926112060/xslF345X06/tm2626627-2_4seq1.xml",
-        "source": "SEC EDGAR",
-        "description": "Offizielle SEC-Meldung"
       }
     ],
     "clinical_trials": [],
@@ -934,46 +966,6 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-11-30"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-09-29",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-09-29"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-09-29",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-09-29"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-09-29",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-09-29"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "4 · 2026-09-29",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-09-29"
-      },
-      {
-        "type": "SEC Filing",
-        "level": "low",
-        "title": "SCHEDULE 13G · 2026-11-05",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-11-05"
       },
       {
         "type": "SEC Filing",
@@ -1070,6 +1062,46 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-12-17"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "144 · 2026-12-28",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-28"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "144 · 2026-12-28",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-28"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "144 · 2026-12-28",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-28"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "144 · 2026-12-28",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-28"
+      },
+      {
+        "type": "SEC Filing",
+        "level": "low",
+        "title": "144 · 2026-12-28",
+        "reason": "Offizielle SEC-Meldung gefunden.",
+        "source": "SEC EDGAR",
+        "date": "2026-12-28"
       }
     ],
     "queries_used": [

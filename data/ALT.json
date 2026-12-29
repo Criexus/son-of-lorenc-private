@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.39",
-      "note": "Auto-Update: -1.07% vs. vorheriger Schlusskurs",
+      "value": "$1.38",
+      "note": "Auto-Update: -1.43% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -308,15 +308,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-28T20:57:55Z",
+    "last_update_utc": "2026-12-29T03:23:30Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.385,
+      "regularMarketPrice": 1.38,
       "previousClose": 1.4,
-      "change": -0.015,
-      "changePercent": -1.07,
-      "regularMarketTime": "2026-12-28T20:57:46Z",
+      "change": -0.02,
+      "changePercent": -1.43,
+      "regularMarketTime": "2026-12-28T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -409,7 +409,7 @@
       },
       {
         "t": "2026-12-28T14:30:00Z",
-        "price": 1.385
+        "price": 1.38
       }
     ],
     "price_history_1d": [
@@ -587,7 +587,7 @@
       },
       {
         "t": "2026-12-28T18:05:00Z",
-        "price": 1.39
+        "price": 1.3905
       },
       {
         "t": "2026-12-28T18:10:00Z",
@@ -726,8 +726,8 @@
         "price": 1.385
       },
       {
-        "t": "2026-12-28T20:57:46Z",
-        "price": 1.385
+        "t": "2026-12-28T21:00:00Z",
+        "price": 1.38
       }
     ],
     "price_history_range": "1mo",
@@ -878,6 +878,22 @@
         "relevance_score": 7
       },
       {
+        "title": "Altimmune Aktie: Führung setzt Zeichen - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemVGcWtGVTB0V2pEWmxJdURURjRTT25WejI5cHBYWWJIWXdLQkNpSk44N2paTDFGbEgwVlR0S1FKSERtQTduTUs3eTgycVJGQ3JXRnlUZUNYQmx0dW9RbDlNODcwM01rV1pjcHBDY1dtUUpFNXFGM3FrVXZTSWtvbERWM19aRlExY1RhOFNtenZUM2hX?oc=5",
+        "published_at": "2025-12-28T08:00:00Z",
+        "source": "Börse Express",
+        "query": "ALT pemvidutide phase 2 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 6
+      },
+      {
         "title": "Altimmune Aktie: Kampf gegen die Klagewelle - Börse Express",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLTN5NGNjQnFNRXJxOWZhdVpORGRRRngwWFFKWU4yUUdRbTMyUWJCRWRmTlNMdkZUMFZPY0FEQzZlV0pBSlhSbmFleEd4S2phS2NRNmE0ajg5TjlNTFVJVEJBMnl0ZVhPQ1pEQWlpelk4SDNXTkxKbFg1Nk1OQ2hSVVM5eGZOV1FBcVNJcHA3ZmdtN1E2UDhSRGtB?oc=5",
         "published_at": "2025-09-20T07:00:00Z",
@@ -898,7 +914,7 @@
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1VEhhLXlYc3IzcmloTzlVd0JSNXk2Y0NzVDhZTUozaDF0dUJnbVIzdDZLTVptWE9tY0FlbVlvTUYtWkcxanM0V0QxWlVXTkRxbmpiUFpzUXNOVTQ?oc=5",
         "published_at": "2024-11-04T14:47:23Z",
         "source": "Ariva",
-        "query": "Altimmune ALT pemvidutide stock news",
+        "query": "Altimmune ALT stock news",
         "source_type": "google_news_rss",
         "trigger_type": "Allgemeine News",
         "trigger_level": "low",
