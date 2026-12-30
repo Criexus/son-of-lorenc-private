@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$11.29",
-      "note": "Auto-Update: 1.35% vs. vorheriger Schlusskurs",
+      "value": "$11.20",
+      "note": "Auto-Update: 0.54% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -308,15 +308,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-29T18:58:27Z",
+    "last_update_utc": "2026-12-30T00:04:05Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 11.29,
+      "regularMarketPrice": 11.2,
       "previousClose": 11.14,
-      "change": 0.15,
-      "changePercent": 1.35,
-      "regularMarketTime": "2026-12-29T18:58:19Z",
+      "change": 0.06,
+      "changePercent": 0.54,
+      "regularMarketTime": "2026-12-29T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -413,7 +413,7 @@
       },
       {
         "t": "2026-12-29T14:30:00Z",
-        "price": 11.29
+        "price": 11.2
       }
     ],
     "price_history_1d": [
@@ -631,11 +631,107 @@
       },
       {
         "t": "2026-12-29T18:55:00Z",
-        "price": 11.285
+        "price": 11.29
       },
       {
-        "t": "2026-12-29T18:58:19Z",
+        "t": "2026-12-29T19:00:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T19:05:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T19:10:00Z",
+        "price": 11.279
+      },
+      {
+        "t": "2026-12-29T19:15:00Z",
         "price": 11.29
+      },
+      {
+        "t": "2026-12-29T19:20:00Z",
+        "price": 11.265
+      },
+      {
+        "t": "2026-12-29T19:25:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T19:30:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T19:35:00Z",
+        "price": 11.245
+      },
+      {
+        "t": "2026-12-29T19:40:00Z",
+        "price": 11.27
+      },
+      {
+        "t": "2026-12-29T19:45:00Z",
+        "price": 11.275
+      },
+      {
+        "t": "2026-12-29T19:50:00Z",
+        "price": 11.295
+      },
+      {
+        "t": "2026-12-29T19:55:00Z",
+        "price": 11.26
+      },
+      {
+        "t": "2026-12-29T20:00:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T20:05:00Z",
+        "price": 11.2616
+      },
+      {
+        "t": "2026-12-29T20:10:00Z",
+        "price": 11.26
+      },
+      {
+        "t": "2026-12-29T20:15:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T20:20:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T20:25:00Z",
+        "price": 11.255
+      },
+      {
+        "t": "2026-12-29T20:30:00Z",
+        "price": 11.27
+      },
+      {
+        "t": "2026-12-29T20:35:00Z",
+        "price": 11.275
+      },
+      {
+        "t": "2026-12-29T20:40:00Z",
+        "price": 11.265
+      },
+      {
+        "t": "2026-12-29T20:45:00Z",
+        "price": 11.25
+      },
+      {
+        "t": "2026-12-29T20:50:00Z",
+        "price": 11.25
+      },
+      {
+        "t": "2026-12-29T20:55:00Z",
+        "price": 11.2
+      },
+      {
+        "t": "2026-12-29T21:00:00Z",
+        "price": 11.2
       }
     ],
     "price_history_range": "1mo",
@@ -646,7 +742,7 @@
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNempYN0ZoR3d3NHAteWZNX3dRUXdVeW9XZVFydmtaeGpTU0hrdm5rNmF1VGZrMktUbkxldUdHVmtEQkI2YnNuN29ta21HZFdwTGNwNmctcEljYVBNeG1HU0pMeGJkbXJnQmhFUE9CUWxrMDZhT1FaeXp6VnNkZWpvMXN1aWc3QXJKSUgyd25aQTV2ZnBjY0NSNml5c0g5SGp4X01UU0tMeVJPdUZXVWVDSXY1cy1iLTFLZTZ0TmxNeUgtOFNyUHRzcF9obDV3X3dnQVhmalJQZ1BFVEVudXJibXpRMWVudw?oc=5",
         "published_at": "2026-12-29T10:22:00Z",
         "source": "Investing.com Deutsch",
-        "query": "COMPASS Pathways CMPS COMP360 stock news",
+        "query": "CMPS FDA COMP360",
         "source_type": "google_news_rss",
         "trigger_type": "FDA / Regulatorik",
         "trigger_level": "high",
@@ -655,7 +751,7 @@
         "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
         "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
         "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
-        "relevance_score": 17
+        "relevance_score": 16
       },
       {
         "title": "Compass Pathways-Aktie: FDA akzeptiert Antrag am 23. Dezember - AD HOC NEWS",
@@ -738,6 +834,22 @@
         "relevance_score": 5
       },
       {
+        "title": "Compass Pathways legt zu: FDA akzeptiert Zulassungsantrag für Depressionsmittel COMP360 - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbzRvaTFPU21tRko4WEd4UGJRWE5jR0FWc0JMaWN0S1Q1bmtRR29seV9IZGdfZEJaTllrQUtjWndab2wtMm9UWFBta0hMZDJFN0NTeFJrdHBmZ2szZlNZM3ZUTjNhZjVrekpWaWM5MEw5c0VZVU9qX1NYOWxPdDY5M1ViWmx0NWlCVl9CUlFLNGF2N2g5RVNNaEZkbFd3emg1d3hWcEJtb2pweVRFTDlLcWQzQzRVSXlkNlNYRVNTa3d4THhKbFIxeEs5QnBjQ3dVeHJXZjl1T1JxRWxEalpKZA?oc=5",
+        "published_at": "2026-12-23T13:50:00Z",
+        "source": "Investing.com Deutsch",
+        "query": "COMPASS Pathways CMPS COMP360 stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "FDA / Regulatorik",
+        "trigger_level": "high",
+        "trigger_reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "relevance_score": 21
+      },
+      {
         "title": "Compass Pathways Plc Aktie: FDA beschleunigt Zulassungsprüfung - AktienCheck.de",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTF9oamZhRmowQWwwSFVPTE41Tm9LYmFwWjB0MXplUmU3YTYwTDctd19mZGxBTG9WUkxhTFdXZ3JUODdnalF2LVg5TWUtYXBFaW1RTkZobkRBYURxUzdxMGxXMnA4aElqUy1ZeVFIQWM2ZWtmQmxvR0dvX1BneVc2ajBaWE9USk9BNHdXcTlVX3RfYXVSTnd5SQ?oc=5",
         "published_at": "2026-12-23T13:27:06Z",
@@ -816,6 +928,22 @@
         "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
         "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
         "relevance_score": 17
+      },
+      {
+        "title": "Earnings Call: COMPASS Pathways übertrifft Verlustschätzungen für das 3. Quartal 2026 – Markteinführung von COMP360 für 2027 anvisiert - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMmozSTNmcGZyTzJmVDBUXzM1NGdwSjFsM19zNXNLM3pLTU9iMjZkaHptUHQtUjRWOFZvVm9JMHQtaWdNeU9qMmVCU0xsUzdtbzhGVkZIQ2pGOXB6LWU5eEtsUGp1WGFUeU5ocDZMNFR6QnJFajdlbUdWWjV0SzlNeWJIQmU3R0JNYy1mekRPYTR2aExSWnRjUXdYT1IxdkJac1ZEV0tNQWpQRDJsYTRKdlg1cnNXTl9VS0EzWmtBcWNMVGF3czN2SE9kOThHRHl6YnB2TU9UekVUYkhkYWJKenloOXRMVExmSzV4ckpEY3ljVUQ2R0dfQVE0enl6QXhxMmM0OFJmdEhnLUIzdUpqYkFZY3M?oc=5",
+        "published_at": "2026-11-03T08:00:00Z",
+        "source": "Investing.com Deutsch",
+        "query": "COMPASS Pathways COMP360 phase 3",
+        "source_type": "google_news_rss",
+        "trigger_type": "Quartalszahlen / Cash",
+        "trigger_level": "medium",
+        "trigger_reason": "Trigger erkannt: Quartalszahlen / Cash.",
+        "impact": "fundamentaler Risiko-Trigger",
+        "assessment": "Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit.",
+        "watch": "Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "summary": "Trigger erkannt: Quartalszahlen / Cash. Einordnung: Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit. Beobachten: Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
+        "relevance_score": 21
       },
       {
         "title": "Compass Pathways Q3 2026 Ergebnisse: Ausgaben für Marktstart weiten operativen Verlust aus - TradingKey",
@@ -898,20 +1026,20 @@
         "relevance_score": 21
       },
       {
-        "title": "Compass Pathways und Definium nähern sich dem Markt: Warum der nächste Engpass bei Psychedelika Emyria in den Fokus rückt - FinanzNachrichten.de",
-        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQkQzTUdVQWoxaTI1M1ZINFNOMUJzOFU0eHhwcVphWVRLemJ0MTB0NTJaWU1tZzBhbzRBd0JtRzd4bXdmZEJzdVUzOUNSTVozMExVSkFIdjRYNUZta2xLUWZWbGM3SVBPZ0g0cmNUTXBLSWVQRWVXVG9ReVNLenN2RGl0V3RNdU9ZYzRJd09JcW5lSmljSVpVa3NaTmVSTzNLT05JdWZqQW1FQWVDQ2szejlUTWV1TnNaS2d5b0xhNUx2SE5ZVkVGSG0yZkpXbWJhZGt5LVBZWW04SHdCcnA2UFpZRWx3TGhsVGl3RFhXbU1RMEl4TmU0QVlhT1dhU2lqMjYtSnJkcUJESGt2amRxeHpxRkJ4dF8xVGR2UmNR?oc=5",
-        "published_at": "2026-08-27T07:00:00Z",
-        "source": "FinanzNachrichten.de",
-        "query": "COMPASS Pathways clinical trial",
+        "title": "Compass Pathways Aktie steigt: Solide Finanzen und Zulassungs-Zeitplan überzeugen - Investing.com Deutsch",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRHI0WmdBOWdsV3BkQmNjcTB0UlNXcWFET19idkNKaVlnQW1FbkU0NXF5dUV1bnh5UGptOGw1SGJFcFRSNGZNR0JVdkE4elRMVlNIQjhaVUExbHczVnJjSXVzaWdlTlA4NmRwUl9hX1Fac0NUNVB1VXc4SXRYNm11ZTBOX21yUmdVTHR5QjBPcEFjbThXV3lNRWZxaE8zSlZudmZwbUJFckhlSmQ4T0VHRFNqaHljZHJ0VlZoUWEwTUpYQi1aRlVjc2ZpNXJUcDNwWXM1MG5GRQ?oc=5",
+        "published_at": "2026-08-05T07:00:00Z",
+        "source": "Investing.com Deutsch",
+        "query": "CMPS stock news",
         "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 17
+        "trigger_type": "FDA / Regulatorik",
+        "trigger_level": "high",
+        "trigger_reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "summary": "Trigger erkannt: FDA / Regulatorik. Einordnung: Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung. Beobachten: Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "relevance_score": 16
       },
       {
         "title": "Compass Pathways Aktie: Zweite Studie bestätigt - Börse Express",
@@ -1328,6 +1456,18 @@
       {
         "type": "FDA / Regulatorik",
         "level": "high",
+        "title": "Compass Pathways Aktie steigt: Solide Finanzen und Zulassungs-Zeitplan überzeugen - Investing.com Deutsch",
+        "reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "source": "Investing.com Deutsch",
+        "date": "2026-08-05T07:00:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRHI0WmdBOWdsV3BkQmNjcTB0UlNXcWFET19idkNKaVlnQW1FbkU0NXF5dUV1bnh5UGptOGw1SGJFcFRSNGZNR0JVdkE4elRMVlNIQjhaVUExbHczVnJjSXVzaWdlTlA4NmRwUl9hX1Fac0NUNVB1VXc4SXRYNm11ZTBOX21yUmdVTHR5QjBPcEFjbThXV3lNRWZxaE8zSlZudmZwbUJFckhlSmQ4T0VHRFNqaHljZHJ0VlZoUWEwTUpYQi1aRlVjc2ZpNXJUcDNwWXM1MG5GRQ?oc=5"
+      },
+      {
+        "type": "FDA / Regulatorik",
+        "level": "high",
         "title": "Compass Pathways-Aktie legt nach FDA-Zulassungsantrag für Depressionsmedikament zu - Investing.com Deutsch",
         "reason": "Trigger erkannt: FDA / Regulatorik.",
         "impact": "potenziell hoher Kurshebel",
@@ -1348,6 +1488,18 @@
         "source": "AktienCheck.de",
         "date": "2026-12-23T13:27:06Z",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTF9oamZhRmowQWwwSFVPTE41Tm9LYmFwWjB0MXplUmU3YTYwTDctd19mZGxBTG9WUkxhTFdXZ3JUODdnalF2LVg5TWUtYXBFaW1RTkZobkRBYURxUzdxMGxXMnA4aElqUy1ZeVFIQWM2ZWtmQmxvR0dvX1BneVc2ajBaWE9USk9BNHdXcTlVX3RfYXVSTnd5SQ?oc=5"
+      },
+      {
+        "type": "FDA / Regulatorik",
+        "level": "high",
+        "title": "Compass Pathways legt zu: FDA akzeptiert Zulassungsantrag für Depressionsmittel COMP360 - Investing.com Deutsch",
+        "reason": "Trigger erkannt: FDA / Regulatorik.",
+        "impact": "potenziell hoher Kurshebel",
+        "assessment": "Regulatorische Meldungen können bei Biotech-Werten stark kursrelevant sein. Wichtig ist zu prüfen, ob es sich um eine echte Zulassungs-/FDA-Entwicklung handelt oder nur um eine allgemeine Erwähnung.",
+        "watch": "Auf offizielle Unternehmensmeldung, FDA/EMA-Kontext, Zeitplan und konkrete Programme achten.",
+        "source": "Investing.com Deutsch",
+        "date": "2026-12-23T13:50:00Z",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbzRvaTFPU21tRko4WEd4UGJRWE5jR0FWc0JMaWN0S1Q1bmtRR29seV9IZGdfZEJaTllrQUtjWndab2wtMm9UWFBta0hMZDJFN0NTeFJrdHBmZ2szZlNZM3ZUTjNhZjVrekpWaWM5MEw5c0VZVU9qX1NYOWxPdDY5M1ViWmx0NWlCVl9CUlFLNGF2N2g5RVNNaEZkbFd3emg1d3hWcEJtb2pweVRFTDlLcWQzQzRVSXlkNlNYRVNTa3d4THhKbFIxeEs5QnBjQ3dVeHJXZjl1T1JxRWxEalpKZA?oc=5"
       },
       {
         "type": "FDA / Regulatorik",
@@ -1564,26 +1716,6 @@
         "reason": "Offizielle SEC-Meldung gefunden.",
         "source": "SEC EDGAR",
         "date": "2026-11-03"
-      },
-      {
-        "type": "SEC · Finanzbericht",
-        "level": "medium",
-        "title": "10-Q · 2026-11-03",
-        "reason": "Offizielle SEC-Meldung gefunden.",
-        "source": "SEC EDGAR",
-        "date": "2026-11-03"
-      },
-      {
-        "type": "Quartalszahlen / Cash",
-        "level": "medium",
-        "title": "Compass Pathways Q3 2026 Ergebnisse: Ausgaben für Marktstart weiten operativen Verlust aus - TradingKey",
-        "reason": "Trigger erkannt: Quartalszahlen / Cash.",
-        "impact": "fundamentaler Risiko-Trigger",
-        "assessment": "Quartalszahlen sind bei Entwicklungsfirmen vor allem wegen Cashbestand, Burn Rate und Runway wichtig. Umsatz ist bei frühen Biotechs oft weniger entscheidend als Finanzierungssicherheit.",
-        "watch": "Cash, Burn Rate, Runway, operative Kosten, neue Aktien und Guidance prüfen.",
-        "source": "TradingKey",
-        "date": "2026-11-03T08:00:00Z",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sT2Y5NG52MlhMZmxZSmZXdG90em5HdGtVTFpYSHdwOTh6ekJjazdjZHJLZnVKeEQ5S0N0cHcyZW5YYXJvdnhjQ0d0UTlTZFlZd1NHaEZSNE5VUkdKdnJrWS1RVQ?oc=5"
       }
     ],
     "queries_used": [
