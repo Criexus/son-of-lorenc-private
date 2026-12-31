@@ -11,8 +11,8 @@
   "metrics": [
     {
       "label": "Aktueller Kurs",
-      "value": "$1.34",
-      "note": "Auto-Update: -9.12% vs. vorheriger Schlusskurs",
+      "value": "$1.36",
+      "note": "Auto-Update: -8.11% vs. vorheriger Schlusskurs",
       "key": "price"
     },
     {
@@ -308,15 +308,15 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-30T20:58:20Z",
+    "last_update_utc": "2026-12-31T01:29:16Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
-      "regularMarketPrice": 1.345,
+      "regularMarketPrice": 1.36,
       "previousClose": 1.48,
-      "change": -0.135,
-      "changePercent": -9.12,
-      "regularMarketTime": "2026-12-30T20:58:10Z",
+      "change": -0.12,
+      "changePercent": -8.11,
+      "regularMarketTime": "2026-12-30T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -414,10 +414,6 @@
       {
         "t": "2026-12-29T14:30:00Z",
         "price": 1.4
-      },
-      {
-        "t": "2026-12-30T14:30:00Z",
-        "price": 1.345
       }
     ],
     "price_history_1d": [
@@ -731,11 +727,11 @@
       },
       {
         "t": "2026-12-30T20:55:00Z",
-        "price": 1.35
+        "price": 1.355
       },
       {
-        "t": "2026-12-30T20:58:10Z",
-        "price": 1.345
+        "t": "2026-12-30T21:00:00Z",
+        "price": 1.36
       }
     ],
     "price_history_range": "1mo",
@@ -948,22 +944,6 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 7
-      },
-      {
-        "title": "Altimmune, Inc. Common Stock (ALT) Stock Price, Quote, News & History - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3elpVSkg3Tk1IMXVjWERING9YTmhpTTlCZ21RbTdYV0dWYzgtZUVoeVVFX3dfRkN0eVl0N19ka0xBaDRDczRHQVc5Z3loU3BHa1NiQ1NKRzdWVTVEWmEzSTNB?oc=5",
-        "published_at": "2020-08-01T11:17:30Z",
-        "source": "Nasdaq",
-        "query": "Altimmune ALT stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 8
       },
       {
         "title": "Altimmune Aktie: Aktienkurs & Charts - Comdirect",

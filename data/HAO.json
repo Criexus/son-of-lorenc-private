@@ -192,7 +192,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-30T20:58:57Z",
+    "last_update_utc": "2026-12-31T01:29:52Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "USD",
@@ -200,7 +200,7 @@
       "previousClose": 1.53,
       "change": -0.33,
       "changePercent": -21.57,
-      "regularMarketTime": "2026-12-30T20:58:08Z",
+      "regularMarketTime": "2026-12-30T21:00:01Z",
       "marketState": null,
       "preMarketPrice": null,
       "preMarketChange": null,
@@ -298,10 +298,6 @@
       {
         "t": "2026-12-29T14:30:00Z",
         "price": 1.42
-      },
-      {
-        "t": "2026-12-30T14:30:00Z",
-        "price": 1.2
       }
     ],
     "price_history_1d": [
@@ -391,16 +387,33 @@
       },
       {
         "t": "2026-12-30T20:55:00Z",
-        "price": 1.19
+        "price": 1.2
       },
       {
-        "t": "2026-12-30T20:58:08Z",
+        "t": "2026-12-30T21:00:00Z",
         "price": 1.2
       }
     ],
     "price_history_range": "1mo",
     "price_history_1d_range": "1d/5m",
-    "news": [],
+    "news": [
+      {
+        "title": "Haoxi Health Technology Limited (HAO) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VN19Cbmo0TFFERHVWbmVmMHFDaWlmS1ZHQXhSN2N0eWFjR2RGRjJKVnBTcERLT3ZYdEZTYUtpVE5sNWhaazdMNzNnNGlEWjR2?oc=5",
+        "published_at": "2017-11-06T16:19:20Z",
+        "source": "Yahoo! Finanzen Deutschland",
+        "query": "HAO stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 23
+      }
+    ],
     "sec_filings": [
       {
         "form": "6-K",
