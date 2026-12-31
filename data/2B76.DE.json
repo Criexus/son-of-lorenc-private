@@ -137,7 +137,7 @@
     "Automatische Quellen werden nach Update ergänzt."
   ],
   "latest_auto": {
-    "last_update_utc": "2026-12-31T08:20:15Z",
+    "last_update_utc": "2026-12-31T16:36:15Z",
     "price": {
       "source": "Yahoo Finance Chart Endpoint",
       "currency": "EUR",
@@ -235,6 +235,10 @@
       {
         "t": "2026-12-29T08:00:00Z",
         "price": 17.342
+      },
+      {
+        "t": "2026-12-30T08:00:00Z",
+        "price": 17.526
       }
     ],
     "price_history_1d": [
@@ -499,22 +503,6 @@
         "relevance_score": 5
       },
       {
-        "title": "L&G Battery Value-Chain UCITS ETF (BATE.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OUjZCOTdPSUhuTUxCZjJQVEhWZjE5Sllfb2FzS3MxZXU4ellTTF9BNDREVXNuRjc5LVQ4TUxmZzBlcWFfU1h5VHJGNU1GNUVnZjVEX0xB?oc=5",
-        "published_at": "2020-05-08T20:40:55Z",
-        "source": "Yahoo! Finanzen Deutschland",
-        "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 5
-      },
-      {
         "title": "L&G ROBO Global Robotics and Automation UCITS ETF (IROB.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MZ05JV0RzRzQ3cFNNa1Z5Q29KTEthSEtmNjlUdHF2WmVvUUh1OWNWTk5naWZzNmV0TnRoSkdkcTU2RDhPTnhyVnBRY2NVczlISUtRS1BB?oc=5",
         "published_at": "2020-05-03T05:51:31Z",
@@ -529,22 +517,6 @@
         "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
         "relevance_score": 19
-      },
-      {
-        "title": "L&G Artificial Intelligence UCITS ETF (XMLD.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DRWRoTVAzeVQzQzhZQzNNWmxHUzY1VXRhYVc2NS1WcHNPSVpnTWxqS0RDazlOc3EwM2k3dlJXNGk4MlB1cjlrck5mb2tTX1hqbDFFbHV3?oc=5",
-        "published_at": "2019-12-12T07:02:17Z",
-        "source": "Yahoo! Finanzen Deutschland",
-        "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
-        "source_type": "google_news_rss",
-        "trigger_type": "Allgemeine News",
-        "trigger_level": "low",
-        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
-        "impact": "unklare Kursrelevanz",
-        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
-        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
-        "relevance_score": 6
       },
       {
         "title": "iShares Diversified Commodity Swap UCITS ETF (SXRS.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
@@ -582,6 +554,38 @@
         "title": "iShares Digital Security UCITS ETF USD Acc (L0CK.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IZTlDTzF2ek1kMzA5cmhYZ1k1RlFncHlaMzFvaVUtWG9oZjNSdS1Fc2JEVW5EeDhmRXFVWkdFNVAtV0g3c3g0WnNsRzJ0T0xUcUZWc0ZR?oc=5",
         "published_at": "2019-10-10T23:26:41Z",
+        "source": "Yahoo! Finanzen Deutschland",
+        "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 9
+      },
+      {
+        "title": "Xtrackers Future Mobility UCITS ETF 1C (XMOV.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DRFNZRGFRMzg0QVZKQ2E3N3lONXVIMHg4MlpzZDREV3Uzc2RiMDVxZmRsYlJDRXl3WnJUV3dvTlFPR0hfaVY3OVJ4V3otcndGajZ1VWpB?oc=5",
+        "published_at": "2019-10-07T05:21:45Z",
+        "source": "Yahoo! Finanzen Deutschland",
+        "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
+        "source_type": "google_news_rss",
+        "trigger_type": "Allgemeine News",
+        "trigger_level": "low",
+        "trigger_reason": "Allgemeine Meldung ohne harten Schlüsseltrigger.",
+        "impact": "unklare Kursrelevanz",
+        "assessment": "Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt.",
+        "watch": "Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "summary": "Allgemeine Meldung ohne harten Schlüsseltrigger. Einordnung: Diese Meldung enthält keinen eindeutigen harten Trigger. Sie sollte trotzdem geprüft werden, wenn sie häufig auftaucht oder von einer wichtigen Quelle kommt. Beobachten: Quelle, Inhalt und Zusammenhang mit Pipeline, Cash oder Kursbewegung prüfen.",
+        "relevance_score": 5
+      },
+      {
+        "title": "iShares Nasdaq US Biotechnology UCITS ETF USD (Acc) (2B70.DE) Aktienkurs, Nachrichten, Kurs und Verlauf - Yahoo! Finanzen Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VcUM5SWR6NlVUN3l3OEtzZzRfQkx4ZDJXRGwwYW5YQ0F4VEotVEszTlF3WmQxMmxqSTBwaVl4NjNQZDQwVmRGSXR5dmRqUWJIS2hQRkp3?oc=5",
+        "published_at": "2019-06-17T21:03:04Z",
         "source": "Yahoo! Finanzen Deutschland",
         "query": "iShares Automation & Robotics UCITS ETF 2B76.DE stock news",
         "source_type": "google_news_rss",
